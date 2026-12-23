@@ -23,4 +23,4 @@ Bolna text chat on the live agent, 23 December 2026. Tool calls are copied from 
 | 12 | Slow lookup | PASS | verify_customer > check_warranty > get_pickup_slots | 11.0 s |
 | 13 | Server error | PASS | verify_customer > verify_customer | 4.5 s |
 
-Test 11 ends with a ticket, a spoken reason and a hang-up. There is no live Transfer Call, by the owner's choice, so it differs from the class brief on that step.
+Test 11 ends with a ticket and a spoken reason. There is no live Transfer Call, by the owner's choice, so it differs from the class brief on that step. The automatic hang-up is not confirmed by these runs. Test 11 failed at first, and its five calls were run again after a prompt fix. The other tests ran before that fix.

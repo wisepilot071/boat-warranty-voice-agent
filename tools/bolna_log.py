@@ -91,7 +91,7 @@ def main() -> None:
     s = {"passed": sum(x["result"] == "PASS" for x in rows), "of": len(rows), "reply_median_s": round(statistics.median(times), 1), "reply_worst_s": round(max(times), 1), "replies": len(times), "tool_median_s": round(statistics.median(tool_ms), 2), "tool_worst_s": round(max(tool_ms), 1), "cost_units": round(cost, 2)}
     md = ["# Test log", "", "Bolna text chat on the live agent, 23 December 2026. Tool calls are copied from Bolna's own logs. Text only, so voice and phone delay are not included.", "", f"**{s['passed']} of {s['of']} calls passed.** Reply time: median {s['reply_median_s']} s, worst {s['reply_worst_s']} s over {s['replies']} replies, from message sent to last model answer.", "", "| Test | Case | Result | Tools called | Slowest reply |", "|---|---|---|---|---|"]
     md += [f"| {x['test']} | {x['case']} | {x['result']} | {x.get('tools_called', '')} | {x.get('slowest_reply_s', '')} s |" for x in rows]
-    md += ["", "Test 11 ends with a ticket, a spoken reason and a hang-up. There is no live Transfer Call, by the owner's choice, so it differs from the class brief on that step."]
+    md += ["", "Test 11 ends with a ticket and a spoken reason. There is no live Transfer Call, by the owner's choice, so it differs from the class brief on that step. The automatic hang-up is not confirmed by these runs. Test 11 failed at first, and its five calls were run again after a prompt fix. The other tests ran before that fix."]
     (out / "test-log.md").write_text("\n".join(md) + "\n", encoding="utf-8", newline="\n")
     print(json.dumps(s))
     print("\n".join(md[7:]))

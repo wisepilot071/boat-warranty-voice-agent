@@ -14,7 +14,7 @@ Student case study for Mesa School of Business. It uses a mock API and mock cust
 
 **Results:** all 13 brief scenarios (16 calls) passed in Bolna text chat. Median reply 2.0 s, worst 11.0 s. Voice calls are not covered by these numbers.
 
-**Different from the brief:** there is no live Transfer Call. The agent raises a ticket, says why, and ends the call.
+**Different from the brief:** there is no live Transfer Call. The agent raises a ticket and says why. It is set to end the call after that, but the automatic hang-up is not confirmed in the final test runs.
 
 The live agent runs on Bolna with Gemini. The rest of this repository is a stricter gateway with its own tests, and a separately trained intent model. Neither is connected to the live agent.
 
