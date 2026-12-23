@@ -1,0 +1,197 @@
+{
+ "mapping_version": "labels-1",
+ "inputs": {
+  "boAt-Multilingual-Voice-Training.zip": {
+   "sha256": "ec50998f49030e594262d6e0c7ae6ac2c0172feff6de6916a653d46fcbf4b350",
+   "matches_reference": true
+  },
+  "boAt-Train.jsonl": {
+   "sha256": "af00a08de15c1144c4c178caca00f2a71fef955240f7c360b38989e108ff39d7",
+   "matches_reference": true
+  },
+  "boAt-Error-Responses.csv": {
+   "sha256": "e58eb47265369eeef1a740b5736a69416b988bc4097b2341aba1b3ba5f5ef8e5",
+   "matches_reference": true
+  }
+ },
+ "steps": [
+  {
+   "step": "input",
+   "dialogues": 7125,
+   "assistant_turns": 16380,
+   "split": {
+    "train": 5247,
+    "test": 1149,
+    "validation": 729
+   }
+  },
+  {
+   "step": "turn_level",
+   "turns": 16380,
+   "by_split": {
+    "train": 12222,
+    "test": 2604,
+    "validation": 1554
+   }
+  },
+  {
+   "step": "duplicates_and_conflicts_removed",
+   "turns": 3474,
+   "by_split": {
+    "train": 2565,
+    "test": 549,
+    "validation": 360
+   }
+  },
+  {
+   "step": "with_synthetic_train_additions",
+   "turns": 10701,
+   "by_split": {
+    "train": 9792,
+    "test": 549,
+    "validation": 360
+   }
+  }
+ ],
+ "quarantine": {
+  "future_outcome_removed_from_input": 441,
+  "dialogue_with_only_protected_targets": 36
+ },
+ "standalone_train_equals_zip": true,
+ "annotated_equals_splits": true,
+ "csv": {
+  "exception_rows": 54,
+  "final_rows": 50,
+  "final_events": [
+   "C01",
+   "DIRECT"
+  ],
+  "equals_zip_tables": true
+ },
+ "malformed": {
+  "roles_or_empty": 0,
+  "bad_encoding": 0
+ },
+ "user_lines_shared_between_splits": 12,
+ "user_lines_distinct": 3450,
+ "dialogue_targets": {
+  "target_kept": 15903,
+  "protected_target_masked": 477,
+  "dialogues": {
+   "train": 5211,
+   "validation": 729,
+   "test": 1149
+  }
+ },
+ "same_text_two_labels": 0,
+ "romanized_copies": 2666,
+ "additions": {
+  "kept": 7227,
+  "dropped_too_close_to_challenge": [
+   "cancel my order",
+   "mera order cancel kar do",
+   "मैनेजर को फ़ोन दीजिए",
+   "मैनेजर चाहिए मुझे",
+   "manager chahiye mujhe",
+   "मैनेजर को छोड़िए, आप बताइए",
+   "manager ko chhodo, aap batao",
+   "order cancel kar do",
+   "Mera order cancel kar do",
+   "क्या मैं किसी कंप्यूटर से बात कर रहा हूँ",
+   "बिल मेरे पास रखा है",
+   "Mujhe bas ye theek chahiye",
+   "Bill hai mere paas",
+   "mera order cancel kar do",
+   "mera order cancel kar do"
+  ],
+  "dropped_too_close_to_blind_set": 13
+ },
+ "label_support": {
+  "train": {
+   "acts": {
+    "lang_request": 1183,
+    "human_request": 928,
+    "refuse_help": 475,
+    "cancel_order": 340,
+    "hold": 333,
+    "urgency": 373,
+    "repeat_contact": 464,
+    "upset": 333,
+    "abuse": 283,
+    "cancel_pickup": 109,
+    "withdraw": 340,
+    "bot_question": 91,
+    "correction": 205
+   },
+   "topics": {
+    "contents": 409,
+    "none": 4315,
+    "privacy": 256,
+    "warranty": 487,
+    "fault": 440,
+    "refund": 434,
+    "damaged": 275,
+    "cancel": 512,
+    "pickup": 373,
+    "wrong_item": 302,
+    "exchange": 306,
+    "product_help": 379,
+    "delivery_dispute": 302,
+    "order_status": 376,
+    "payment": 333,
+    "safety": 293
+   }
+  },
+  "validation": {
+   "acts": {
+    "lang_request": 159,
+    "upset": 30,
+    "urgency": 24,
+    "human_request": 27,
+    "refuse_help": 6,
+    "repeat_contact": 45,
+    "withdraw": 3
+   },
+   "topics": {
+    "product_help": 21,
+    "none": 171,
+    "fault": 24,
+    "order_status": 72,
+    "wrong_item": 48,
+    "exchange": 24
+   }
+  },
+  "test": {
+   "acts": {
+    "lang_request": 246,
+    "urgency": 57,
+    "upset": 48,
+    "human_request": 39,
+    "refuse_help": 6,
+    "withdraw": 3,
+    "repeat_contact": 36,
+    "hold": 18,
+    "correction": 27
+   },
+   "topics": {
+    "contents": 48,
+    "none": 282,
+    "payment": 96,
+    "damaged": 24,
+    "pickup": 75,
+    "order_status": 24
+   }
+  }
+ },
+ "never_used_for_training": {
+  "failure_drills": 486,
+  "blocked_outputs": 735,
+  "optional_error_sft": 156
+ },
+ "outputs": {
+  "dialogue_test.jsonl": "e18dd751a18d83831efd93f36caa8a14e8b8428fd18fff9b9224f09a036f9a40",
+  "dialogue_train.jsonl": "8cb0df5b11b070deb986173b4068d6a67420642f4ed213c6df122068fe74a07e",
+  "dialogue_validation.jsonl": "3342ed4af25db97314e69fcadc48e18a88df6bb17a530b070939602808fe115f",
+  "turns.jsonl": "4f7182fe8f7f769b71cdcf3defce8bf17dfd65d578246ce8f426ec2029515e16"
+ }
+}

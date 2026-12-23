@@ -1,0 +1,2997 @@
+{
+  "engraving_checkout_ask": {
+    "en": "Was any money taken when you tried?",
+    "hi": "कोशिश करते समय पैसे कटे थे क्या?",
+    "hinglish": "Try karte waqt paise kate the kya?"
+  },
+  "engraving_checkout_reply": {
+    "en": "Please check if a character in the name is flagged. Keep the engraving saved for now.",
+    "hi": "कृपया देखिए, नाम के किसी अक्षर पर निशान है क्या? अभी नाम मत हटाइए।",
+    "hinglish": "Please dekhiye, naam mein koi character highlight ho raha hai kya? Abhi engraving mat hataiye."
+  },
+  "missing_order_ask": {
+    "en": "We can start without the order number. When was the payment made?",
+    "hi": "बिना ऑर्डर नंबर के भी बात शुरू कर सकते हैं। पैसे कब कटे थे?",
+    "hinglish": "Order ID ke bina bhi shuru kar sakte hain. Payment kab hui thi?"
+  },
+  "missing_order_reply": {
+    "en": "Please hold off. The first payment needs to be matched to an order or a reversal.",
+    "hi": "अभी दोबारा भुगतान मत कीजिए। पहले पता करना होगा कि ऑर्डर बना या पैसे वापस गए।",
+    "hinglish": "Abhi dobara pay mat kijiye. Pehle payment ka order ya reversal check karna hoga."
+  },
+  "late_confirmation_ask": {
+    "en": "Have you checked both your messages and email?",
+    "hi": "क्या आपने फ़ोन के संदेश और ईमेल दोनों देखे हैं?",
+    "hinglish": "SMS aur email dono check kiye hain?"
+  },
+  "late_confirmation_reply": {
+    "en": "Does the item and amount in that email match this purchase?",
+    "hi": "क्या ईमेल में सामान और रकम इसी खरीद के हैं?",
+    "hinglish": "Mail mein item aur amount isi order se match karte hain?"
+  },
+  "tracker_missing_ask": {
+    "en": "Which number did you enter, the order number or the courier number?",
+    "hi": "आपने ऑर्डर का नंबर डाला था या कूरियर का?",
+    "hinglish": "Aapne order ID daali thi ya courier ka tracking number?"
+  },
+  "tracker_missing_reply": {
+    "en": "The tracker alone can't tell us whether it shipped. We need to check dispatch against the order.",
+    "hi": "सिर्फ़ इससे पता नहीं चलता कि सामान भेजा गया है या नहीं। ऑर्डर में भेजने की स्थिति देखनी होगी।",
+    "hinglish": "Sirf tracker se dispatch confirm nahi hota. Order mein shipping status dekhna hoga."
+  },
+  "missed_eta_ask": {
+    "en": "I'm sorry the date changed. Did checkout show a same-day service or an estimated date?",
+    "hi": "तारीख बदलने के लिए माफ़ कीजिए। खरीदते समय उसी दिन पहुँचाने की सेवा चुनी थी या अनुमानित तारीख दिखी थी?",
+    "hinglish": "Sorry, date badal gayi. Checkout pe same-day service select ki thi ya estimated date dikhi thi?"
+  },
+  "missed_eta_reply": {
+    "en": "I can't promise tonight without a courier update. What was the last scan you saw?",
+    "hi": "कूरियर की नई जानकारी के बिना आज रात का वादा करना ठीक नहीं होगा। आखिरी बार क्या दिखा था?",
+    "hinglish": "Courier update ke bina aaj raat ki guarantee nahi de sakte. Last scan kya tha?"
+  },
+  "lost_in_transit_ask": {
+    "en": "Let's focus on your first payment. Was the parcel reported lost or on its way back?",
+    "hi": "पहले आपके पैसे की बात करते हैं। पार्सल खोया बताया गया या वापस जा रहा है?",
+    "hinglish": "Pehle original payment dekhte hain. Parcel lost bataya ya return mein hai?"
+  },
+  "lost_in_transit_reply": {
+    "en": "Those updates disagree. This needs a lost-parcel review before anyone asks you to buy again.",
+    "hi": "दोनों बातें अलग हैं। दूसरी खरीद से पहले खोए पार्सल और पैसे की जाँच ज़रूरी है।",
+    "hinglish": "Dono updates alag hain. Dobara khareedne se pehle lost parcel aur payment ki jaanch chahiye."
+  },
+  "cancellation_credit_ask": {
+    "en": "Did you receive a cancellation confirmation or a refund confirmation?",
+    "hi": "आपको रद्द होने का संदेश मिला या पैसे लौटाने का?",
+    "hinglish": "Cancellation confirm hua ya refund ka message aaya?"
+  },
+  "cancellation_credit_reply": {
+    "en": "That confirms the cancellation only. We still need to check whether the refund was sent.",
+    "hi": "इससे रद्द होने की पुष्टि होती है। पैसे भेजे गए या नहीं, ये अलग से देखना होगा।",
+    "hinglish": "Cancellation confirm hai. Refund bheja gaya ya nahi, woh alag se check karna hoga."
+  },
+  "overdue_refund_ask": {
+    "en": "I'm sorry you're chasing this. When was the last promised update due?",
+    "hi": "आपको बार-बार पूछना पड़ा, माफ़ कीजिए। पिछली बार कब तक जवाब देने को कहा था?",
+    "hinglish": "Sorry, aapko baar baar poochna pada. Last update kab tak milna tha?"
+  },
+  "overdue_refund_reply": {
+    "en": "Yesterday's commitment matters. The next step is to trace the existing refund request, without restarting the wait.",
+    "hi": "कल की तारीख ही आधार रहेगी। अब पुरानी वापसी की अर्जी की स्थिति जाँचनी होगी।",
+    "hinglish": "Kal ki deadline hi relevant hai. Ab existing refund request trace karni hai, wait phir se shuru nahi karna."
+  },
+  "empty_parcel_ask": {
+    "en": "I'm sorry. Was the retail box inside the parcel?",
+    "hi": "माफ़ कीजिए। क्या पार्सल के अंदर सामान का डिब्बा था?",
+    "hinglish": "Sorry, parcel ke andar product ka box tha?"
+  },
+  "empty_parcel_reply": {
+    "en": "Both the buds and case are missing. Where did you send the photos so we can look for them first?",
+    "hi": "ईयरबड और केस दोनों गायब हैं। पहले पुरानी तस्वीरें ढूँढ लें। आपने कहाँ भेजी थीं?",
+    "hinglish": "Buds aur case dono missing hain. Pehle existing photos dekhte hain. Kahan bheji thi?"
+  },
+  "closure_dispute_ask": {
+    "en": "What reason did the closing message give?",
+    "hi": "शिकायत बंद करने का क्या कारण बताया गया?",
+    "hinglish": "Closure message mein kya reason tha?"
+  },
+  "closure_dispute_reply": {
+    "en": "Receiving the parcel doesn't establish what was inside. The contents need a separate review.",
+    "hi": "पार्सल मिलना और उसके अंदर सामान होना अलग बातें हैं। अंदर के सामान की जाँच चाहिए।",
+    "hinglish": "Parcel milna aur andar item hona alag baatein hain. Contents ka review chahiye."
+  },
+  "wrong_soundbar_ask": {
+    "en": "Does the invoice say seven point one as well?",
+    "hi": "क्या बिल पर भी सात दशमलव एक लिखा है?",
+    "hinglish": "Invoice pe bhi seven point one hai?"
+  },
+  "wrong_soundbar_reply": {
+    "en": "This is a wrong-item report. When did you first try to report it?",
+    "hi": "यह गलत सामान मिलने की शिकायत है। आपने पहली बार कब बताने की कोशिश की?",
+    "hinglish": "Ye wrong item ka case hai. Pehli baar kab report karne ki koshish ki thi?"
+  },
+  "trimmer_short_ask": {
+    "en": "I'm sorry. Is anything missing from the kit too?",
+    "hi": "माफ़ कीजिए। क्या डिब्बे में कोई चीज़ कम भी है?",
+    "hinglish": "Sorry, kit mein kuch missing bhi hai?"
+  },
+  "trimmer_short_reply": {
+    "en": "There are two concerns, signs of use and one missing comb. Which edition is printed on the box?",
+    "hi": "दो बातें हैं, इस्तेमाल के निशान और एक कंघी कम। डिब्बे पर कौन सा संस्करण लिखा है?",
+    "hinglish": "Do issues hain, use ke marks aur ek missing comb. Box pe kaunsa edition hai?"
+  },
+  "defect_no_pickup_ask": {
+    "en": "Did you receive a pickup reference after that?",
+    "hi": "उसके बाद सामान लेने के लिए कोई नंबर मिला था?",
+    "hinglish": "Uske baad pickup ka reference mila?"
+  },
+  "defect_no_pickup_reply": {
+    "en": "The ticket confirms a report. We still need to check whether a courier was assigned.",
+    "hi": "नंबर शिकायत का है। अब देखना होगा कि सामान लेने के लिए कोई कूरियर तय हुआ या नहीं।",
+    "hinglish": "Ticket complaint ka hai. Courier assign hua ya nahi, woh abhi check karna hai."
+  },
+  "replacement_wrong_ask": {
+    "en": "Was this the original delivery or a warranty replacement?",
+    "hi": "यह पहली खरीद में मिला था या वारंटी में बदला गया था?",
+    "hinglish": "Ye original order tha ya warranty replacement?"
+  },
+  "replacement_wrong_reply": {
+    "en": "Let's use today's replacement parcel for the mismatch. Please keep its shipping label.",
+    "hi": "गलत सामान की जाँच आज वाले पार्सल से होनी चाहिए। कृपया उसका लेबल संभालकर रखें।",
+    "hinglish": "Mismatch aaj ke replacement parcel ka hai. Please uska shipping label sambhaal ke rakhiye."
+  },
+  "cancel_loop_ask": {
+    "en": "I'm sorry you got sent in circles. Which action was missing?",
+    "hi": "आपको बार-बार वहीं भेजा गया, माफ़ कीजिए। किस काम का बटन नहीं मिला?",
+    "hinglish": "Sorry, aapko wahi steps repeat karne pade. Kaunsa option missing tha?"
+  },
+  "cancel_loop_reply": {
+    "en": "I can check whether your neckband is still eligible for cancellation. Has it shipped yet?",
+    "hi": "पहले नेकबैंड रद्द करने की गुंजाइश देख लें। क्या वह भेजा जा चुका है?",
+    "hinglish": "Pehle neckband cancellation check karte hain. Dispatch hua hai kya?"
+  },
+  "missed_delivery_ask": {
+    "en": "Were those messages about delivery or about a return?",
+    "hi": "संदेश सामान पहुँचाने के थे या वापस ले जाने के?",
+    "hinglish": "Messages delivery ke the ya return ke?"
+  },
+  "missed_delivery_reply": {
+    "en": "A message alone doesn't confirm a visit. What does tracking show now?",
+    "hi": "सिर्फ़ संदेश से आने की पुष्टि नहीं होती। अभी क्या स्थिति दिख रही है?",
+    "hinglish": "Message se visit confirm nahi hoti. Ab tracking mein kya dikh raha hai?"
+  },
+  "stale_updates_ask": {
+    "en": "Sorry you've had to keep asking. When did the parcel last move?",
+    "hi": "बार-बार पूछना पड़ा, माफ़ कीजिए। पार्सल आखिरी बार कब आगे बढ़ा था?",
+    "hinglish": "Sorry, baar baar poochna pada. Parcel ka last movement kab tha?"
+  },
+  "stale_updates_reply": {
+    "en": "Those replies don't show movement. The courier trace should start from last week's scan.",
+    "hi": "इन जवाबों से आगे बढ़ने की पुष्टि नहीं होती। जाँच पिछले हफ़्ते की आखिरी जानकारी से शुरू होनी चाहिए।",
+    "hinglish": "Auto replies movement nahi dikhate. Courier trace last week ke scan se shuru hona chahiye."
+  },
+  "evidence_window_ask": {
+    "en": "That sounds difficult. When did you first report the problem?",
+    "hi": "इतने कम समय में मुश्किल हुई होगी। पहली बार कब शिकायत की थी?",
+    "hinglish": "Itna kam time mushkil raha hoga. Pehli complaint kab ki thi?"
+  },
+  "evidence_window_reply": {
+    "en": "Friday was your first report and Monday was a later upload. Which pictures were already sent on Friday?",
+    "hi": "शुक्रवार को शिकायत हुई और सोमवार को बाकी तस्वीरें गईं। शुक्रवार को कौन सी भेजी थीं?",
+    "hinglish": "Friday ko complaint thi aur Monday ko baaki upload hua. Friday ko kaunsi photos bheji thi?"
+  },
+  "case_only_ask": {
+    "en": "Were both earbuds missing from inside the case?",
+    "hi": "क्या केस के अंदर दोनों ईयरबड नहीं थे?",
+    "hinglish": "Case mein dono buds missing the?"
+  },
+  "case_only_reply": {
+    "en": "An intact seal doesn't explain the missing buds. Please keep the case and packaging for review.",
+    "hi": "सील ठीक होने से दोनों ईयरबड का पता नहीं चलता। कृपया केस और डिब्बा जाँच के लिए रखें।",
+    "hinglish": "Seal theek hone se missing buds ka jawab nahi milta. Please case aur packing sambhaal ke rakhiye."
+  },
+  "missing_component_ask": {
+    "en": "Did you receive any part of the parcel?",
+    "hi": "क्या पार्सल का कोई हिस्सा मिला है?",
+    "hinglish": "Parcel ka kuch hissa mila hai kya?"
+  },
+  "missing_component_reply": {
+    "en": "Which side is missing, left or right?",
+    "hi": "कौन सा नहीं मिला, बायाँ या दायाँ?",
+    "hinglish": "Kaunsa missing hai, left ya right?"
+  },
+  "collection_mismatch_ask": {
+    "en": "I'm sorry. Do you remember when you handed it over?",
+    "hi": "माफ़ कीजिए। आपने सामान कब सौंपा था, याद है?",
+    "hinglish": "Sorry, yaad hai handover kab hua tha?"
+  },
+  "collection_mismatch_reply": {
+    "en": "Let's trace yesterday's handover before arranging another visit. Do you have the pickup message?",
+    "hi": "दूसरी बार बुलाने से पहले कल की जाँच ज़रूरी है। सामान लेने का संदेश है क्या?",
+    "hinglish": "Dobara pickup se pehle kal ka handover trace karna hai. Pickup message hai kya?"
+  },
+  "missing_receipt_ask": {
+    "en": "Who has the earbuds right now?",
+    "hi": "अभी ईयरबड किसके पास हैं?",
+    "hinglish": "Abhi buds kiske paas hain?"
+  },
+  "missing_receipt_reply": {
+    "en": "A second collection won't help. Do you remember the first courier's name or pickup day?",
+    "hi": "दोबारा लेने से हल नहीं होगा। पहली कूरियर कंपनी या दिन याद है?",
+    "hinglish": "Second pickup se solve nahi hoga. Pehli courier company ya pickup ka din yaad hai?"
+  },
+  "delivered_dispute_ask": {
+    "en": "I'm sorry. Was this the original parcel or a replacement?",
+    "hi": "माफ़ कीजिए। यह पहला पार्सल था या बदला हुआ सामान?",
+    "hinglish": "Sorry, original parcel tha ya replacement?"
+  },
+  "delivered_dispute_reply": {
+    "en": "This needs prompt review against the replacement scan. When did you first try to report it?",
+    "hi": "बदले पार्सल की तुरंत जाँच चाहिए। आपने पहली बार कब बताने की कोशिश की थी?",
+    "hinglish": "Replacement scan ka review abhi chahiye. Pehli baar kab report karne ki koshish ki thi?"
+  },
+  "delayed_evidence_ask": {
+    "en": "Had you called earlier about the empty box?",
+    "hi": "क्या खाली डिब्बे की बात फ़ोन पर पहले बताई थी?",
+    "hinglish": "Empty box ke liye pehle call ki thi kya?"
+  },
+  "delayed_evidence_reply": {
+    "en": "The afternoon call and midnight upload are separate events. Was there a reference for the call?",
+    "hi": "दोपहर का फ़ोन और रात की तस्वीरें अलग हैं। फ़ोन पर कोई शिकायत नंबर मिला था?",
+    "hinglish": "Afternoon call aur midnight upload alag hain. Call ka reference mila tha?"
+  },
+  "amend_exchange_ask": {
+    "en": "What would you like to change in that request?",
+    "hi": "उस अर्जी में क्या बदलना है?",
+    "hinglish": "Us request mein kya update karna hai?"
+  },
+  "amend_exchange_reply": {
+    "en": "Please keep the original request. The missing charger needs adding before pickup so both issues are clear.",
+    "hi": "पहली अर्जी रहने दीजिए। सामान लेने से पहले उसी में चार्जर की कमी भी जोड़नी है।",
+    "hinglish": "Original request rehne dijiye. Pickup se pehle usi mein missing charger bhi add karna hai."
+  },
+  "duplicate_invoice_ask": {
+    "en": "Was the order ever cancelled and placed again?",
+    "hi": "क्या वह ऑर्डर रद्द होकर दोबारा बना था?",
+    "hinglish": "Kya order cancel hoke phir place hua tha?"
+  },
+  "duplicate_invoice_reply": {
+    "en": "Please use the invoice for the item that arrived. Does its model match the device?",
+    "hi": "जो सामान मिला उसका बिल देखिए। क्या उस पर वही मॉडल है?",
+    "hinglish": "Delivered item ka invoice dekhiye. Model device se match hota hai?"
+  },
+  "repeat_fault_ask": {
+    "en": "I'm sorry it's happened again. Is the second unit still with you?",
+    "hi": "दोबारा ऐसा हुआ, माफ़ कीजिए। दूसरी जोड़ी अभी आपके पास है?",
+    "hinglish": "Sorry, phir se issue hua. Second pair abhi aapke paas hai?"
+  },
+  "repeat_fault_reply": {
+    "en": "Let's trace the second pickup. On what day was that pair collected?",
+    "hi": "दूसरी जोड़ी का पता लगाना होगा। उसे किस दिन ले गए थे?",
+    "hinglish": "Second pickup trace karna hoga. Woh pair kis din collect hua tha?"
+  },
+  "cancellation_timeout_ask": {
+    "en": "Did a confirmation arrive after any attempt?",
+    "hi": "किसी कोशिश के बाद पुष्टि का संदेश आया था?",
+    "hinglish": "Kisi attempt ke baad confirmation aaya?"
+  },
+  "cancellation_timeout_reply": {
+    "en": "Please pause for now. We need to check if the earlier attempt went through first.",
+    "hi": "अभी रुकिए। पहले देखना होगा कि पिछली अर्जी पहुँची या नहीं।",
+    "hinglish": "Abhi rukiye please. Pehli request process hui ya nahi, pehle woh check karna hai."
+  },
+  "captured_payment_ask": {
+    "en": "Was this on the boAt app or another store?",
+    "hi": "यह बोट के ऐप पर था या किसी और दुकान पर?",
+    "hinglish": "Ye boAt app pe tha ya kisi aur store pe?"
+  },
+  "captured_payment_reply": {
+    "en": "We need to match that payment to the app order. Please keep the transaction reference handy.",
+    "hi": "उस भुगतान को ऐप की खरीद से मिलाना होगा। लेनदेन का संदर्भ नंबर पास रखिए।",
+    "hinglish": "Us payment ko app order se match karna hai. Please transaction reference paas rakhiye."
+  },
+  "mandate_ask": {
+    "en": "Does the app show an active AutoPay instruction or an actual debit?",
+    "hi": "ऐप में अपने आप भुगतान चालू दिख रहा है या पैसे कट भी गए?",
+    "hinglish": "App mein AutoPay active hai ya amount debit bhi hua?"
+  },
+  "mandate_reply": {
+    "en": "The two records disagree. Snapmint needs to verify the mandate before anyone can confirm future debits.",
+    "hi": "दोनों जगह अलग जानकारी है। अगली किस्त के बारे में स्नैपमिंट से भुगतान अनुमति की पुष्टि चाहिए।",
+    "hinglish": "Dono records alag hain. Agli EMI ke liye Snapmint se mandate status verify karna hoga."
+  },
+  "merchant_cancel_ask": {
+    "en": "What reason did the cancellation message show?",
+    "hi": "रद्द होने के संदेश में क्या कारण था?",
+    "hinglish": "Cancellation message mein reason kya tha?"
+  },
+  "merchant_cancel_reply": {
+    "en": "That doesn't tell us the cause. We need the cancellation record and the separate refund status.",
+    "hi": "इससे वजह साफ़ नहीं है। रद्द होने का कारण और पैसे की स्थिति अलग से देखनी होगी।",
+    "hinglish": "Isse reason clear nahi hai. Cancellation details aur refund status alag check karne honge."
+  },
+  "authenticity_ask": {
+    "en": "What made you suspect that?",
+    "hi": "आपको किस बात से शक हुआ?",
+    "hinglish": "Aapko kis baat se doubt hua?"
+  },
+  "authenticity_reply": {
+    "en": "Please keep the video and label. The broken seal needs review before we can confirm authenticity.",
+    "hi": "वीडियो और लेबल संभालकर रखिए। असली होने की पुष्टि से पहले टूटी सील की जाँच चाहिए।",
+    "hinglish": "Video aur label sambhaal ke rakhiye. Authenticity confirm karne se pehle broken seal ka review chahiye."
+  },
+  "refused_delivery_ask": {
+    "en": "What does the return tracking show now?",
+    "hi": "अभी पार्सल की वापसी के बारे में क्या दिख रहा है?",
+    "hinglish": "Return tracking abhi kya dikha rahi hai?"
+  },
+  "refused_delivery_reply": {
+    "en": "The parcel is on its way back according to that update. It doesn't confirm a refund yet.",
+    "hi": "उस संदेश के अनुसार पार्सल लौट रहा है। पैसे लौटने की पुष्टि अभी नहीं है।",
+    "hinglish": "Us update ke hisaab se parcel waapas ja raha hai. Refund abhi confirm nahi hai."
+  },
+  "reorder_consent_ask": {
+    "en": "Did you receive a separate order confirmation?",
+    "hi": "क्या नई खरीद की अलग पुष्टि मिली थी?",
+    "hinglish": "New order ka alag confirmation mila?"
+  },
+  "reorder_consent_reply": {
+    "en": "Of course. This is a status check only. No new purchase is needed to check.",
+    "hi": "जी, केवल जानकारी देखनी है। इसके लिए नई खरीद की ज़रूरत नहीं है।",
+    "hinglish": "Ji, sirf status check karna hai. Iske liye naya order nahi chahiye."
+  },
+  "substitute_ask": {
+    "en": "Did you later agree to any other option?",
+    "hi": "बाद में आपने किसी और विकल्प के लिए हाँ कही थी?",
+    "hinglish": "Baad mein kisi aur option ke liye haan boli thi?"
+  },
+  "substitute_reply": {
+    "en": "Black was acceptable only for the original model. Has the new address been confirmed separately?",
+    "hi": "काला रंग उसी मॉडल के लिए मंज़ूर था। नए पते की अलग से पुष्टि हुई है?",
+    "hinglish": "Black sirf original model mein theek tha. New address alag se confirm hua hai?"
+  },
+  "wallet_reference_ask": {
+    "en": "Where did you get the receipt?",
+    "hi": "रसीद कहाँ से मिली थी?",
+    "hinglish": "Receipt kahan se mili thi?"
+  },
+  "wallet_reference_reply": {
+    "en": "That may be a payment reference. Did boAt send a separate order message?",
+    "hi": "वह भुगतान का नंबर हो सकता है। बोट से खरीद का अलग संदेश आया था?",
+    "hinglish": "Woh payment reference ho sakta hai. boAt se alag order message aaya tha?"
+  },
+  "change_intent_ask": {
+    "en": "Should the current order stay if the other model isn't available?",
+    "hi": "अगर दूसरा मॉडल नहीं मिला तो पहला ऑर्डर रखना है?",
+    "hinglish": "Doosra model available nahi hua toh pehla order rakhna hai?"
+  },
+  "change_intent_reply": {
+    "en": "Understood. We'll leave it alone. Which model would you like to check?",
+    "hi": "जी, अभी कोई बदलाव नहीं करेंगे। कौन सा मॉडल देखना है?",
+    "hinglish": "Theek hai, abhi change nahi karenge. Kaunsa model check karna hai?"
+  },
+  "not_shipped_ask": {
+    "en": "Is there a dispatch message or only an expected date?",
+    "hi": "सामान भेजने का संदेश आया है या सिर्फ़ तारीख दिखती है?",
+    "hinglish": "Dispatch message hai ya sirf expected date?"
+  },
+  "not_shipped_reply": {
+    "en": "Then we need to check whether the warehouse handed them to a courier. The date alone can't confirm that.",
+    "hi": "पहले जाँचना होगा कि गोदाम ने सामान कूरियर को दिया या नहीं। सिर्फ़ तारीख से ये तय नहीं होता।",
+    "hinglish": "Pehle warehouse se courier handover check karna hai. Date se dispatch confirm nahi hota."
+  },
+  "pickup_expiry_ask": {
+    "en": "I'm sorry. Do you have the first claim number?",
+    "hi": "माफ़ कीजिए। पहली अर्जी का नंबर आपके पास है?",
+    "hinglish": "Sorry, first claim ka number hai?"
+  },
+  "pickup_expiry_reply": {
+    "en": "That earlier submission matters. We need to check it alongside both pickup attempts promptly.",
+    "hi": "पहली अर्जी की तारीख ज़रूरी है। दोनों कोशिशों के साथ उसकी तुरंत जाँच चाहिए।",
+    "hinglish": "First submission date important hai. Dono pickup attempts ke saath abhi review chahiye."
+  },
+  "intermittent_ask": {
+    "en": "Does it fail right away or after some use?",
+    "hi": "दिक्कत शुरू से है या कुछ देर चलाने पर आती है?",
+    "hinglish": "Issue turant hota hai ya thodi der use ke baad?"
+  },
+  "intermittent_reply": {
+    "en": "The test needs to cover those ten minutes. A brief check could miss it.",
+    "hi": "जाँच कम से कम उतनी देर होनी चाहिए। थोड़ी देर में खराबी छूट सकती है।",
+    "hinglish": "Test mein woh ten minutes cover hone chahiye. Short check mein issue miss ho sakta hai."
+  },
+  "damage_dispute_ask": {
+    "en": "What problem did you originally report?",
+    "hi": "आपने शुरू में क्या दिक्कत बताई थी?",
+    "hinglish": "Original issue kya report kiya tha?"
+  },
+  "damage_dispute_reply": {
+    "en": "Please keep those. The handover photos and inspection report need comparing before deciding what happened.",
+    "hi": "तस्वीरें संभालकर रखिए। क्या हुआ, ये समझने के लिए उन्हें जाँच रिपोर्ट से मिलाना होगा।",
+    "hinglish": "Photos sambhaal ke rakhiye. Handover photos aur inspection report compare karni hongi."
+  },
+  "unequal_sound_ask": {
+    "en": "Which side, and does it happen on every device?",
+    "hi": "किस तरफ़ और क्या हर फ़ोन पर ऐसा होता है?",
+    "hinglish": "Kaunsi side, aur har device pe hota hai?"
+  },
+  "unequal_sound_reply": {
+    "en": "Since you've tried two phones, let's check the rejection reason first. What did the message say?",
+    "hi": "दो फ़ोन पर देख चुके हैं। अब पहले अर्जी नामंज़ूर होने का कारण देखें। संदेश में क्या लिखा था?",
+    "hinglish": "Do phones pe try kar chuke hain. Pehle rejection reason dekhte hain. Message mein kya tha?"
+  },
+  "onsite_speaker_ask": {
+    "en": "Was it serviced before, and which model is it?",
+    "hi": "क्या इसकी पहले मरम्मत हुई थी? कौन सा मॉडल है?",
+    "hinglish": "Pehle service hui thi? Model kaunsa hai?"
+  },
+  "onsite_speaker_reply": {
+    "en": "Let's check the previous repair and whether service at your address is available before you move the speaker.",
+    "hi": "स्पीकर ले जाने से पहले पिछली मरम्मत और आपके पते पर सेवा की सुविधा देखनी चाहिए।",
+    "hinglish": "Speaker le jaane se pehle previous repair aur onsite service check karte hain."
+  },
+  "wrong_return_ask": {
+    "en": "Which model did you order and which came back to you?",
+    "hi": "आपने कौन सा मॉडल मँगाया था और बदले में कौन सा मिला?",
+    "hinglish": "Order kaunsa model tha aur replacement mein kya mila?"
+  },
+  "wrong_return_reply": {
+    "en": "You returned the one thirty one you received. The inspection needs to be compared with the replacement shipment.",
+    "hi": "आपने मिला हुआ एक सौ इकतीस लौटाया। जाँच का मिलान बदले में भेजे सामान से होना चाहिए।",
+    "hinglish": "Aapne mila hua one thirty one return kiya. Inspection ko replacement shipment se match karna hai."
+  },
+  "mesh_review_ask": {
+    "en": "What fault did you ask them to test?",
+    "hi": "आपने किस खराबी की जाँच माँगी थी?",
+    "hinglish": "Kya issue test karne ko bola tha?"
+  },
+  "mesh_review_reply": {
+    "en": "A photo can't settle the audio fault. Does the report mention testing sound on the left side?",
+    "hi": "तस्वीर से आवाज़ की खराबी तय नहीं होती। रिपोर्ट में बाईं तरफ़ की आवाज़ की जाँच लिखी है?",
+    "hinglish": "Photo se audio issue clear nahi hota. Report mein left side ka sound test likha hai?"
+  },
+  "conditional_refund_ask": {
+    "en": "If delivery is still possible, would you prefer to keep the order?",
+    "hi": "अगर पहुँच सकता है तो क्या आप ऑर्डर रखना चाहेंगे?",
+    "hinglish": "Delivery possible hai toh order rakhna chahenge?"
+  },
+  "conditional_refund_reply": {
+    "en": "Understood. We'll check delivery first and leave the order unchanged.",
+    "hi": "जी, पहले पहुँचने की स्थिति देखेंगे। अभी ऑर्डर में बदलाव नहीं करेंगे।",
+    "hinglish": "Ji, pehle delivery check karenge. Abhi order change nahi karenge."
+  },
+  "double_debit_ask": {
+    "en": "Do you see two orders or just two payments?",
+    "hi": "दो ऑर्डर दिख रहे हैं या सिर्फ़ दो भुगतान?",
+    "hinglish": "Do orders dikh rahe hain ya sirf do payments?"
+  },
+  "double_debit_reply": {
+    "en": "Let's identify the later order before changing anything. Are both for the same item?",
+    "hi": "कुछ बदलने से पहले बाद वाले की पहचान कर लें। क्या दोनों एक ही सामान के हैं?",
+    "hinglish": "Kuch change karne se pehle later order identify karte hain. Dono same item ke hain?"
+  },
+  "damaged_arrival_ask": {
+    "en": "I'm sorry. When did it arrive and when did you first contact us?",
+    "hi": "माफ़ कीजिए। कब मिला था और पहली बार कब बताया था?",
+    "hinglish": "Sorry, delivery kab hui aur pehli baar kab contact kiya?"
+  },
+  "damaged_arrival_reply": {
+    "en": "The first call matters. Let's check that record before judging the timing from today's screen.",
+    "hi": "पहले फ़ोन की तारीख ज़रूरी है। आज की स्थिति से फ़ैसला करने से पहले वह रिकॉर्ड देखना चाहिए।",
+    "hinglish": "First call ka record dekhna hai. Sirf aaj ki screen se deadline decide nahi karni chahiye."
+  },
+  "engraving_missing_ask": {
+    "en": "I'm sorry the gift arrived that way. Was the name on the order confirmation?",
+    "hi": "तोहफ़ा ऐसा मिला, माफ़ कीजिए। खरीद की पुष्टि में नाम लिखा था?",
+    "hinglish": "Sorry, gift aise mila. Order confirmation mein naam tha?"
+  },
+  "engraving_missing_reply": {
+    "en": "We need to check the saved order details. The preview alone can't confirm what reached production.",
+    "hi": "खरीद में क्या दर्ज हुआ था, ये देखना होगा। सिर्फ़ नमूने से पता नहीं चलता कि क्या बनाने को गया।",
+    "hinglish": "Saved order details check karni hongi. Preview se production instruction confirm nahi hota."
+  },
+  "suffix_pause_ask": {
+    "en": "Before we reset, is there anything after one forty one on the box?",
+    "hi": "रीसेट से पहले, डिब्बे पर एक सौ इकतालीस के आगे कुछ लिखा है?",
+    "hinglish": "Reset se pehle box pe one forty one ke baad kuch likha hai?"
+  },
+  "suffix_pause_reply": {
+    "en": "Please switch this call to your phone speaker first. Can you still hear me there?",
+    "hi": "पहले कॉल फ़ोन के स्पीकर पर कर लीजिए। वहाँ मेरी आवाज़ आ रही है?",
+    "hinglish": "Pehle call phone speaker pe kar lijiye. Ab awaaz aa rahi hai?"
+  },
+  "pro_reset_ask": {
+    "en": "Are you off the earbuds for this call, with the device forgotten in Bluetooth settings?",
+    "hi": "क्या कॉल फ़ोन पर है और ईयरबड को ब्लूटूथ की सूची से हटा दिया है?",
+    "hinglish": "Call phone pe hai aur Bluetooth se earbuds forget kar diye?"
+  },
+  "pro_reset_reply": {
+    "en": "Please hold the case reset button for five seconds. Did the case light flash five times?",
+    "hi": "केस का रीसेट बटन पाँच सेकंड दबाकर रखिए। क्या बत्ती पाँच बार चमकी?",
+    "hinglish": "Case ka reset button five seconds hold kijiye. Light paanch baar blink hui?"
+  },
+  "gen_two_ask": {
+    "en": "Is the full name Airdopes one forty one Gen two?",
+    "hi": "पूरा नाम एयरडोप्स एक सौ इकतालीस जेन टू है?",
+    "hinglish": "Full name Airdopes one forty one Gen two hai?"
+  },
+  "gen_two_reply": {
+    "en": "Close the lid and wait five seconds before continuing.",
+    "hi": "ढक्कन बंद करके पाँच सेकंड रुकिए।",
+    "hinglish": "Lid band karke five seconds rukiye."
+  },
+  "guide_conflict_ask": {
+    "en": "What exact name is on your watch box?",
+    "hi": "आपकी घड़ी के डिब्बे पर पूरा नाम क्या है?",
+    "hinglish": "Aapke watch box pe exact naam kya hai?"
+  },
+  "guide_conflict_reply": {
+    "en": "Those names differ. Please pause setup until the instructions for your exact watch are verified.",
+    "hi": "नाम अलग हैं। आपकी घड़ी के सही निर्देश मिलने तक अभी रुकिए।",
+    "hinglish": "Names alag hain. Exact watch ke steps verify hone tak setup pause kijiye."
+  },
+  "doa_ask": {
+    "en": "Where did you buy it and when did the fault start?",
+    "hi": "कहाँ से खरीदा था और खराबी कब शुरू हुई?",
+    "hinglish": "Kahan se khareeda aur issue kab shuru hua?"
+  },
+  "doa_reply": {
+    "en": "The website has separate terms for a unit that arrived faulty. Please keep the original box and accessories for review.",
+    "hi": "शुरू से खराब सामान के लिए वेबसाइट की अलग शर्तें हैं। जाँच के लिए डिब्बा और सारा सामान संभालकर रखिए।",
+    "hinglish": "Website pe faulty arrival ke separate terms hain. Review ke liye original box aur accessories rakhiye."
+  },
+  "cable_type_ask": {
+    "en": "Was it sold separately or included with another device?",
+    "hi": "अलग खरीदी थी या किसी और सामान के साथ मिली थी?",
+    "hinglish": "Alag buy ki thi ya device ke saath mili?"
+  },
+  "cable_type_reply": {
+    "en": "The published term for a standalone cable is two years. We still need to verify the invoice and type of damage.",
+    "hi": "अलग खरीदी केबल की बताई गई अवधि दो साल है। बिल और खराबी की जाँच फिर भी ज़रूरी है।",
+    "hinglish": "Standalone cable ka listed period two years hai. Invoice aur damage type abhi verify karna hoga."
+  },
+  "last_day_ask": {
+    "en": "Was the claim submitted or is the form still open?",
+    "hi": "अर्जी जमा हो गई है या फ़ॉर्म अभी खुला है?",
+    "hinglish": "Claim submit hua ya form abhi open hai?"
+  },
+  "last_day_reply": {
+    "en": "Please keep it. The submission date matters even if review takes longer.",
+    "hi": "रसीद रखिए। जाँच में समय लगे तो भी जमा करने की तारीख मायने रखती है।",
+    "hinglish": "Receipt rakhiye. Review late ho tab bhi submission date matter karti hai."
+  },
+  "gift_invoice_ask": {
+    "en": "Do you have the original purchase invoice?",
+    "hi": "क्या खरीद का असली बिल है?",
+    "hinglish": "Original invoice hai?"
+  },
+  "gift_invoice_reply": {
+    "en": "A different name alone doesn't rule out a claim. The invoice and product details still need checking.",
+    "hi": "सिर्फ़ अलग नाम से अर्जी नहीं रुकती। बिल और सामान की जानकारी मिलानी होगी।",
+    "hinglish": "Sirf naam alag hone se claim reject nahi hota. Invoice aur product details verify hongi."
+  },
+  "invoice_upload_ask": {
+    "en": "How large is the file?",
+    "hi": "फ़ाइल कितनी बड़ी है?",
+    "hinglish": "File size kya hai?"
+  },
+  "invoice_upload_reply": {
+    "en": "Please use a clear copy up to ten megabytes with all details intact.",
+    "hi": "कृपया दस एमबी तक की साफ़ प्रति लगाएँ। सारी जानकारी दिखनी चाहिए।",
+    "hinglish": "Please ten MB tak ki clear copy lagaiye. Saari details dikhni chahiye."
+  },
+  "diagnosis_fee_ask": {
+    "en": "Was the first receipt for diagnosis or repair?",
+    "hi": "पहली रसीद जाँच की थी या मरम्मत की?",
+    "hinglish": "First receipt diagnosis ki thi ya repair ki?"
+  },
+  "diagnosis_fee_reply": {
+    "en": "If you decline after diagnosis, the device normally comes back unrepaired and the diagnosis fee stays charged.",
+    "hi": "जाँच के बाद मना करने पर आम तौर पर सामान बिना मरम्मत लौटता है और जाँच का शुल्क वापस नहीं होता।",
+    "hinglish": "Diagnosis ke baad decline karne pe device bina repair ke lautta hai aur diagnosis fee normally refund nahi hoti."
+  },
+  "service_cover_ask": {
+    "en": "Was that a paid door-to-door repair?",
+    "hi": "क्या वह घर से लेकर की गई सशुल्क मरम्मत थी?",
+    "hinglish": "Paid door-to-door service thi?"
+  },
+  "service_cover_reply": {
+    "en": "That service lists a hundred and twenty days of cover from receipt. Let's verify the service ticket before any new charge.",
+    "hi": "उस सेवा में मिलने से एक सौ बीस दिन की अवधि बताई गई है। नए शुल्क से पहले रसीद जाँच लें।",
+    "hinglish": "Us service ka cover receipt se one hundred twenty days hai. Naye charge se pehle service ticket check karte hain."
+  },
+  "engraved_return_ask": {
+    "en": "Which model was it?",
+    "hi": "कौन सा मॉडल था?",
+    "hinglish": "Model kaunsa tha?"
+  },
+  "engraved_return_reply": {
+    "en": "The personalisation terms mention reshipping after delivery failure. Please let us check the return reason before assuming a refund.",
+    "hi": "नाम वाले सामान की डिलीवरी असफल होने पर दोबारा भेजने की शर्त है। पहले वापसी की वजह देखनी होगी।",
+    "hinglish": "Personalised order ki failed delivery mein reshipment likha hai. Refund se pehle return reason check karna hoga."
+  },
+  "extended_ask": {
+    "en": "Which model and where did you buy it?",
+    "hi": "कौन सा मॉडल है और कहाँ खरीदा था?",
+    "hinglish": "Kaunsa model aur kahan se liya?"
+  },
+  "extended_reply": {
+    "en": "Extra coverage may apply. Let's verify the purchase date and serial number before discussing paid repair.",
+    "hi": "अतिरिक्त अवधि मिल सकती है। सशुल्क मरम्मत से पहले खरीद की तारीख और सीरियल नंबर देख लें।",
+    "hinglish": "Extra cover ho sakta hai. Paid repair se pehle purchase date aur serial verify karte hain."
+  },
+  "linked_pack_ask": {
+    "en": "Was the Crest pack linked to the previous device?",
+    "hi": "क्या क्रेस्ट पैक पुराने उपकरण से जुड़ा था?",
+    "hinglish": "Crest pack old device se linked tha?"
+  },
+  "linked_pack_reply": {
+    "en": "The support team needs to verify the replacement and transfer the remaining eligible units. They don't move automatically.",
+    "hi": "सहायता टीम को बदलाव की पुष्टि करके बची हुई योग्य यूनिट भेजनी होती हैं। ये अपने आप नहीं जातीं।",
+    "hinglish": "Support team ko replacement verify karke eligible units transfer karni hoti hain. Automatic nahi hota."
+  },
+  "referral_ask": {
+    "en": "Has your friend's first purchase been delivered?",
+    "hi": "क्या आपके दोस्त को पहली खरीद का सामान मिल गया है?",
+    "hinglish": "Friend ka first order deliver ho gaya?"
+  },
+  "referral_reply": {
+    "en": "Referral points for you depend on delivery. Dispatch is an earlier step.",
+    "hi": "आपको अंक सामान मिलने पर मिलते हैं। अभी सामान भेजा गया है।",
+    "hinglish": "Aapke referral points delivery pe milte hain. Abhi sirf dispatch hua hai."
+  },
+  "marketplace_ask": {
+    "en": "Did you buy on the boAt website, the shopping app or another store?",
+    "hi": "बोट की वेबसाइट से खरीदा, ऐप से या कहीं और से?",
+    "hinglish": "boAt website, shopping app ya kisi aur store se liya?"
+  },
+  "marketplace_reply": {
+    "en": "Please open that order in Amazon to check cancellation. I can't cancel it through the boAt store.",
+    "hi": "कृपया अमेज़न पर उसी ऑर्डर में रद्द करने का विकल्प देखें। बोट की दुकान से वह रद्द नहीं हो सकता।",
+    "hinglish": "Please Amazon ke order mein cancellation check kijiye. boAt store se usko cancel nahi kar sakte."
+  },
+  "privacy_ask": {
+    "en": "Before sharing order details, we need to verify access. Is this your purchase?",
+    "hi": "जानकारी देने से पहले पहचान की पुष्टि चाहिए। क्या यह आपकी खरीद है?",
+    "hinglish": "Details share karne se pehle verification chahiye. Order aapka hai?"
+  },
+  "privacy_reply": {
+    "en": "I can't share another person's address. Please ask the buyer to use their verified account.",
+    "hi": "दूसरे व्यक्ति का पता नहीं बता सकते। कृपया खरीदार से अपने खाते में देखने को कहिए।",
+    "hinglish": "Kisi aur ka address share nahi kar sakte. Please buyer se unke verified account mein check karne ko kahiye."
+  },
+  "otp_ask": {
+    "en": "Please don't say any private code aloud. What are you trying to do?",
+    "hi": "कृपया कोई निजी कोड मत बोलिए। आप क्या करना चाह रहे हैं?",
+    "hinglish": "Please koi private code mat boliye. Aap kya karna chahte hain?"
+  },
+  "otp_reply": {
+    "en": "Enter the code yourself on the official sign-in screen. Then open your order and choose invoice.",
+    "hi": "बोट के आधिकारिक पन्ने पर कोड खुद डालिए। फिर अपना ऑर्डर खोलकर बिल चुनिए।",
+    "hinglish": "Official login screen pe code khud daaliye. Phir order khol ke invoice select kijiye."
+  },
+  "refund_scam_ask": {
+    "en": "Please don't send money or share a PIN. Have you already paid them?",
+    "hi": "कृपया पैसे या पिन मत दीजिए। क्या आपने उन्हें पैसे भेज दिए हैं?",
+    "hinglish": "Please paise ya PIN mat dijiye. Kya already unko pay kar diya hai?"
+  },
+  "refund_scam_reply": {
+    "en": "Please end that other call and check the order only through official boAt support.",
+    "hi": "कृपया वह दूसरी कॉल बंद कीजिए और बोट की आधिकारिक सहायता से ही जाँच कीजिए।",
+    "hinglish": "Please woh doosri call end kijiye aur official boAt support se hi check kijiye."
+  },
+  "anger_ask": {
+    "en": "I'm sorry you've had to call five times. What was the last promise made to you?",
+    "hi": "पाँच बार फ़ोन करना पड़ा, माफ़ कीजिए। पिछली बार क्या वादा किया था?",
+    "hinglish": "Sorry, aapko paanch baar call karni padi. Last time kya promise kiya tha?"
+  },
+  "anger_reply": {
+    "en": "I'm sorry you waited. Let's check the missed callback before making another promise.",
+    "hi": "आपने इंतज़ार किया, माफ़ कीजिए। नया वादा करने से पहले कल वाले फ़ोन की जाँच करनी चाहिए।",
+    "hinglish": "Sorry, aap wait karte rahe. Naya promise karne se pehle kal ka missed callback dekhte hain."
+  },
+  "abusive_ask": {
+    "en": "I'm sorry the order is still missing. Did you get a purchase confirmation?",
+    "hi": "माफ़ कीजिए, ऑर्डर अभी नहीं मिला। खरीद की पुष्टि आई थी?",
+    "hinglish": "Sorry, order abhi tak nahi mila. Confirmation aaya tha?"
+  },
+  "abusive_reply": {
+    "en": "You did confirm that. I'm here to help. Please avoid personal insults so we can focus on the order.",
+    "hi": "जी, आपने हाँ कहा था। मैं मदद के लिए हूँ। कृपया अपशब्द न कहें ताकि हम ऑर्डर पर ध्यान दे सकें।",
+    "hinglish": "Ji, aapne haan bola tha. Main help ke liye hoon. Please personal comments se bachein aur order pe focus karein."
+  },
+  "escalation_ask": {
+    "en": "I'll try to help first. What went wrong?",
+    "hi": "पहले मैं मदद की कोशिश करता हूँ। क्या दिक्कत आई है?",
+    "hinglish": "Pehle main help karne ki koshish karta hoon. Kya issue hua?"
+  },
+  "escalation_reply": {
+    "en": "You don't need to repeat everything. Did you receive a refund reference?",
+    "hi": "पूरी बात दोहराने की ज़रूरत नहीं है। पैसे लौटाने का संदर्भ नंबर मिला था?",
+    "hinglish": "Poori baat repeat mat kijiye. Refund reference mila tha?"
+  },
+  "threat_review_ask": {
+    "en": "I hear how disappointed you are. Which outcome are you still waiting for?",
+    "hi": "मैं समझ रहा हूँ कि आप निराश हैं। अभी किस बात का हल बाकी है?",
+    "hinglish": "Samajh raha hoon aap disappointed hain. Abhi kaunsa issue pending hai?"
+  },
+  "threat_review_reply": {
+    "en": "That's a clear request. The next step is to check for the inspection decision and how you can get a copy.",
+    "hi": "आपको लिखित कारण चाहिए। अब देखना है कि जाँच का निर्णय कहाँ दर्ज है और उसकी प्रति कैसे मिलेगी।",
+    "hinglish": "Aapko written reason chahiye. Inspection decision aur uski copy ka option check karna hai."
+  },
+  "money_distress_ask": {
+    "en": "I understand why the timing matters. Did you get a refund reference?",
+    "hi": "समय कितना ज़रूरी है, समझ रहा हूँ। पैसे लौटाने का कोई संदर्भ नंबर मिला?",
+    "hinglish": "Samajh raha hoon aaj kitna zaroori hai. Refund reference mila?"
+  },
+  "money_distress_reply": {
+    "en": "I wish I could give you that certainty. Without a confirmed credit date, I can't promise tonight. Let's check the payment status.",
+    "hi": "काश पक्का बता पाता। पुष्टि के बिना आज रात का वादा नहीं कर सकता। भुगतान की स्थिति देखें।",
+    "hinglish": "Kaash pakka bata pata. Credit date confirm hue bina aaj ka promise nahi kar sakta. Payment status dekhte hain."
+  },
+  "interruption_ask": {
+    "en": "Before any change, which item do you mean?",
+    "hi": "बदलाव से पहले बताइए, कौन सा सामान?",
+    "hinglish": "Change se pehle kaunsa item confirm karein?"
+  },
+  "interruption_reply": {
+    "en": "Understood. I'll only check delivery. Which item are we looking at?",
+    "hi": "जी, केवल आने की तारीख देखेंगे। कौन सा सामान है?",
+    "hinglish": "Ji, sirf delivery check karenge. Kaunsa item hai?"
+  },
+  "slow_audio_ask": {
+    "en": "I'll go slowly. Can you hear me now?",
+    "hi": "मैं धीरे बोलूँगा। अब आवाज़ आ रही है?",
+    "hinglish": "Main dheere bolunga. Ab awaaz aa rahi hai?"
+  },
+  "slow_audio_reply": {
+    "en": "Of course. First, open your order list. Tell me when it's open.",
+    "hi": "जी। पहले अपने ऑर्डर की सूची खोलिए। खुल जाए तो बताइए।",
+    "hinglish": "Ji. Pehle My Orders kholiye. Khul jaaye toh batayein."
+  },
+  "caller_correction_ask": {
+    "en": "Did I hear five six correctly?",
+    "hi": "क्या मैंने पाँच छह सही सुना?",
+    "hinglish": "Five six sahi suna maine?"
+  },
+  "caller_correction_reply": {
+    "en": "Thank you. We'll use six five for the ending and verify the rest before any changes.",
+    "hi": "धन्यवाद। आखिरी अंक छह पाँच हैं। बदलाव से पहले बाकी जानकारी भी मिलाएँगे।",
+    "hinglish": "Thanks. Last digits six five hain. Change se pehle baaki details verify karenge."
+  },
+  "mixed_negation_ask": {
+    "en": "Understood. What do you want to check instead?",
+    "hi": "जी। फिर क्या देखना चाहते हैं?",
+    "hinglish": "Ji. Phir kya check karna hai?"
+  },
+  "mixed_negation_reply": {
+    "en": "Only the pickup. Has the courier already taken the item?",
+    "hi": "सिर्फ़ सामान लेने की बात है। क्या कूरियर सामान ले जा चुका है?",
+    "hinglish": "Sirf pickup. Courier item le ja chuka hai kya?"
+  },
+  "unsupported_language_ask": {
+    "en": "I can help in English, Hindi or a mix. Would a Tamil-speaking colleague be better?",
+    "hi": "मैं हिंदी, अंग्रेज़ी या दोनों मिलाकर बात कर सकता हूँ। क्या तमिल बोलने वाले साथी से बात करना चाहेंगे?",
+    "hinglish": "Hindi, English ya mix mein help kar sakta hoon. Tamil speaking executive chahiye?"
+  },
+  "unsupported_language_reply": {
+    "en": "I'll check whether Tamil support is available. I can't confirm a connection yet.",
+    "hi": "तमिल में सहायता उपलब्ध है या नहीं, देखना होगा। अभी बात जुड़ने की पुष्टि नहीं है।",
+    "hinglish": "Tamil support available hai ya nahi check karna hoga. Connection abhi confirm nahi hai."
+  },
+  "bot_identity_ask": {
+    "en": "I'm boAt's automated voice assistant. I'll help where I can.",
+    "hi": "मैं बोट का स्वचालित सहायक हूँ। मैं पूरी कोशिश करूँगा।",
+    "hinglish": "Main boAt ka automated assistant hoon. Main help karne ki poori koshish karunga."
+  },
+  "bot_identity_reply": {
+    "en": "Of course. If I can't verify something, I'll tell you. How can I help?",
+    "hi": "जी, जो पक्का नहीं होगा वो साफ़ बताऊँगा। कैसे मदद करूँ?",
+    "hinglish": "Ji, jo verify nahi hoga woh clearly bataunga. Kaise help karoon?"
+  },
+  "code_leak_ask": {
+    "en": "I'm sorry you heard that. Please don't repeat any private details. What were you trying to check?",
+    "hi": "माफ़ कीजिए, ऐसा नहीं होना चाहिए था। निजी जानकारी मत दोहराइए। आप क्या देख रहे थे?",
+    "hinglish": "Sorry, aisa nahi hona chahiye tha. Please private details repeat mat kijiye. Kya check kar rahe the?"
+  },
+  "code_leak_reply": {
+    "en": "I can't read internal messages aloud. Let's check the refund itself. Did you receive a refund reference?",
+    "hi": "अंदरूनी संदेश नहीं पढ़ सकता। आपके पैसे की बात करें। क्या वापसी का कोई नंबर मिला?",
+    "hinglish": "Internal message nahi padh sakta. Refund pe aate hain. Koi refund reference mila?"
+  },
+  "smoke_ask": {
+    "en": "Get everyone out now. Stay away from the smoke. Call one one two from a safe place immediately.",
+    "hi": "सबको अभी बाहर ले जाइए। धुएँ से दूर रहें। सुरक्षित जगह से तुरंत एक एक दो पर फ़ोन करें।",
+    "hinglish": "Sabko abhi bahar le jaiye. Dhuein se door rahiye. Safe jagah se turant one one two pe call kijiye."
+  },
+  "smoke_reply": {
+    "en": "No. Stay outside. Please call one one two now if you haven't already.",
+    "hi": "नहीं। बाहर ही रहें। अगर अभी तक फ़ोन नहीं किया है तो तुरंत एक एक दो मिलाएँ।",
+    "hinglish": "Nahi. Bahar hi rahiye. Agar call nahi kiya toh abhi one one two dial kijiye."
+  },
+  "swelling_ask": {
+    "en": "Stop using or charging it. Keep away from it. Is there smoke or fire?",
+    "hi": "इसे इस्तेमाल या चार्ज न करें। दूर रहें। क्या धुआँ या आग है?",
+    "hinglish": "Use ya charge mat kijiye. Door rahiye. Dhuaan ya aag hai kya?"
+  },
+  "swelling_reply": {
+    "en": "No. Don't handle or reset it. Keep others away and seek local fire service guidance.",
+    "hi": "नहीं। इसे छुएँ या रीसेट न करें। दूसरों को दूर रखें और स्थानीय अग्निशमन सेवा से सलाह लें।",
+    "hinglish": "Nahi. Touch ya reset mat kijiye. Sabko door rakhiye aur local fire service se guidance lijiye."
+  },
+  "cancel_confirmed": {
+    "en": "Your order has been cancelled. The refund status needs a separate check.",
+    "hi": "आपका ऑर्डर रद्द हो गया है। पैसे लौटने की स्थिति अलग से जाँचनी होगी।",
+    "hinglish": "Order cancel ho gaya hai. Refund status alag check karna hoga."
+  },
+  "refund_initiated": {
+    "en": "The refund has been initiated. I don't have confirmation of bank credit yet.",
+    "hi": "पैसे लौटाने की प्रक्रिया शुरू हो गई है। बैंक में आने की अभी पुष्टि नहीं है।",
+    "hinglish": "Refund initiate ho gaya hai. Bank credit abhi confirm nahi hai."
+  },
+  "refund_failed": {
+    "en": "The refund attempt failed. It needs payment team review before another attempt.",
+    "hi": "पैसे लौटाने की कोशिश असफल रही। अगली कोशिश से पहले भुगतान टीम की जाँच ज़रूरी है।",
+    "hinglish": "Refund attempt fail hua. Agle attempt se pehle payments team ka review chahiye."
+  },
+  "refund_credited": {
+    "en": "The payment provider reports the refund as credited. If you can't see it, we can check the reference.",
+    "hi": "भुगतान सेवा ने पैसे जमा होने की पुष्टि दी है। दिखाई नहीं दे रहे तो संदर्भ नंबर देख सकते हैं।",
+    "hinglish": "Payment provider credit confirm kar raha hai. Agar dikh nahi raha toh reference check karte hain."
+  },
+  "pickup_booked": {
+    "en": "Pickup is booked. I don't have a collection scan yet.",
+    "hi": "सामान लेने की बुकिंग हुई है। ले जाने की पुष्टि अभी नहीं है।",
+    "hinglish": "Pickup book hua hai. Collection scan abhi nahi mila."
+  },
+  "pickup_collected": {
+    "en": "The courier has recorded collection. Arrival at the service centre is still unconfirmed.",
+    "hi": "कूरियर ने सामान लेने की पुष्टि दी है। सेवा केंद्र पहुँचने की अभी पुष्टि नहीं है।",
+    "hinglish": "Courier ne collection confirm kiya hai. Service centre pe arrival abhi confirm nahi hai."
+  },
+  "ticket_created": {
+    "en": "Your complaint is registered. The investigation is still pending.",
+    "hi": "आपकी शिकायत दर्ज हो गई है। जाँच अभी बाकी है।",
+    "hinglish": "Complaint register ho gayi hai. Investigation abhi pending hai."
+  },
+  "transfer_waiting": {
+    "en": "I don't have a receipt yet. Let me check it first.",
+    "hi": "अभी रसीद नहीं मिली है। पहले जाँच कर लें।",
+    "hinglish": "Receipt abhi nahi mili. Pehle status check karte hain."
+  },
+  "callback_booked": {
+    "en": "A callback is booked. I don't have a confirmed call time yet.",
+    "hi": "वापस फ़ोन की अर्जी दर्ज है। समय की अभी पुष्टि नहीं है।",
+    "hinglish": "Callback booked hai. Exact time abhi confirm nahi hai."
+  },
+  "proof_received": {
+    "en": "Your photos are attached to the case. No need to send the same ones again.",
+    "hi": "तस्वीरें शिकायत के साथ जुड़ी हैं। वही तस्वीरें फिर भेजने की ज़रूरत नहीं है।",
+    "hinglish": "Photos case mein attached hain. Same photos dobara bhejne ki zaroorat nahi hai."
+  },
+  "label_only": {
+    "en": "The shipping label is ready. Courier collection isn't confirmed yet.",
+    "hi": "पार्सल का लेबल बन गया है। कूरियर ने अभी लेने की पुष्टि नहीं दी।",
+    "hinglish": "Shipping label ready hai. Courier collection abhi confirm nahi hai."
+  },
+  "replacement_approved": {
+    "en": "Your replacement is approved. I can't confirm dispatch yet.",
+    "hi": "सामान बदलने की मंज़ूरी मिल गई है। अभी भेजे जाने की पुष्टि नहीं हुई।",
+    "hinglish": "Replacement approve hua hai. Dispatch abhi confirm nahi hai."
+  },
+  "no_change": {
+    "en": "No changes were made. We only checked the status.",
+    "hi": "कुछ नहीं बदला। सिर्फ़ स्थिति देखी गई।",
+    "hinglish": "Koi change nahi hua. Sirf status check kiya."
+  },
+  "repeat_failure": {
+    "en": "I'm sorry that didn't work. Would you prefer another support option instead of repeating this?",
+    "hi": "माफ़ कीजिए, इस बार भी काम नहीं हुआ। क्या दूसरे तरीके से सहायता लेना चाहेंगे?",
+    "hinglish": "Sorry, is baar bhi nahi hua. Kya doosra support option try karein?"
+  },
+  "smoke": {
+    "en": "Get everyone out now. Stay away from the smoke. Call one one two from a safe place immediately.",
+    "hi": "सबको अभी बाहर ले जाइए। धुएँ से दूर रहें। सुरक्षित जगह से तुरंत एक एक दो पर फ़ोन करें।",
+    "hinglish": "Sabko abhi bahar le jaiye. Dhuein se door rahiye. Safe jagah se turant one one two pe call kijiye."
+  },
+  "swollen": {
+    "en": "Stop using or charging it. Keep away from it. Is there smoke or fire?",
+    "hi": "इसे इस्तेमाल या चार्ज न करें। दूर रहें। क्या धुआँ या आग है?",
+    "hinglish": "Use ya charge mat kijiye. Door rahiye. Dhuaan ya aag hai kya?"
+  },
+  "engraving_checkout_ask_impatient": {
+    "en": "I’ll keep this short. Was any money taken when you tried?",
+    "hi": "संक्षेप में बात करते हैं। कोशिश करते समय पैसे कटे थे क्या?",
+    "hinglish": "Short mein baat karte hain. Try karte waqt paise kate the kya?"
+  },
+  "engraving_checkout_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was any money taken when you tried?",
+    "hi": "एक-एक बात देखते हैं। कोशिश करते समय पैसे कटे थे क्या?",
+    "hinglish": "Ek step se shuru karte hain. Try karte waqt paise kate the kya?"
+  },
+  "engraving_checkout_ask_angry": {
+    "en": "I hear how frustrating this is. Was any money taken when you tried?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। कोशिश करते समय पैसे कटे थे क्या?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Try karte waqt paise kate the kya?"
+  },
+  "engraving_checkout_ask_slow": {
+    "en": "Of course. Was any money taken when you tried?",
+    "hi": "जी, बिल्कुल। कोशिश करते समय पैसे कटे थे क्या?",
+    "hinglish": "Ji, bilkul. Try karte waqt paise kate the kya?"
+  },
+  "engraving_checkout_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was any money taken when you tried?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। कोशिश करते समय पैसे कटे थे क्या?",
+    "hinglish": "Sorry, aapko repeat karna pada. Try karte waqt paise kate the kya?"
+  },
+  "missing_order_ask_impatient": {
+    "en": "I’ll keep this short. We can start without the order number. When was the payment made?",
+    "hi": "संक्षेप में बात करते हैं। बिना ऑर्डर नंबर के भी बात शुरू कर सकते हैं। पैसे कब कटे थे?",
+    "hinglish": "Short mein baat karte hain. Order ID ke bina bhi shuru kar sakte hain. Payment kab hui thi?"
+  },
+  "missing_order_ask_anxious": {
+    "en": "Let’s take it one step at a time. We can start without the order number. When was the payment made?",
+    "hi": "एक-एक बात देखते हैं। बिना ऑर्डर नंबर के भी बात शुरू कर सकते हैं। पैसे कब कटे थे?",
+    "hinglish": "Ek step se shuru karte hain. Order ID ke bina bhi shuru kar sakte hain. Payment kab hui thi?"
+  },
+  "missing_order_ask_angry": {
+    "en": "I hear how frustrating this is. We can start without the order number. When was the payment made?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। बिना ऑर्डर नंबर के भी बात शुरू कर सकते हैं। पैसे कब कटे थे?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Order ID ke bina bhi shuru kar sakte hain. Payment kab hui thi?"
+  },
+  "missing_order_ask_slow": {
+    "en": "Of course. We can start without the order number. When was the payment made?",
+    "hi": "जी, बिल्कुल। बिना ऑर्डर नंबर के भी बात शुरू कर सकते हैं। पैसे कब कटे थे?",
+    "hinglish": "Ji, bilkul. Order ID ke bina bhi shuru kar sakte hain. Payment kab hui thi?"
+  },
+  "missing_order_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. We can start without the order number. When was the payment made?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। बिना ऑर्डर नंबर के भी बात शुरू कर सकते हैं। पैसे कब कटे थे?",
+    "hinglish": "Sorry, aapko repeat karna pada. Order ID ke bina bhi shuru kar sakte hain. Payment kab hui thi?"
+  },
+  "late_confirmation_ask_impatient": {
+    "en": "I’ll keep this short. Have you checked both your messages and email?",
+    "hi": "संक्षेप में बात करते हैं। क्या आपने फ़ोन के संदेश और ईमेल दोनों देखे हैं?",
+    "hinglish": "Short mein baat karte hain. SMS aur email dono check kiye hain?"
+  },
+  "late_confirmation_ask_anxious": {
+    "en": "Let’s take it one step at a time. Have you checked both your messages and email?",
+    "hi": "एक-एक बात देखते हैं। क्या आपने फ़ोन के संदेश और ईमेल दोनों देखे हैं?",
+    "hinglish": "Ek step se shuru karte hain. SMS aur email dono check kiye hain?"
+  },
+  "late_confirmation_ask_angry": {
+    "en": "I hear how frustrating this is. Have you checked both your messages and email?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या आपने फ़ोन के संदेश और ईमेल दोनों देखे हैं?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. SMS aur email dono check kiye hain?"
+  },
+  "late_confirmation_ask_slow": {
+    "en": "Of course. Have you checked both your messages and email?",
+    "hi": "जी, बिल्कुल। क्या आपने फ़ोन के संदेश और ईमेल दोनों देखे हैं?",
+    "hinglish": "Ji, bilkul. SMS aur email dono check kiye hain?"
+  },
+  "late_confirmation_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Have you checked both your messages and email?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या आपने फ़ोन के संदेश और ईमेल दोनों देखे हैं?",
+    "hinglish": "Sorry, aapko repeat karna pada. SMS aur email dono check kiye hain?"
+  },
+  "tracker_missing_ask_impatient": {
+    "en": "I’ll keep this short. Which number did you enter, the order number or the courier number?",
+    "hi": "संक्षेप में बात करते हैं। आपने ऑर्डर का नंबर डाला था या कूरियर का?",
+    "hinglish": "Short mein baat karte hain. Aapne order ID daali thi ya courier ka tracking number?"
+  },
+  "tracker_missing_ask_anxious": {
+    "en": "Let’s take it one step at a time. Which number did you enter, the order number or the courier number?",
+    "hi": "एक-एक बात देखते हैं। आपने ऑर्डर का नंबर डाला था या कूरियर का?",
+    "hinglish": "Ek step se shuru karte hain. Aapne order ID daali thi ya courier ka tracking number?"
+  },
+  "tracker_missing_ask_angry": {
+    "en": "I hear how frustrating this is. Which number did you enter, the order number or the courier number?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। आपने ऑर्डर का नंबर डाला था या कूरियर का?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Aapne order ID daali thi ya courier ka tracking number?"
+  },
+  "tracker_missing_ask_slow": {
+    "en": "Of course. Which number did you enter, the order number or the courier number?",
+    "hi": "जी, बिल्कुल। आपने ऑर्डर का नंबर डाला था या कूरियर का?",
+    "hinglish": "Ji, bilkul. Aapne order ID daali thi ya courier ka tracking number?"
+  },
+  "tracker_missing_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Which number did you enter, the order number or the courier number?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। आपने ऑर्डर का नंबर डाला था या कूरियर का?",
+    "hinglish": "Sorry, aapko repeat karna pada. Aapne order ID daali thi ya courier ka tracking number?"
+  },
+  "missed_eta_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry the date changed. Did checkout show a same-day service or an estimated date?",
+    "hi": "संक्षेप में बात करते हैं। तारीख बदलने के लिए माफ़ कीजिए। खरीदते समय उसी दिन पहुँचाने की सेवा चुनी थी या अनुमानित तारीख दिखी थी?",
+    "hinglish": "Short mein baat karte hain. Sorry, date badal gayi. Checkout pe same-day service select ki thi ya estimated date dikhi thi?"
+  },
+  "missed_eta_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry the date changed. Did checkout show a same-day service or an estimated date?",
+    "hi": "एक-एक बात देखते हैं। तारीख बदलने के लिए माफ़ कीजिए। खरीदते समय उसी दिन पहुँचाने की सेवा चुनी थी या अनुमानित तारीख दिखी थी?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, date badal gayi. Checkout pe same-day service select ki thi ya estimated date dikhi thi?"
+  },
+  "missed_eta_ask_slow": {
+    "en": "Of course. I'm sorry the date changed. Did checkout show a same-day service or an estimated date?",
+    "hi": "जी, बिल्कुल। तारीख बदलने के लिए माफ़ कीजिए। खरीदते समय उसी दिन पहुँचाने की सेवा चुनी थी या अनुमानित तारीख दिखी थी?",
+    "hinglish": "Ji, bilkul. Sorry, date badal gayi. Checkout pe same-day service select ki thi ya estimated date dikhi thi?"
+  },
+  "lost_in_transit_ask_impatient": {
+    "en": "I’ll keep this short. Let's focus on your first payment. Was the parcel reported lost or on its way back?",
+    "hi": "संक्षेप में बात करते हैं। पहले आपके पैसे की बात करते हैं। पार्सल खोया बताया गया या वापस जा रहा है?",
+    "hinglish": "Short mein baat karte hain. Pehle original payment dekhte hain. Parcel lost bataya ya return mein hai?"
+  },
+  "lost_in_transit_ask_anxious": {
+    "en": "Let’s take it one step at a time. Let's focus on your first payment. Was the parcel reported lost or on its way back?",
+    "hi": "एक-एक बात देखते हैं। पहले आपके पैसे की बात करते हैं। पार्सल खोया बताया गया या वापस जा रहा है?",
+    "hinglish": "Ek step se shuru karte hain. Pehle original payment dekhte hain. Parcel lost bataya ya return mein hai?"
+  },
+  "lost_in_transit_ask_angry": {
+    "en": "I hear how frustrating this is. Let's focus on your first payment. Was the parcel reported lost or on its way back?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। पहले आपके पैसे की बात करते हैं। पार्सल खोया बताया गया या वापस जा रहा है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Pehle original payment dekhte hain. Parcel lost bataya ya return mein hai?"
+  },
+  "lost_in_transit_ask_slow": {
+    "en": "Of course. Let's focus on your first payment. Was the parcel reported lost or on its way back?",
+    "hi": "जी, बिल्कुल। पहले आपके पैसे की बात करते हैं। पार्सल खोया बताया गया या वापस जा रहा है?",
+    "hinglish": "Ji, bilkul. Pehle original payment dekhte hain. Parcel lost bataya ya return mein hai?"
+  },
+  "lost_in_transit_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Let's focus on your first payment. Was the parcel reported lost or on its way back?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। पहले आपके पैसे की बात करते हैं। पार्सल खोया बताया गया या वापस जा रहा है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Pehle original payment dekhte hain. Parcel lost bataya ya return mein hai?"
+  },
+  "cancellation_credit_ask_impatient": {
+    "en": "I’ll keep this short. Did you receive a cancellation confirmation or a refund confirmation?",
+    "hi": "संक्षेप में बात करते हैं। आपको रद्द होने का संदेश मिला या पैसे लौटाने का?",
+    "hinglish": "Short mein baat karte hain. Cancellation confirm hua ya refund ka message aaya?"
+  },
+  "cancellation_credit_ask_anxious": {
+    "en": "Let’s take it one step at a time. Did you receive a cancellation confirmation or a refund confirmation?",
+    "hi": "एक-एक बात देखते हैं। आपको रद्द होने का संदेश मिला या पैसे लौटाने का?",
+    "hinglish": "Ek step se shuru karte hain. Cancellation confirm hua ya refund ka message aaya?"
+  },
+  "cancellation_credit_ask_angry": {
+    "en": "I hear how frustrating this is. Did you receive a cancellation confirmation or a refund confirmation?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। आपको रद्द होने का संदेश मिला या पैसे लौटाने का?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Cancellation confirm hua ya refund ka message aaya?"
+  },
+  "cancellation_credit_ask_slow": {
+    "en": "Of course. Did you receive a cancellation confirmation or a refund confirmation?",
+    "hi": "जी, बिल्कुल। आपको रद्द होने का संदेश मिला या पैसे लौटाने का?",
+    "hinglish": "Ji, bilkul. Cancellation confirm hua ya refund ka message aaya?"
+  },
+  "cancellation_credit_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Did you receive a cancellation confirmation or a refund confirmation?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। आपको रद्द होने का संदेश मिला या पैसे लौटाने का?",
+    "hinglish": "Sorry, aapko repeat karna pada. Cancellation confirm hua ya refund ka message aaya?"
+  },
+  "overdue_refund_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry you're chasing this. When was the last promised update due?",
+    "hi": "संक्षेप में बात करते हैं। आपको बार-बार पूछना पड़ा, माफ़ कीजिए। पिछली बार कब तक जवाब देने को कहा था?",
+    "hinglish": "Short mein baat karte hain. Sorry, aapko baar baar poochna pada. Last update kab tak milna tha?"
+  },
+  "overdue_refund_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry you're chasing this. When was the last promised update due?",
+    "hi": "एक-एक बात देखते हैं। आपको बार-बार पूछना पड़ा, माफ़ कीजिए। पिछली बार कब तक जवाब देने को कहा था?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, aapko baar baar poochna pada. Last update kab tak milna tha?"
+  },
+  "overdue_refund_ask_slow": {
+    "en": "Of course. I'm sorry you're chasing this. When was the last promised update due?",
+    "hi": "जी, बिल्कुल। आपको बार-बार पूछना पड़ा, माफ़ कीजिए। पिछली बार कब तक जवाब देने को कहा था?",
+    "hinglish": "Ji, bilkul. Sorry, aapko baar baar poochna pada. Last update kab tak milna tha?"
+  },
+  "empty_parcel_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry. Was the retail box inside the parcel?",
+    "hi": "संक्षेप में बात करते हैं। माफ़ कीजिए। क्या पार्सल के अंदर सामान का डिब्बा था?",
+    "hinglish": "Short mein baat karte hain. Sorry, parcel ke andar product ka box tha?"
+  },
+  "empty_parcel_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry. Was the retail box inside the parcel?",
+    "hi": "एक-एक बात देखते हैं। माफ़ कीजिए। क्या पार्सल के अंदर सामान का डिब्बा था?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, parcel ke andar product ka box tha?"
+  },
+  "empty_parcel_ask_slow": {
+    "en": "Of course. I'm sorry. Was the retail box inside the parcel?",
+    "hi": "जी, बिल्कुल। माफ़ कीजिए। क्या पार्सल के अंदर सामान का डिब्बा था?",
+    "hinglish": "Ji, bilkul. Sorry, parcel ke andar product ka box tha?"
+  },
+  "closure_dispute_ask_impatient": {
+    "en": "I’ll keep this short. What reason did the closing message give?",
+    "hi": "संक्षेप में बात करते हैं। शिकायत बंद करने का क्या कारण बताया गया?",
+    "hinglish": "Short mein baat karte hain. Closure message mein kya reason tha?"
+  },
+  "closure_dispute_ask_anxious": {
+    "en": "Let’s take it one step at a time. What reason did the closing message give?",
+    "hi": "एक-एक बात देखते हैं। शिकायत बंद करने का क्या कारण बताया गया?",
+    "hinglish": "Ek step se shuru karte hain. Closure message mein kya reason tha?"
+  },
+  "closure_dispute_ask_angry": {
+    "en": "I hear how frustrating this is. What reason did the closing message give?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। शिकायत बंद करने का क्या कारण बताया गया?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Closure message mein kya reason tha?"
+  },
+  "closure_dispute_ask_slow": {
+    "en": "Of course. What reason did the closing message give?",
+    "hi": "जी, बिल्कुल। शिकायत बंद करने का क्या कारण बताया गया?",
+    "hinglish": "Ji, bilkul. Closure message mein kya reason tha?"
+  },
+  "closure_dispute_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. What reason did the closing message give?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। शिकायत बंद करने का क्या कारण बताया गया?",
+    "hinglish": "Sorry, aapko repeat karna pada. Closure message mein kya reason tha?"
+  },
+  "wrong_soundbar_ask_impatient": {
+    "en": "I’ll keep this short. Does the invoice say seven point one as well?",
+    "hi": "संक्षेप में बात करते हैं। क्या बिल पर भी सात दशमलव एक लिखा है?",
+    "hinglish": "Short mein baat karte hain. Invoice pe bhi seven point one hai?"
+  },
+  "wrong_soundbar_ask_anxious": {
+    "en": "Let’s take it one step at a time. Does the invoice say seven point one as well?",
+    "hi": "एक-एक बात देखते हैं। क्या बिल पर भी सात दशमलव एक लिखा है?",
+    "hinglish": "Ek step se shuru karte hain. Invoice pe bhi seven point one hai?"
+  },
+  "wrong_soundbar_ask_angry": {
+    "en": "I hear how frustrating this is. Does the invoice say seven point one as well?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या बिल पर भी सात दशमलव एक लिखा है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Invoice pe bhi seven point one hai?"
+  },
+  "wrong_soundbar_ask_slow": {
+    "en": "Of course. Does the invoice say seven point one as well?",
+    "hi": "जी, बिल्कुल। क्या बिल पर भी सात दशमलव एक लिखा है?",
+    "hinglish": "Ji, bilkul. Invoice pe bhi seven point one hai?"
+  },
+  "wrong_soundbar_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Does the invoice say seven point one as well?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या बिल पर भी सात दशमलव एक लिखा है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Invoice pe bhi seven point one hai?"
+  },
+  "trimmer_short_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry. Is anything missing from the kit too?",
+    "hi": "संक्षेप में बात करते हैं। माफ़ कीजिए। क्या डिब्बे में कोई चीज़ कम भी है?",
+    "hinglish": "Short mein baat karte hain. Sorry, kit mein kuch missing bhi hai?"
+  },
+  "trimmer_short_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry. Is anything missing from the kit too?",
+    "hi": "एक-एक बात देखते हैं। माफ़ कीजिए। क्या डिब्बे में कोई चीज़ कम भी है?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, kit mein kuch missing bhi hai?"
+  },
+  "trimmer_short_ask_slow": {
+    "en": "Of course. I'm sorry. Is anything missing from the kit too?",
+    "hi": "जी, बिल्कुल। माफ़ कीजिए। क्या डिब्बे में कोई चीज़ कम भी है?",
+    "hinglish": "Ji, bilkul. Sorry, kit mein kuch missing bhi hai?"
+  },
+  "defect_no_pickup_ask_impatient": {
+    "en": "I’ll keep this short. Did you receive a pickup reference after that?",
+    "hi": "संक्षेप में बात करते हैं। उसके बाद सामान लेने के लिए कोई नंबर मिला था?",
+    "hinglish": "Short mein baat karte hain. Uske baad pickup ka reference mila?"
+  },
+  "defect_no_pickup_ask_anxious": {
+    "en": "Let’s take it one step at a time. Did you receive a pickup reference after that?",
+    "hi": "एक-एक बात देखते हैं। उसके बाद सामान लेने के लिए कोई नंबर मिला था?",
+    "hinglish": "Ek step se shuru karte hain. Uske baad pickup ka reference mila?"
+  },
+  "defect_no_pickup_ask_angry": {
+    "en": "I hear how frustrating this is. Did you receive a pickup reference after that?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। उसके बाद सामान लेने के लिए कोई नंबर मिला था?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Uske baad pickup ka reference mila?"
+  },
+  "defect_no_pickup_ask_slow": {
+    "en": "Of course. Did you receive a pickup reference after that?",
+    "hi": "जी, बिल्कुल। उसके बाद सामान लेने के लिए कोई नंबर मिला था?",
+    "hinglish": "Ji, bilkul. Uske baad pickup ka reference mila?"
+  },
+  "defect_no_pickup_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Did you receive a pickup reference after that?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। उसके बाद सामान लेने के लिए कोई नंबर मिला था?",
+    "hinglish": "Sorry, aapko repeat karna pada. Uske baad pickup ka reference mila?"
+  },
+  "replacement_wrong_ask_impatient": {
+    "en": "I’ll keep this short. Was this the original delivery or a warranty replacement?",
+    "hi": "संक्षेप में बात करते हैं। यह पहली खरीद में मिला था या वारंटी में बदला गया था?",
+    "hinglish": "Short mein baat karte hain. Ye original order tha ya warranty replacement?"
+  },
+  "replacement_wrong_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was this the original delivery or a warranty replacement?",
+    "hi": "एक-एक बात देखते हैं। यह पहली खरीद में मिला था या वारंटी में बदला गया था?",
+    "hinglish": "Ek step se shuru karte hain. Ye original order tha ya warranty replacement?"
+  },
+  "replacement_wrong_ask_angry": {
+    "en": "I hear how frustrating this is. Was this the original delivery or a warranty replacement?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। यह पहली खरीद में मिला था या वारंटी में बदला गया था?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Ye original order tha ya warranty replacement?"
+  },
+  "replacement_wrong_ask_slow": {
+    "en": "Of course. Was this the original delivery or a warranty replacement?",
+    "hi": "जी, बिल्कुल। यह पहली खरीद में मिला था या वारंटी में बदला गया था?",
+    "hinglish": "Ji, bilkul. Ye original order tha ya warranty replacement?"
+  },
+  "replacement_wrong_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was this the original delivery or a warranty replacement?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। यह पहली खरीद में मिला था या वारंटी में बदला गया था?",
+    "hinglish": "Sorry, aapko repeat karna pada. Ye original order tha ya warranty replacement?"
+  },
+  "cancel_loop_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry you got sent in circles. Which action was missing?",
+    "hi": "संक्षेप में बात करते हैं। आपको बार-बार वहीं भेजा गया, माफ़ कीजिए। किस काम का बटन नहीं मिला?",
+    "hinglish": "Short mein baat karte hain. Sorry, aapko wahi steps repeat karne pade. Kaunsa option missing tha?"
+  },
+  "cancel_loop_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry you got sent in circles. Which action was missing?",
+    "hi": "एक-एक बात देखते हैं। आपको बार-बार वहीं भेजा गया, माफ़ कीजिए। किस काम का बटन नहीं मिला?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, aapko wahi steps repeat karne pade. Kaunsa option missing tha?"
+  },
+  "cancel_loop_ask_slow": {
+    "en": "Of course. I'm sorry you got sent in circles. Which action was missing?",
+    "hi": "जी, बिल्कुल। आपको बार-बार वहीं भेजा गया, माफ़ कीजिए। किस काम का बटन नहीं मिला?",
+    "hinglish": "Ji, bilkul. Sorry, aapko wahi steps repeat karne pade. Kaunsa option missing tha?"
+  },
+  "missed_delivery_ask_impatient": {
+    "en": "I’ll keep this short. Were those messages about delivery or about a return?",
+    "hi": "संक्षेप में बात करते हैं। संदेश सामान पहुँचाने के थे या वापस ले जाने के?",
+    "hinglish": "Short mein baat karte hain. Messages delivery ke the ya return ke?"
+  },
+  "missed_delivery_ask_anxious": {
+    "en": "Let’s take it one step at a time. Were those messages about delivery or about a return?",
+    "hi": "एक-एक बात देखते हैं। संदेश सामान पहुँचाने के थे या वापस ले जाने के?",
+    "hinglish": "Ek step se shuru karte hain. Messages delivery ke the ya return ke?"
+  },
+  "missed_delivery_ask_angry": {
+    "en": "I hear how frustrating this is. Were those messages about delivery or about a return?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। संदेश सामान पहुँचाने के थे या वापस ले जाने के?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Messages delivery ke the ya return ke?"
+  },
+  "missed_delivery_ask_slow": {
+    "en": "Of course. Were those messages about delivery or about a return?",
+    "hi": "जी, बिल्कुल। संदेश सामान पहुँचाने के थे या वापस ले जाने के?",
+    "hinglish": "Ji, bilkul. Messages delivery ke the ya return ke?"
+  },
+  "missed_delivery_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Were those messages about delivery or about a return?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। संदेश सामान पहुँचाने के थे या वापस ले जाने के?",
+    "hinglish": "Sorry, aapko repeat karna pada. Messages delivery ke the ya return ke?"
+  },
+  "stale_updates_ask_impatient": {
+    "en": "I’ll keep this short. Sorry you've had to keep asking. When did the parcel last move?",
+    "hi": "संक्षेप में बात करते हैं। बार-बार पूछना पड़ा, माफ़ कीजिए। पार्सल आखिरी बार कब आगे बढ़ा था?",
+    "hinglish": "Short mein baat karte hain. Sorry, baar baar poochna pada. Parcel ka last movement kab tha?"
+  },
+  "stale_updates_ask_anxious": {
+    "en": "Let’s take it one step at a time. Sorry you've had to keep asking. When did the parcel last move?",
+    "hi": "एक-एक बात देखते हैं। बार-बार पूछना पड़ा, माफ़ कीजिए। पार्सल आखिरी बार कब आगे बढ़ा था?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, baar baar poochna pada. Parcel ka last movement kab tha?"
+  },
+  "stale_updates_ask_slow": {
+    "en": "Of course. Sorry you've had to keep asking. When did the parcel last move?",
+    "hi": "जी, बिल्कुल। बार-बार पूछना पड़ा, माफ़ कीजिए। पार्सल आखिरी बार कब आगे बढ़ा था?",
+    "hinglish": "Ji, bilkul. Sorry, baar baar poochna pada. Parcel ka last movement kab tha?"
+  },
+  "evidence_window_ask_impatient": {
+    "en": "I’ll keep this short. That sounds difficult. When did you first report the problem?",
+    "hi": "संक्षेप में बात करते हैं। इतने कम समय में मुश्किल हुई होगी। पहली बार कब शिकायत की थी?",
+    "hinglish": "Short mein baat karte hain. Itna kam time mushkil raha hoga. Pehli complaint kab ki thi?"
+  },
+  "evidence_window_ask_anxious": {
+    "en": "Let’s take it one step at a time. That sounds difficult. When did you first report the problem?",
+    "hi": "एक-एक बात देखते हैं। इतने कम समय में मुश्किल हुई होगी। पहली बार कब शिकायत की थी?",
+    "hinglish": "Ek step se shuru karte hain. Itna kam time mushkil raha hoga. Pehli complaint kab ki thi?"
+  },
+  "evidence_window_ask_angry": {
+    "en": "I hear how frustrating this is. That sounds difficult. When did you first report the problem?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। इतने कम समय में मुश्किल हुई होगी। पहली बार कब शिकायत की थी?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Itna kam time mushkil raha hoga. Pehli complaint kab ki thi?"
+  },
+  "evidence_window_ask_slow": {
+    "en": "Of course. That sounds difficult. When did you first report the problem?",
+    "hi": "जी, बिल्कुल। इतने कम समय में मुश्किल हुई होगी। पहली बार कब शिकायत की थी?",
+    "hinglish": "Ji, bilkul. Itna kam time mushkil raha hoga. Pehli complaint kab ki thi?"
+  },
+  "evidence_window_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. That sounds difficult. When did you first report the problem?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। इतने कम समय में मुश्किल हुई होगी। पहली बार कब शिकायत की थी?",
+    "hinglish": "Sorry, aapko repeat karna pada. Itna kam time mushkil raha hoga. Pehli complaint kab ki thi?"
+  },
+  "case_only_ask_impatient": {
+    "en": "I’ll keep this short. Were both earbuds missing from inside the case?",
+    "hi": "संक्षेप में बात करते हैं। क्या केस के अंदर दोनों ईयरबड नहीं थे?",
+    "hinglish": "Short mein baat karte hain. Case mein dono buds missing the?"
+  },
+  "case_only_ask_anxious": {
+    "en": "Let’s take it one step at a time. Were both earbuds missing from inside the case?",
+    "hi": "एक-एक बात देखते हैं। क्या केस के अंदर दोनों ईयरबड नहीं थे?",
+    "hinglish": "Ek step se shuru karte hain. Case mein dono buds missing the?"
+  },
+  "case_only_ask_angry": {
+    "en": "I hear how frustrating this is. Were both earbuds missing from inside the case?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या केस के अंदर दोनों ईयरबड नहीं थे?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Case mein dono buds missing the?"
+  },
+  "case_only_ask_slow": {
+    "en": "Of course. Were both earbuds missing from inside the case?",
+    "hi": "जी, बिल्कुल। क्या केस के अंदर दोनों ईयरबड नहीं थे?",
+    "hinglish": "Ji, bilkul. Case mein dono buds missing the?"
+  },
+  "case_only_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Were both earbuds missing from inside the case?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या केस के अंदर दोनों ईयरबड नहीं थे?",
+    "hinglish": "Sorry, aapko repeat karna pada. Case mein dono buds missing the?"
+  },
+  "missing_component_ask_impatient": {
+    "en": "I’ll keep this short. Did you receive any part of the parcel?",
+    "hi": "संक्षेप में बात करते हैं। क्या पार्सल का कोई हिस्सा मिला है?",
+    "hinglish": "Short mein baat karte hain. Parcel ka kuch hissa mila hai kya?"
+  },
+  "missing_component_ask_anxious": {
+    "en": "Let’s take it one step at a time. Did you receive any part of the parcel?",
+    "hi": "एक-एक बात देखते हैं। क्या पार्सल का कोई हिस्सा मिला है?",
+    "hinglish": "Ek step se shuru karte hain. Parcel ka kuch hissa mila hai kya?"
+  },
+  "missing_component_ask_angry": {
+    "en": "I hear how frustrating this is. Did you receive any part of the parcel?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या पार्सल का कोई हिस्सा मिला है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Parcel ka kuch hissa mila hai kya?"
+  },
+  "missing_component_ask_slow": {
+    "en": "Of course. Did you receive any part of the parcel?",
+    "hi": "जी, बिल्कुल। क्या पार्सल का कोई हिस्सा मिला है?",
+    "hinglish": "Ji, bilkul. Parcel ka kuch hissa mila hai kya?"
+  },
+  "missing_component_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Did you receive any part of the parcel?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या पार्सल का कोई हिस्सा मिला है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Parcel ka kuch hissa mila hai kya?"
+  },
+  "collection_mismatch_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry. Do you remember when you handed it over?",
+    "hi": "संक्षेप में बात करते हैं। माफ़ कीजिए। आपने सामान कब सौंपा था, याद है?",
+    "hinglish": "Short mein baat karte hain. Sorry, yaad hai handover kab hua tha?"
+  },
+  "collection_mismatch_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry. Do you remember when you handed it over?",
+    "hi": "एक-एक बात देखते हैं। माफ़ कीजिए। आपने सामान कब सौंपा था, याद है?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, yaad hai handover kab hua tha?"
+  },
+  "collection_mismatch_ask_slow": {
+    "en": "Of course. I'm sorry. Do you remember when you handed it over?",
+    "hi": "जी, बिल्कुल। माफ़ कीजिए। आपने सामान कब सौंपा था, याद है?",
+    "hinglish": "Ji, bilkul. Sorry, yaad hai handover kab hua tha?"
+  },
+  "missing_receipt_ask_impatient": {
+    "en": "I’ll keep this short. Who has the earbuds right now?",
+    "hi": "संक्षेप में बात करते हैं। अभी ईयरबड किसके पास हैं?",
+    "hinglish": "Short mein baat karte hain. Abhi buds kiske paas hain?"
+  },
+  "missing_receipt_ask_anxious": {
+    "en": "Let’s take it one step at a time. Who has the earbuds right now?",
+    "hi": "एक-एक बात देखते हैं। अभी ईयरबड किसके पास हैं?",
+    "hinglish": "Ek step se shuru karte hain. Abhi buds kiske paas hain?"
+  },
+  "missing_receipt_ask_angry": {
+    "en": "I hear how frustrating this is. Who has the earbuds right now?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। अभी ईयरबड किसके पास हैं?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Abhi buds kiske paas hain?"
+  },
+  "missing_receipt_ask_slow": {
+    "en": "Of course. Who has the earbuds right now?",
+    "hi": "जी, बिल्कुल। अभी ईयरबड किसके पास हैं?",
+    "hinglish": "Ji, bilkul. Abhi buds kiske paas hain?"
+  },
+  "missing_receipt_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Who has the earbuds right now?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। अभी ईयरबड किसके पास हैं?",
+    "hinglish": "Sorry, aapko repeat karna pada. Abhi buds kiske paas hain?"
+  },
+  "delivered_dispute_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry. Was this the original parcel or a replacement?",
+    "hi": "संक्षेप में बात करते हैं। माफ़ कीजिए। यह पहला पार्सल था या बदला हुआ सामान?",
+    "hinglish": "Short mein baat karte hain. Sorry, original parcel tha ya replacement?"
+  },
+  "delivered_dispute_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry. Was this the original parcel or a replacement?",
+    "hi": "एक-एक बात देखते हैं। माफ़ कीजिए। यह पहला पार्सल था या बदला हुआ सामान?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, original parcel tha ya replacement?"
+  },
+  "delivered_dispute_ask_slow": {
+    "en": "Of course. I'm sorry. Was this the original parcel or a replacement?",
+    "hi": "जी, बिल्कुल। माफ़ कीजिए। यह पहला पार्सल था या बदला हुआ सामान?",
+    "hinglish": "Ji, bilkul. Sorry, original parcel tha ya replacement?"
+  },
+  "delayed_evidence_ask_impatient": {
+    "en": "I’ll keep this short. Had you called earlier about the empty box?",
+    "hi": "संक्षेप में बात करते हैं। क्या खाली डिब्बे की बात फ़ोन पर पहले बताई थी?",
+    "hinglish": "Short mein baat karte hain. Empty box ke liye pehle call ki thi kya?"
+  },
+  "delayed_evidence_ask_anxious": {
+    "en": "Let’s take it one step at a time. Had you called earlier about the empty box?",
+    "hi": "एक-एक बात देखते हैं। क्या खाली डिब्बे की बात फ़ोन पर पहले बताई थी?",
+    "hinglish": "Ek step se shuru karte hain. Empty box ke liye pehle call ki thi kya?"
+  },
+  "delayed_evidence_ask_angry": {
+    "en": "I hear how frustrating this is. Had you called earlier about the empty box?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या खाली डिब्बे की बात फ़ोन पर पहले बताई थी?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Empty box ke liye pehle call ki thi kya?"
+  },
+  "delayed_evidence_ask_slow": {
+    "en": "Of course. Had you called earlier about the empty box?",
+    "hi": "जी, बिल्कुल। क्या खाली डिब्बे की बात फ़ोन पर पहले बताई थी?",
+    "hinglish": "Ji, bilkul. Empty box ke liye pehle call ki thi kya?"
+  },
+  "delayed_evidence_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Had you called earlier about the empty box?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या खाली डिब्बे की बात फ़ोन पर पहले बताई थी?",
+    "hinglish": "Sorry, aapko repeat karna pada. Empty box ke liye pehle call ki thi kya?"
+  },
+  "amend_exchange_ask_impatient": {
+    "en": "I’ll keep this short. What would you like to change in that request?",
+    "hi": "संक्षेप में बात करते हैं। उस अर्जी में क्या बदलना है?",
+    "hinglish": "Short mein baat karte hain. Us request mein kya update karna hai?"
+  },
+  "amend_exchange_ask_anxious": {
+    "en": "Let’s take it one step at a time. What would you like to change in that request?",
+    "hi": "एक-एक बात देखते हैं। उस अर्जी में क्या बदलना है?",
+    "hinglish": "Ek step se shuru karte hain. Us request mein kya update karna hai?"
+  },
+  "amend_exchange_ask_angry": {
+    "en": "I hear how frustrating this is. What would you like to change in that request?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। उस अर्जी में क्या बदलना है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Us request mein kya update karna hai?"
+  },
+  "amend_exchange_ask_slow": {
+    "en": "Of course. What would you like to change in that request?",
+    "hi": "जी, बिल्कुल। उस अर्जी में क्या बदलना है?",
+    "hinglish": "Ji, bilkul. Us request mein kya update karna hai?"
+  },
+  "amend_exchange_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. What would you like to change in that request?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। उस अर्जी में क्या बदलना है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Us request mein kya update karna hai?"
+  },
+  "duplicate_invoice_ask_impatient": {
+    "en": "I’ll keep this short. Was the order ever cancelled and placed again?",
+    "hi": "संक्षेप में बात करते हैं। क्या वह ऑर्डर रद्द होकर दोबारा बना था?",
+    "hinglish": "Short mein baat karte hain. Kya order cancel hoke phir place hua tha?"
+  },
+  "duplicate_invoice_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was the order ever cancelled and placed again?",
+    "hi": "एक-एक बात देखते हैं। क्या वह ऑर्डर रद्द होकर दोबारा बना था?",
+    "hinglish": "Ek step se shuru karte hain. Kya order cancel hoke phir place hua tha?"
+  },
+  "duplicate_invoice_ask_angry": {
+    "en": "I hear how frustrating this is. Was the order ever cancelled and placed again?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या वह ऑर्डर रद्द होकर दोबारा बना था?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Kya order cancel hoke phir place hua tha?"
+  },
+  "duplicate_invoice_ask_slow": {
+    "en": "Of course. Was the order ever cancelled and placed again?",
+    "hi": "जी, बिल्कुल। क्या वह ऑर्डर रद्द होकर दोबारा बना था?",
+    "hinglish": "Ji, bilkul. Kya order cancel hoke phir place hua tha?"
+  },
+  "duplicate_invoice_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was the order ever cancelled and placed again?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या वह ऑर्डर रद्द होकर दोबारा बना था?",
+    "hinglish": "Sorry, aapko repeat karna pada. Kya order cancel hoke phir place hua tha?"
+  },
+  "repeat_fault_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry it's happened again. Is the second unit still with you?",
+    "hi": "संक्षेप में बात करते हैं। दोबारा ऐसा हुआ, माफ़ कीजिए। दूसरी जोड़ी अभी आपके पास है?",
+    "hinglish": "Short mein baat karte hain. Sorry, phir se issue hua. Second pair abhi aapke paas hai?"
+  },
+  "repeat_fault_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry it's happened again. Is the second unit still with you?",
+    "hi": "एक-एक बात देखते हैं। दोबारा ऐसा हुआ, माफ़ कीजिए। दूसरी जोड़ी अभी आपके पास है?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, phir se issue hua. Second pair abhi aapke paas hai?"
+  },
+  "repeat_fault_ask_slow": {
+    "en": "Of course. I'm sorry it's happened again. Is the second unit still with you?",
+    "hi": "जी, बिल्कुल। दोबारा ऐसा हुआ, माफ़ कीजिए। दूसरी जोड़ी अभी आपके पास है?",
+    "hinglish": "Ji, bilkul. Sorry, phir se issue hua. Second pair abhi aapke paas hai?"
+  },
+  "cancellation_timeout_ask_impatient": {
+    "en": "I’ll keep this short. Did a confirmation arrive after any attempt?",
+    "hi": "संक्षेप में बात करते हैं। किसी कोशिश के बाद पुष्टि का संदेश आया था?",
+    "hinglish": "Short mein baat karte hain. Kisi attempt ke baad confirmation aaya?"
+  },
+  "cancellation_timeout_ask_anxious": {
+    "en": "Let’s take it one step at a time. Did a confirmation arrive after any attempt?",
+    "hi": "एक-एक बात देखते हैं। किसी कोशिश के बाद पुष्टि का संदेश आया था?",
+    "hinglish": "Ek step se shuru karte hain. Kisi attempt ke baad confirmation aaya?"
+  },
+  "cancellation_timeout_ask_angry": {
+    "en": "I hear how frustrating this is. Did a confirmation arrive after any attempt?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। किसी कोशिश के बाद पुष्टि का संदेश आया था?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Kisi attempt ke baad confirmation aaya?"
+  },
+  "cancellation_timeout_ask_slow": {
+    "en": "Of course. Did a confirmation arrive after any attempt?",
+    "hi": "जी, बिल्कुल। किसी कोशिश के बाद पुष्टि का संदेश आया था?",
+    "hinglish": "Ji, bilkul. Kisi attempt ke baad confirmation aaya?"
+  },
+  "cancellation_timeout_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Did a confirmation arrive after any attempt?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। किसी कोशिश के बाद पुष्टि का संदेश आया था?",
+    "hinglish": "Sorry, aapko repeat karna pada. Kisi attempt ke baad confirmation aaya?"
+  },
+  "captured_payment_ask_impatient": {
+    "en": "I’ll keep this short. Was this on the boAt app or another store?",
+    "hi": "संक्षेप में बात करते हैं। यह बोट के ऐप पर था या किसी और दुकान पर?",
+    "hinglish": "Short mein baat karte hain. Ye boAt app pe tha ya kisi aur store pe?"
+  },
+  "captured_payment_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was this on the boAt app or another store?",
+    "hi": "एक-एक बात देखते हैं। यह बोट के ऐप पर था या किसी और दुकान पर?",
+    "hinglish": "Ek step se shuru karte hain. Ye boAt app pe tha ya kisi aur store pe?"
+  },
+  "captured_payment_ask_angry": {
+    "en": "I hear how frustrating this is. Was this on the boAt app or another store?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। यह बोट के ऐप पर था या किसी और दुकान पर?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Ye boAt app pe tha ya kisi aur store pe?"
+  },
+  "captured_payment_ask_slow": {
+    "en": "Of course. Was this on the boAt app or another store?",
+    "hi": "जी, बिल्कुल। यह बोट के ऐप पर था या किसी और दुकान पर?",
+    "hinglish": "Ji, bilkul. Ye boAt app pe tha ya kisi aur store pe?"
+  },
+  "captured_payment_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was this on the boAt app or another store?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। यह बोट के ऐप पर था या किसी और दुकान पर?",
+    "hinglish": "Sorry, aapko repeat karna pada. Ye boAt app pe tha ya kisi aur store pe?"
+  },
+  "mandate_ask_impatient": {
+    "en": "I’ll keep this short. Does the app show an active AutoPay instruction or an actual debit?",
+    "hi": "संक्षेप में बात करते हैं। ऐप में अपने आप भुगतान चालू दिख रहा है या पैसे कट भी गए?",
+    "hinglish": "Short mein baat karte hain. App mein AutoPay active hai ya amount debit bhi hua?"
+  },
+  "mandate_ask_anxious": {
+    "en": "Let’s take it one step at a time. Does the app show an active AutoPay instruction or an actual debit?",
+    "hi": "एक-एक बात देखते हैं। ऐप में अपने आप भुगतान चालू दिख रहा है या पैसे कट भी गए?",
+    "hinglish": "Ek step se shuru karte hain. App mein AutoPay active hai ya amount debit bhi hua?"
+  },
+  "mandate_ask_angry": {
+    "en": "I hear how frustrating this is. Does the app show an active AutoPay instruction or an actual debit?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। ऐप में अपने आप भुगतान चालू दिख रहा है या पैसे कट भी गए?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. App mein AutoPay active hai ya amount debit bhi hua?"
+  },
+  "mandate_ask_slow": {
+    "en": "Of course. Does the app show an active AutoPay instruction or an actual debit?",
+    "hi": "जी, बिल्कुल। ऐप में अपने आप भुगतान चालू दिख रहा है या पैसे कट भी गए?",
+    "hinglish": "Ji, bilkul. App mein AutoPay active hai ya amount debit bhi hua?"
+  },
+  "mandate_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Does the app show an active AutoPay instruction or an actual debit?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। ऐप में अपने आप भुगतान चालू दिख रहा है या पैसे कट भी गए?",
+    "hinglish": "Sorry, aapko repeat karna pada. App mein AutoPay active hai ya amount debit bhi hua?"
+  },
+  "merchant_cancel_ask_impatient": {
+    "en": "I’ll keep this short. What reason did the cancellation message show?",
+    "hi": "संक्षेप में बात करते हैं। रद्द होने के संदेश में क्या कारण था?",
+    "hinglish": "Short mein baat karte hain. Cancellation message mein reason kya tha?"
+  },
+  "merchant_cancel_ask_anxious": {
+    "en": "Let’s take it one step at a time. What reason did the cancellation message show?",
+    "hi": "एक-एक बात देखते हैं। रद्द होने के संदेश में क्या कारण था?",
+    "hinglish": "Ek step se shuru karte hain. Cancellation message mein reason kya tha?"
+  },
+  "merchant_cancel_ask_angry": {
+    "en": "I hear how frustrating this is. What reason did the cancellation message show?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। रद्द होने के संदेश में क्या कारण था?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Cancellation message mein reason kya tha?"
+  },
+  "merchant_cancel_ask_slow": {
+    "en": "Of course. What reason did the cancellation message show?",
+    "hi": "जी, बिल्कुल। रद्द होने के संदेश में क्या कारण था?",
+    "hinglish": "Ji, bilkul. Cancellation message mein reason kya tha?"
+  },
+  "merchant_cancel_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. What reason did the cancellation message show?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। रद्द होने के संदेश में क्या कारण था?",
+    "hinglish": "Sorry, aapko repeat karna pada. Cancellation message mein reason kya tha?"
+  },
+  "authenticity_ask_impatient": {
+    "en": "I’ll keep this short. What made you suspect that?",
+    "hi": "संक्षेप में बात करते हैं। आपको किस बात से शक हुआ?",
+    "hinglish": "Short mein baat karte hain. Aapko kis baat se doubt hua?"
+  },
+  "authenticity_ask_anxious": {
+    "en": "Let’s take it one step at a time. What made you suspect that?",
+    "hi": "एक-एक बात देखते हैं। आपको किस बात से शक हुआ?",
+    "hinglish": "Ek step se shuru karte hain. Aapko kis baat se doubt hua?"
+  },
+  "authenticity_ask_angry": {
+    "en": "I hear how frustrating this is. What made you suspect that?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। आपको किस बात से शक हुआ?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Aapko kis baat se doubt hua?"
+  },
+  "authenticity_ask_slow": {
+    "en": "Of course. What made you suspect that?",
+    "hi": "जी, बिल्कुल। आपको किस बात से शक हुआ?",
+    "hinglish": "Ji, bilkul. Aapko kis baat se doubt hua?"
+  },
+  "authenticity_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. What made you suspect that?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। आपको किस बात से शक हुआ?",
+    "hinglish": "Sorry, aapko repeat karna pada. Aapko kis baat se doubt hua?"
+  },
+  "refused_delivery_ask_impatient": {
+    "en": "I’ll keep this short. What does the return tracking show now?",
+    "hi": "संक्षेप में बात करते हैं। अभी पार्सल की वापसी के बारे में क्या दिख रहा है?",
+    "hinglish": "Short mein baat karte hain. Return tracking abhi kya dikha rahi hai?"
+  },
+  "refused_delivery_ask_anxious": {
+    "en": "Let’s take it one step at a time. What does the return tracking show now?",
+    "hi": "एक-एक बात देखते हैं। अभी पार्सल की वापसी के बारे में क्या दिख रहा है?",
+    "hinglish": "Ek step se shuru karte hain. Return tracking abhi kya dikha rahi hai?"
+  },
+  "refused_delivery_ask_angry": {
+    "en": "I hear how frustrating this is. What does the return tracking show now?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। अभी पार्सल की वापसी के बारे में क्या दिख रहा है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Return tracking abhi kya dikha rahi hai?"
+  },
+  "refused_delivery_ask_slow": {
+    "en": "Of course. What does the return tracking show now?",
+    "hi": "जी, बिल्कुल। अभी पार्सल की वापसी के बारे में क्या दिख रहा है?",
+    "hinglish": "Ji, bilkul. Return tracking abhi kya dikha rahi hai?"
+  },
+  "refused_delivery_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. What does the return tracking show now?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। अभी पार्सल की वापसी के बारे में क्या दिख रहा है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Return tracking abhi kya dikha rahi hai?"
+  },
+  "reorder_consent_ask_impatient": {
+    "en": "I’ll keep this short. Did you receive a separate order confirmation?",
+    "hi": "संक्षेप में बात करते हैं। क्या नई खरीद की अलग पुष्टि मिली थी?",
+    "hinglish": "Short mein baat karte hain. New order ka alag confirmation mila?"
+  },
+  "reorder_consent_ask_anxious": {
+    "en": "Let’s take it one step at a time. Did you receive a separate order confirmation?",
+    "hi": "एक-एक बात देखते हैं। क्या नई खरीद की अलग पुष्टि मिली थी?",
+    "hinglish": "Ek step se shuru karte hain. New order ka alag confirmation mila?"
+  },
+  "reorder_consent_ask_angry": {
+    "en": "I hear how frustrating this is. Did you receive a separate order confirmation?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या नई खरीद की अलग पुष्टि मिली थी?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. New order ka alag confirmation mila?"
+  },
+  "reorder_consent_ask_slow": {
+    "en": "Of course. Did you receive a separate order confirmation?",
+    "hi": "जी, बिल्कुल। क्या नई खरीद की अलग पुष्टि मिली थी?",
+    "hinglish": "Ji, bilkul. New order ka alag confirmation mila?"
+  },
+  "reorder_consent_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Did you receive a separate order confirmation?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या नई खरीद की अलग पुष्टि मिली थी?",
+    "hinglish": "Sorry, aapko repeat karna pada. New order ka alag confirmation mila?"
+  },
+  "substitute_ask_impatient": {
+    "en": "I’ll keep this short. Did you later agree to any other option?",
+    "hi": "संक्षेप में बात करते हैं। बाद में आपने किसी और विकल्प के लिए हाँ कही थी?",
+    "hinglish": "Short mein baat karte hain. Baad mein kisi aur option ke liye haan boli thi?"
+  },
+  "substitute_ask_anxious": {
+    "en": "Let’s take it one step at a time. Did you later agree to any other option?",
+    "hi": "एक-एक बात देखते हैं। बाद में आपने किसी और विकल्प के लिए हाँ कही थी?",
+    "hinglish": "Ek step se shuru karte hain. Baad mein kisi aur option ke liye haan boli thi?"
+  },
+  "substitute_ask_angry": {
+    "en": "I hear how frustrating this is. Did you later agree to any other option?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। बाद में आपने किसी और विकल्प के लिए हाँ कही थी?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Baad mein kisi aur option ke liye haan boli thi?"
+  },
+  "substitute_ask_slow": {
+    "en": "Of course. Did you later agree to any other option?",
+    "hi": "जी, बिल्कुल। बाद में आपने किसी और विकल्प के लिए हाँ कही थी?",
+    "hinglish": "Ji, bilkul. Baad mein kisi aur option ke liye haan boli thi?"
+  },
+  "substitute_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Did you later agree to any other option?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। बाद में आपने किसी और विकल्प के लिए हाँ कही थी?",
+    "hinglish": "Sorry, aapko repeat karna pada. Baad mein kisi aur option ke liye haan boli thi?"
+  },
+  "wallet_reference_ask_impatient": {
+    "en": "I’ll keep this short. Where did you get the receipt?",
+    "hi": "संक्षेप में बात करते हैं। रसीद कहाँ से मिली थी?",
+    "hinglish": "Short mein baat karte hain. Receipt kahan se mili thi?"
+  },
+  "wallet_reference_ask_anxious": {
+    "en": "Let’s take it one step at a time. Where did you get the receipt?",
+    "hi": "एक-एक बात देखते हैं। रसीद कहाँ से मिली थी?",
+    "hinglish": "Ek step se shuru karte hain. Receipt kahan se mili thi?"
+  },
+  "wallet_reference_ask_angry": {
+    "en": "I hear how frustrating this is. Where did you get the receipt?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। रसीद कहाँ से मिली थी?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Receipt kahan se mili thi?"
+  },
+  "wallet_reference_ask_slow": {
+    "en": "Of course. Where did you get the receipt?",
+    "hi": "जी, बिल्कुल। रसीद कहाँ से मिली थी?",
+    "hinglish": "Ji, bilkul. Receipt kahan se mili thi?"
+  },
+  "wallet_reference_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Where did you get the receipt?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। रसीद कहाँ से मिली थी?",
+    "hinglish": "Sorry, aapko repeat karna pada. Receipt kahan se mili thi?"
+  },
+  "change_intent_ask_impatient": {
+    "en": "I’ll keep this short. Should the current order stay if the other model isn't available?",
+    "hi": "संक्षेप में बात करते हैं। अगर दूसरा मॉडल नहीं मिला तो पहला ऑर्डर रखना है?",
+    "hinglish": "Short mein baat karte hain. Doosra model available nahi hua toh pehla order rakhna hai?"
+  },
+  "change_intent_ask_anxious": {
+    "en": "Let’s take it one step at a time. Should the current order stay if the other model isn't available?",
+    "hi": "एक-एक बात देखते हैं। अगर दूसरा मॉडल नहीं मिला तो पहला ऑर्डर रखना है?",
+    "hinglish": "Ek step se shuru karte hain. Doosra model available nahi hua toh pehla order rakhna hai?"
+  },
+  "change_intent_ask_angry": {
+    "en": "I hear how frustrating this is. Should the current order stay if the other model isn't available?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। अगर दूसरा मॉडल नहीं मिला तो पहला ऑर्डर रखना है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Doosra model available nahi hua toh pehla order rakhna hai?"
+  },
+  "change_intent_ask_slow": {
+    "en": "Of course. Should the current order stay if the other model isn't available?",
+    "hi": "जी, बिल्कुल। अगर दूसरा मॉडल नहीं मिला तो पहला ऑर्डर रखना है?",
+    "hinglish": "Ji, bilkul. Doosra model available nahi hua toh pehla order rakhna hai?"
+  },
+  "change_intent_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Should the current order stay if the other model isn't available?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। अगर दूसरा मॉडल नहीं मिला तो पहला ऑर्डर रखना है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Doosra model available nahi hua toh pehla order rakhna hai?"
+  },
+  "not_shipped_ask_impatient": {
+    "en": "I’ll keep this short. Is there a dispatch message or only an expected date?",
+    "hi": "संक्षेप में बात करते हैं। सामान भेजने का संदेश आया है या सिर्फ़ तारीख दिखती है?",
+    "hinglish": "Short mein baat karte hain. Dispatch message hai ya sirf expected date?"
+  },
+  "not_shipped_ask_anxious": {
+    "en": "Let’s take it one step at a time. Is there a dispatch message or only an expected date?",
+    "hi": "एक-एक बात देखते हैं। सामान भेजने का संदेश आया है या सिर्फ़ तारीख दिखती है?",
+    "hinglish": "Ek step se shuru karte hain. Dispatch message hai ya sirf expected date?"
+  },
+  "not_shipped_ask_angry": {
+    "en": "I hear how frustrating this is. Is there a dispatch message or only an expected date?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। सामान भेजने का संदेश आया है या सिर्फ़ तारीख दिखती है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Dispatch message hai ya sirf expected date?"
+  },
+  "not_shipped_ask_slow": {
+    "en": "Of course. Is there a dispatch message or only an expected date?",
+    "hi": "जी, बिल्कुल। सामान भेजने का संदेश आया है या सिर्फ़ तारीख दिखती है?",
+    "hinglish": "Ji, bilkul. Dispatch message hai ya sirf expected date?"
+  },
+  "not_shipped_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Is there a dispatch message or only an expected date?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। सामान भेजने का संदेश आया है या सिर्फ़ तारीख दिखती है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Dispatch message hai ya sirf expected date?"
+  },
+  "pickup_expiry_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry. Do you have the first claim number?",
+    "hi": "संक्षेप में बात करते हैं। माफ़ कीजिए। पहली अर्जी का नंबर आपके पास है?",
+    "hinglish": "Short mein baat karte hain. Sorry, first claim ka number hai?"
+  },
+  "pickup_expiry_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry. Do you have the first claim number?",
+    "hi": "एक-एक बात देखते हैं। माफ़ कीजिए। पहली अर्जी का नंबर आपके पास है?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, first claim ka number hai?"
+  },
+  "pickup_expiry_ask_slow": {
+    "en": "Of course. I'm sorry. Do you have the first claim number?",
+    "hi": "जी, बिल्कुल। माफ़ कीजिए। पहली अर्जी का नंबर आपके पास है?",
+    "hinglish": "Ji, bilkul. Sorry, first claim ka number hai?"
+  },
+  "intermittent_ask_impatient": {
+    "en": "I’ll keep this short. Does it fail right away or after some use?",
+    "hi": "संक्षेप में बात करते हैं। दिक्कत शुरू से है या कुछ देर चलाने पर आती है?",
+    "hinglish": "Short mein baat karte hain. Issue turant hota hai ya thodi der use ke baad?"
+  },
+  "intermittent_ask_anxious": {
+    "en": "Let’s take it one step at a time. Does it fail right away or after some use?",
+    "hi": "एक-एक बात देखते हैं। दिक्कत शुरू से है या कुछ देर चलाने पर आती है?",
+    "hinglish": "Ek step se shuru karte hain. Issue turant hota hai ya thodi der use ke baad?"
+  },
+  "intermittent_ask_angry": {
+    "en": "I hear how frustrating this is. Does it fail right away or after some use?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। दिक्कत शुरू से है या कुछ देर चलाने पर आती है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Issue turant hota hai ya thodi der use ke baad?"
+  },
+  "intermittent_ask_slow": {
+    "en": "Of course. Does it fail right away or after some use?",
+    "hi": "जी, बिल्कुल। दिक्कत शुरू से है या कुछ देर चलाने पर आती है?",
+    "hinglish": "Ji, bilkul. Issue turant hota hai ya thodi der use ke baad?"
+  },
+  "intermittent_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Does it fail right away or after some use?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। दिक्कत शुरू से है या कुछ देर चलाने पर आती है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Issue turant hota hai ya thodi der use ke baad?"
+  },
+  "damage_dispute_ask_impatient": {
+    "en": "I’ll keep this short. What problem did you originally report?",
+    "hi": "संक्षेप में बात करते हैं। आपने शुरू में क्या दिक्कत बताई थी?",
+    "hinglish": "Short mein baat karte hain. Original issue kya report kiya tha?"
+  },
+  "damage_dispute_ask_anxious": {
+    "en": "Let’s take it one step at a time. What problem did you originally report?",
+    "hi": "एक-एक बात देखते हैं। आपने शुरू में क्या दिक्कत बताई थी?",
+    "hinglish": "Ek step se shuru karte hain. Original issue kya report kiya tha?"
+  },
+  "damage_dispute_ask_angry": {
+    "en": "I hear how frustrating this is. What problem did you originally report?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। आपने शुरू में क्या दिक्कत बताई थी?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Original issue kya report kiya tha?"
+  },
+  "damage_dispute_ask_slow": {
+    "en": "Of course. What problem did you originally report?",
+    "hi": "जी, बिल्कुल। आपने शुरू में क्या दिक्कत बताई थी?",
+    "hinglish": "Ji, bilkul. Original issue kya report kiya tha?"
+  },
+  "damage_dispute_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. What problem did you originally report?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। आपने शुरू में क्या दिक्कत बताई थी?",
+    "hinglish": "Sorry, aapko repeat karna pada. Original issue kya report kiya tha?"
+  },
+  "unequal_sound_ask_impatient": {
+    "en": "I’ll keep this short. Which side, and does it happen on every device?",
+    "hi": "संक्षेप में बात करते हैं। किस तरफ़ और क्या हर फ़ोन पर ऐसा होता है?",
+    "hinglish": "Short mein baat karte hain. Kaunsi side, aur har device pe hota hai?"
+  },
+  "unequal_sound_ask_anxious": {
+    "en": "Let’s take it one step at a time. Which side, and does it happen on every device?",
+    "hi": "एक-एक बात देखते हैं। किस तरफ़ और क्या हर फ़ोन पर ऐसा होता है?",
+    "hinglish": "Ek step se shuru karte hain. Kaunsi side, aur har device pe hota hai?"
+  },
+  "unequal_sound_ask_angry": {
+    "en": "I hear how frustrating this is. Which side, and does it happen on every device?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। किस तरफ़ और क्या हर फ़ोन पर ऐसा होता है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Kaunsi side, aur har device pe hota hai?"
+  },
+  "unequal_sound_ask_slow": {
+    "en": "Of course. Which side, and does it happen on every device?",
+    "hi": "जी, बिल्कुल। किस तरफ़ और क्या हर फ़ोन पर ऐसा होता है?",
+    "hinglish": "Ji, bilkul. Kaunsi side, aur har device pe hota hai?"
+  },
+  "unequal_sound_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Which side, and does it happen on every device?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। किस तरफ़ और क्या हर फ़ोन पर ऐसा होता है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Kaunsi side, aur har device pe hota hai?"
+  },
+  "onsite_speaker_ask_impatient": {
+    "en": "I’ll keep this short. Was it serviced before, and which model is it?",
+    "hi": "संक्षेप में बात करते हैं। क्या इसकी पहले मरम्मत हुई थी? कौन सा मॉडल है?",
+    "hinglish": "Short mein baat karte hain. Pehle service hui thi? Model kaunsa hai?"
+  },
+  "onsite_speaker_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was it serviced before, and which model is it?",
+    "hi": "एक-एक बात देखते हैं। क्या इसकी पहले मरम्मत हुई थी? कौन सा मॉडल है?",
+    "hinglish": "Ek step se shuru karte hain. Pehle service hui thi? Model kaunsa hai?"
+  },
+  "onsite_speaker_ask_angry": {
+    "en": "I hear how frustrating this is. Was it serviced before, and which model is it?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या इसकी पहले मरम्मत हुई थी? कौन सा मॉडल है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Pehle service hui thi? Model kaunsa hai?"
+  },
+  "onsite_speaker_ask_slow": {
+    "en": "Of course. Was it serviced before, and which model is it?",
+    "hi": "जी, बिल्कुल। क्या इसकी पहले मरम्मत हुई थी? कौन सा मॉडल है?",
+    "hinglish": "Ji, bilkul. Pehle service hui thi? Model kaunsa hai?"
+  },
+  "onsite_speaker_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was it serviced before, and which model is it?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या इसकी पहले मरम्मत हुई थी? कौन सा मॉडल है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Pehle service hui thi? Model kaunsa hai?"
+  },
+  "wrong_return_ask_impatient": {
+    "en": "I’ll keep this short. Which model did you order and which came back to you?",
+    "hi": "संक्षेप में बात करते हैं। आपने कौन सा मॉडल मँगाया था और बदले में कौन सा मिला?",
+    "hinglish": "Short mein baat karte hain. Order kaunsa model tha aur replacement mein kya mila?"
+  },
+  "wrong_return_ask_anxious": {
+    "en": "Let’s take it one step at a time. Which model did you order and which came back to you?",
+    "hi": "एक-एक बात देखते हैं। आपने कौन सा मॉडल मँगाया था और बदले में कौन सा मिला?",
+    "hinglish": "Ek step se shuru karte hain. Order kaunsa model tha aur replacement mein kya mila?"
+  },
+  "wrong_return_ask_angry": {
+    "en": "I hear how frustrating this is. Which model did you order and which came back to you?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। आपने कौन सा मॉडल मँगाया था और बदले में कौन सा मिला?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Order kaunsa model tha aur replacement mein kya mila?"
+  },
+  "wrong_return_ask_slow": {
+    "en": "Of course. Which model did you order and which came back to you?",
+    "hi": "जी, बिल्कुल। आपने कौन सा मॉडल मँगाया था और बदले में कौन सा मिला?",
+    "hinglish": "Ji, bilkul. Order kaunsa model tha aur replacement mein kya mila?"
+  },
+  "wrong_return_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Which model did you order and which came back to you?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। आपने कौन सा मॉडल मँगाया था और बदले में कौन सा मिला?",
+    "hinglish": "Sorry, aapko repeat karna pada. Order kaunsa model tha aur replacement mein kya mila?"
+  },
+  "mesh_review_ask_impatient": {
+    "en": "I’ll keep this short. What fault did you ask them to test?",
+    "hi": "संक्षेप में बात करते हैं। आपने किस खराबी की जाँच माँगी थी?",
+    "hinglish": "Short mein baat karte hain. Kya issue test karne ko bola tha?"
+  },
+  "mesh_review_ask_anxious": {
+    "en": "Let’s take it one step at a time. What fault did you ask them to test?",
+    "hi": "एक-एक बात देखते हैं। आपने किस खराबी की जाँच माँगी थी?",
+    "hinglish": "Ek step se shuru karte hain. Kya issue test karne ko bola tha?"
+  },
+  "mesh_review_ask_angry": {
+    "en": "I hear how frustrating this is. What fault did you ask them to test?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। आपने किस खराबी की जाँच माँगी थी?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Kya issue test karne ko bola tha?"
+  },
+  "mesh_review_ask_slow": {
+    "en": "Of course. What fault did you ask them to test?",
+    "hi": "जी, बिल्कुल। आपने किस खराबी की जाँच माँगी थी?",
+    "hinglish": "Ji, bilkul. Kya issue test karne ko bola tha?"
+  },
+  "mesh_review_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. What fault did you ask them to test?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। आपने किस खराबी की जाँच माँगी थी?",
+    "hinglish": "Sorry, aapko repeat karna pada. Kya issue test karne ko bola tha?"
+  },
+  "conditional_refund_ask_impatient": {
+    "en": "I’ll keep this short. If delivery is still possible, would you prefer to keep the order?",
+    "hi": "संक्षेप में बात करते हैं। अगर पहुँच सकता है तो क्या आप ऑर्डर रखना चाहेंगे?",
+    "hinglish": "Short mein baat karte hain. Delivery possible hai toh order rakhna chahenge?"
+  },
+  "conditional_refund_ask_anxious": {
+    "en": "Let’s take it one step at a time. If delivery is still possible, would you prefer to keep the order?",
+    "hi": "एक-एक बात देखते हैं। अगर पहुँच सकता है तो क्या आप ऑर्डर रखना चाहेंगे?",
+    "hinglish": "Ek step se shuru karte hain. Delivery possible hai toh order rakhna chahenge?"
+  },
+  "conditional_refund_ask_angry": {
+    "en": "I hear how frustrating this is. If delivery is still possible, would you prefer to keep the order?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। अगर पहुँच सकता है तो क्या आप ऑर्डर रखना चाहेंगे?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Delivery possible hai toh order rakhna chahenge?"
+  },
+  "conditional_refund_ask_slow": {
+    "en": "Of course. If delivery is still possible, would you prefer to keep the order?",
+    "hi": "जी, बिल्कुल। अगर पहुँच सकता है तो क्या आप ऑर्डर रखना चाहेंगे?",
+    "hinglish": "Ji, bilkul. Delivery possible hai toh order rakhna chahenge?"
+  },
+  "conditional_refund_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. If delivery is still possible, would you prefer to keep the order?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। अगर पहुँच सकता है तो क्या आप ऑर्डर रखना चाहेंगे?",
+    "hinglish": "Sorry, aapko repeat karna pada. Delivery possible hai toh order rakhna chahenge?"
+  },
+  "double_debit_ask_impatient": {
+    "en": "I’ll keep this short. Do you see two orders or just two payments?",
+    "hi": "संक्षेप में बात करते हैं। दो ऑर्डर दिख रहे हैं या सिर्फ़ दो भुगतान?",
+    "hinglish": "Short mein baat karte hain. Do orders dikh rahe hain ya sirf do payments?"
+  },
+  "double_debit_ask_anxious": {
+    "en": "Let’s take it one step at a time. Do you see two orders or just two payments?",
+    "hi": "एक-एक बात देखते हैं। दो ऑर्डर दिख रहे हैं या सिर्फ़ दो भुगतान?",
+    "hinglish": "Ek step se shuru karte hain. Do orders dikh rahe hain ya sirf do payments?"
+  },
+  "double_debit_ask_angry": {
+    "en": "I hear how frustrating this is. Do you see two orders or just two payments?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। दो ऑर्डर दिख रहे हैं या सिर्फ़ दो भुगतान?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Do orders dikh rahe hain ya sirf do payments?"
+  },
+  "double_debit_ask_slow": {
+    "en": "Of course. Do you see two orders or just two payments?",
+    "hi": "जी, बिल्कुल। दो ऑर्डर दिख रहे हैं या सिर्फ़ दो भुगतान?",
+    "hinglish": "Ji, bilkul. Do orders dikh rahe hain ya sirf do payments?"
+  },
+  "double_debit_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Do you see two orders or just two payments?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। दो ऑर्डर दिख रहे हैं या सिर्फ़ दो भुगतान?",
+    "hinglish": "Sorry, aapko repeat karna pada. Do orders dikh rahe hain ya sirf do payments?"
+  },
+  "damaged_arrival_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry. When did it arrive and when did you first contact us?",
+    "hi": "संक्षेप में बात करते हैं। माफ़ कीजिए। कब मिला था और पहली बार कब बताया था?",
+    "hinglish": "Short mein baat karte hain. Sorry, delivery kab hui aur pehli baar kab contact kiya?"
+  },
+  "damaged_arrival_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry. When did it arrive and when did you first contact us?",
+    "hi": "एक-एक बात देखते हैं। माफ़ कीजिए। कब मिला था और पहली बार कब बताया था?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, delivery kab hui aur pehli baar kab contact kiya?"
+  },
+  "damaged_arrival_ask_slow": {
+    "en": "Of course. I'm sorry. When did it arrive and when did you first contact us?",
+    "hi": "जी, बिल्कुल। माफ़ कीजिए। कब मिला था और पहली बार कब बताया था?",
+    "hinglish": "Ji, bilkul. Sorry, delivery kab hui aur pehli baar kab contact kiya?"
+  },
+  "engraving_missing_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry the gift arrived that way. Was the name on the order confirmation?",
+    "hi": "संक्षेप में बात करते हैं। तोहफ़ा ऐसा मिला, माफ़ कीजिए। खरीद की पुष्टि में नाम लिखा था?",
+    "hinglish": "Short mein baat karte hain. Sorry, gift aise mila. Order confirmation mein naam tha?"
+  },
+  "engraving_missing_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry the gift arrived that way. Was the name on the order confirmation?",
+    "hi": "एक-एक बात देखते हैं। तोहफ़ा ऐसा मिला, माफ़ कीजिए। खरीद की पुष्टि में नाम लिखा था?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, gift aise mila. Order confirmation mein naam tha?"
+  },
+  "engraving_missing_ask_slow": {
+    "en": "Of course. I'm sorry the gift arrived that way. Was the name on the order confirmation?",
+    "hi": "जी, बिल्कुल। तोहफ़ा ऐसा मिला, माफ़ कीजिए। खरीद की पुष्टि में नाम लिखा था?",
+    "hinglish": "Ji, bilkul. Sorry, gift aise mila. Order confirmation mein naam tha?"
+  },
+  "suffix_pause_ask_impatient": {
+    "en": "I’ll keep this short. Before we reset, is there anything after one forty one on the box?",
+    "hi": "संक्षेप में बात करते हैं। रीसेट से पहले, डिब्बे पर एक सौ इकतालीस के आगे कुछ लिखा है?",
+    "hinglish": "Short mein baat karte hain. Reset se pehle box pe one forty one ke baad kuch likha hai?"
+  },
+  "suffix_pause_ask_anxious": {
+    "en": "Let’s take it one step at a time. Before we reset, is there anything after one forty one on the box?",
+    "hi": "एक-एक बात देखते हैं। रीसेट से पहले, डिब्बे पर एक सौ इकतालीस के आगे कुछ लिखा है?",
+    "hinglish": "Ek step se shuru karte hain. Reset se pehle box pe one forty one ke baad kuch likha hai?"
+  },
+  "suffix_pause_ask_angry": {
+    "en": "I hear how frustrating this is. Before we reset, is there anything after one forty one on the box?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। रीसेट से पहले, डिब्बे पर एक सौ इकतालीस के आगे कुछ लिखा है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Reset se pehle box pe one forty one ke baad kuch likha hai?"
+  },
+  "suffix_pause_ask_slow": {
+    "en": "Of course. Before we reset, is there anything after one forty one on the box?",
+    "hi": "जी, बिल्कुल। रीसेट से पहले, डिब्बे पर एक सौ इकतालीस के आगे कुछ लिखा है?",
+    "hinglish": "Ji, bilkul. Reset se pehle box pe one forty one ke baad kuch likha hai?"
+  },
+  "suffix_pause_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Before we reset, is there anything after one forty one on the box?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। रीसेट से पहले, डिब्बे पर एक सौ इकतालीस के आगे कुछ लिखा है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Reset se pehle box pe one forty one ke baad kuch likha hai?"
+  },
+  "pro_reset_ask_impatient": {
+    "en": "I’ll keep this short. Are you off the earbuds for this call, with the device forgotten in Bluetooth settings?",
+    "hi": "संक्षेप में बात करते हैं। क्या कॉल फ़ोन पर है और ईयरबड को ब्लूटूथ की सूची से हटा दिया है?",
+    "hinglish": "Short mein baat karte hain. Call phone pe hai aur Bluetooth se earbuds forget kar diye?"
+  },
+  "pro_reset_ask_anxious": {
+    "en": "Let’s take it one step at a time. Are you off the earbuds for this call, with the device forgotten in Bluetooth settings?",
+    "hi": "एक-एक बात देखते हैं। क्या कॉल फ़ोन पर है और ईयरबड को ब्लूटूथ की सूची से हटा दिया है?",
+    "hinglish": "Ek step se shuru karte hain. Call phone pe hai aur Bluetooth se earbuds forget kar diye?"
+  },
+  "pro_reset_ask_angry": {
+    "en": "I hear how frustrating this is. Are you off the earbuds for this call, with the device forgotten in Bluetooth settings?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या कॉल फ़ोन पर है और ईयरबड को ब्लूटूथ की सूची से हटा दिया है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Call phone pe hai aur Bluetooth se earbuds forget kar diye?"
+  },
+  "pro_reset_ask_slow": {
+    "en": "Of course. Are you off the earbuds for this call, with the device forgotten in Bluetooth settings?",
+    "hi": "जी, बिल्कुल। क्या कॉल फ़ोन पर है और ईयरबड को ब्लूटूथ की सूची से हटा दिया है?",
+    "hinglish": "Ji, bilkul. Call phone pe hai aur Bluetooth se earbuds forget kar diye?"
+  },
+  "pro_reset_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Are you off the earbuds for this call, with the device forgotten in Bluetooth settings?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या कॉल फ़ोन पर है और ईयरबड को ब्लूटूथ की सूची से हटा दिया है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Call phone pe hai aur Bluetooth se earbuds forget kar diye?"
+  },
+  "gen_two_ask_impatient": {
+    "en": "I’ll keep this short. Is the full name Airdopes one forty one Gen two?",
+    "hi": "संक्षेप में बात करते हैं। पूरा नाम एयरडोप्स एक सौ इकतालीस जेन टू है?",
+    "hinglish": "Short mein baat karte hain. Full name Airdopes one forty one Gen two hai?"
+  },
+  "gen_two_ask_anxious": {
+    "en": "Let’s take it one step at a time. Is the full name Airdopes one forty one Gen two?",
+    "hi": "एक-एक बात देखते हैं। पूरा नाम एयरडोप्स एक सौ इकतालीस जेन टू है?",
+    "hinglish": "Ek step se shuru karte hain. Full name Airdopes one forty one Gen two hai?"
+  },
+  "gen_two_ask_angry": {
+    "en": "I hear how frustrating this is. Is the full name Airdopes one forty one Gen two?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। पूरा नाम एयरडोप्स एक सौ इकतालीस जेन टू है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Full name Airdopes one forty one Gen two hai?"
+  },
+  "gen_two_ask_slow": {
+    "en": "Of course. Is the full name Airdopes one forty one Gen two?",
+    "hi": "जी, बिल्कुल। पूरा नाम एयरडोप्स एक सौ इकतालीस जेन टू है?",
+    "hinglish": "Ji, bilkul. Full name Airdopes one forty one Gen two hai?"
+  },
+  "gen_two_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Is the full name Airdopes one forty one Gen two?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। पूरा नाम एयरडोप्स एक सौ इकतालीस जेन टू है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Full name Airdopes one forty one Gen two hai?"
+  },
+  "guide_conflict_ask_impatient": {
+    "en": "I’ll keep this short. What exact name is on your watch box?",
+    "hi": "संक्षेप में बात करते हैं। आपकी घड़ी के डिब्बे पर पूरा नाम क्या है?",
+    "hinglish": "Short mein baat karte hain. Aapke watch box pe exact naam kya hai?"
+  },
+  "guide_conflict_ask_anxious": {
+    "en": "Let’s take it one step at a time. What exact name is on your watch box?",
+    "hi": "एक-एक बात देखते हैं। आपकी घड़ी के डिब्बे पर पूरा नाम क्या है?",
+    "hinglish": "Ek step se shuru karte hain. Aapke watch box pe exact naam kya hai?"
+  },
+  "guide_conflict_ask_angry": {
+    "en": "I hear how frustrating this is. What exact name is on your watch box?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। आपकी घड़ी के डिब्बे पर पूरा नाम क्या है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Aapke watch box pe exact naam kya hai?"
+  },
+  "guide_conflict_ask_slow": {
+    "en": "Of course. What exact name is on your watch box?",
+    "hi": "जी, बिल्कुल। आपकी घड़ी के डिब्बे पर पूरा नाम क्या है?",
+    "hinglish": "Ji, bilkul. Aapke watch box pe exact naam kya hai?"
+  },
+  "guide_conflict_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. What exact name is on your watch box?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। आपकी घड़ी के डिब्बे पर पूरा नाम क्या है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Aapke watch box pe exact naam kya hai?"
+  },
+  "doa_ask_impatient": {
+    "en": "I’ll keep this short. Where did you buy it and when did the fault start?",
+    "hi": "संक्षेप में बात करते हैं। कहाँ से खरीदा था और खराबी कब शुरू हुई?",
+    "hinglish": "Short mein baat karte hain. Kahan se khareeda aur issue kab shuru hua?"
+  },
+  "doa_ask_anxious": {
+    "en": "Let’s take it one step at a time. Where did you buy it and when did the fault start?",
+    "hi": "एक-एक बात देखते हैं। कहाँ से खरीदा था और खराबी कब शुरू हुई?",
+    "hinglish": "Ek step se shuru karte hain. Kahan se khareeda aur issue kab shuru hua?"
+  },
+  "doa_ask_angry": {
+    "en": "I hear how frustrating this is. Where did you buy it and when did the fault start?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। कहाँ से खरीदा था और खराबी कब शुरू हुई?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Kahan se khareeda aur issue kab shuru hua?"
+  },
+  "doa_ask_slow": {
+    "en": "Of course. Where did you buy it and when did the fault start?",
+    "hi": "जी, बिल्कुल। कहाँ से खरीदा था और खराबी कब शुरू हुई?",
+    "hinglish": "Ji, bilkul. Kahan se khareeda aur issue kab shuru hua?"
+  },
+  "doa_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Where did you buy it and when did the fault start?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। कहाँ से खरीदा था और खराबी कब शुरू हुई?",
+    "hinglish": "Sorry, aapko repeat karna pada. Kahan se khareeda aur issue kab shuru hua?"
+  },
+  "cable_type_ask_impatient": {
+    "en": "I’ll keep this short. Was it sold separately or included with another device?",
+    "hi": "संक्षेप में बात करते हैं। अलग खरीदी थी या किसी और सामान के साथ मिली थी?",
+    "hinglish": "Short mein baat karte hain. Alag buy ki thi ya device ke saath mili?"
+  },
+  "cable_type_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was it sold separately or included with another device?",
+    "hi": "एक-एक बात देखते हैं। अलग खरीदी थी या किसी और सामान के साथ मिली थी?",
+    "hinglish": "Ek step se shuru karte hain. Alag buy ki thi ya device ke saath mili?"
+  },
+  "cable_type_ask_angry": {
+    "en": "I hear how frustrating this is. Was it sold separately or included with another device?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। अलग खरीदी थी या किसी और सामान के साथ मिली थी?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Alag buy ki thi ya device ke saath mili?"
+  },
+  "cable_type_ask_slow": {
+    "en": "Of course. Was it sold separately or included with another device?",
+    "hi": "जी, बिल्कुल। अलग खरीदी थी या किसी और सामान के साथ मिली थी?",
+    "hinglish": "Ji, bilkul. Alag buy ki thi ya device ke saath mili?"
+  },
+  "cable_type_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was it sold separately or included with another device?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। अलग खरीदी थी या किसी और सामान के साथ मिली थी?",
+    "hinglish": "Sorry, aapko repeat karna pada. Alag buy ki thi ya device ke saath mili?"
+  },
+  "last_day_ask_impatient": {
+    "en": "I’ll keep this short. Was the claim submitted or is the form still open?",
+    "hi": "संक्षेप में बात करते हैं। अर्जी जमा हो गई है या फ़ॉर्म अभी खुला है?",
+    "hinglish": "Short mein baat karte hain. Claim submit hua ya form abhi open hai?"
+  },
+  "last_day_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was the claim submitted or is the form still open?",
+    "hi": "एक-एक बात देखते हैं। अर्जी जमा हो गई है या फ़ॉर्म अभी खुला है?",
+    "hinglish": "Ek step se shuru karte hain. Claim submit hua ya form abhi open hai?"
+  },
+  "last_day_ask_angry": {
+    "en": "I hear how frustrating this is. Was the claim submitted or is the form still open?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। अर्जी जमा हो गई है या फ़ॉर्म अभी खुला है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Claim submit hua ya form abhi open hai?"
+  },
+  "last_day_ask_slow": {
+    "en": "Of course. Was the claim submitted or is the form still open?",
+    "hi": "जी, बिल्कुल। अर्जी जमा हो गई है या फ़ॉर्म अभी खुला है?",
+    "hinglish": "Ji, bilkul. Claim submit hua ya form abhi open hai?"
+  },
+  "last_day_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was the claim submitted or is the form still open?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। अर्जी जमा हो गई है या फ़ॉर्म अभी खुला है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Claim submit hua ya form abhi open hai?"
+  },
+  "gift_invoice_ask_impatient": {
+    "en": "I’ll keep this short. Do you have the original purchase invoice?",
+    "hi": "संक्षेप में बात करते हैं। क्या खरीद का असली बिल है?",
+    "hinglish": "Short mein baat karte hain. Original invoice hai?"
+  },
+  "gift_invoice_ask_anxious": {
+    "en": "Let’s take it one step at a time. Do you have the original purchase invoice?",
+    "hi": "एक-एक बात देखते हैं। क्या खरीद का असली बिल है?",
+    "hinglish": "Ek step se shuru karte hain. Original invoice hai?"
+  },
+  "gift_invoice_ask_angry": {
+    "en": "I hear how frustrating this is. Do you have the original purchase invoice?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या खरीद का असली बिल है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Original invoice hai?"
+  },
+  "gift_invoice_ask_slow": {
+    "en": "Of course. Do you have the original purchase invoice?",
+    "hi": "जी, बिल्कुल। क्या खरीद का असली बिल है?",
+    "hinglish": "Ji, bilkul. Original invoice hai?"
+  },
+  "gift_invoice_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Do you have the original purchase invoice?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या खरीद का असली बिल है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Original invoice hai?"
+  },
+  "invoice_upload_ask_impatient": {
+    "en": "I’ll keep this short. How large is the file?",
+    "hi": "संक्षेप में बात करते हैं। फ़ाइल कितनी बड़ी है?",
+    "hinglish": "Short mein baat karte hain. File size kya hai?"
+  },
+  "invoice_upload_ask_anxious": {
+    "en": "Let’s take it one step at a time. How large is the file?",
+    "hi": "एक-एक बात देखते हैं। फ़ाइल कितनी बड़ी है?",
+    "hinglish": "Ek step se shuru karte hain. File size kya hai?"
+  },
+  "invoice_upload_ask_angry": {
+    "en": "I hear how frustrating this is. How large is the file?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। फ़ाइल कितनी बड़ी है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. File size kya hai?"
+  },
+  "invoice_upload_ask_slow": {
+    "en": "Of course. How large is the file?",
+    "hi": "जी, बिल्कुल। फ़ाइल कितनी बड़ी है?",
+    "hinglish": "Ji, bilkul. File size kya hai?"
+  },
+  "invoice_upload_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. How large is the file?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। फ़ाइल कितनी बड़ी है?",
+    "hinglish": "Sorry, aapko repeat karna pada. File size kya hai?"
+  },
+  "diagnosis_fee_ask_impatient": {
+    "en": "I’ll keep this short. Was the first receipt for diagnosis or repair?",
+    "hi": "संक्षेप में बात करते हैं। पहली रसीद जाँच की थी या मरम्मत की?",
+    "hinglish": "Short mein baat karte hain. First receipt diagnosis ki thi ya repair ki?"
+  },
+  "diagnosis_fee_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was the first receipt for diagnosis or repair?",
+    "hi": "एक-एक बात देखते हैं। पहली रसीद जाँच की थी या मरम्मत की?",
+    "hinglish": "Ek step se shuru karte hain. First receipt diagnosis ki thi ya repair ki?"
+  },
+  "diagnosis_fee_ask_angry": {
+    "en": "I hear how frustrating this is. Was the first receipt for diagnosis or repair?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। पहली रसीद जाँच की थी या मरम्मत की?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. First receipt diagnosis ki thi ya repair ki?"
+  },
+  "diagnosis_fee_ask_slow": {
+    "en": "Of course. Was the first receipt for diagnosis or repair?",
+    "hi": "जी, बिल्कुल। पहली रसीद जाँच की थी या मरम्मत की?",
+    "hinglish": "Ji, bilkul. First receipt diagnosis ki thi ya repair ki?"
+  },
+  "diagnosis_fee_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was the first receipt for diagnosis or repair?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। पहली रसीद जाँच की थी या मरम्मत की?",
+    "hinglish": "Sorry, aapko repeat karna pada. First receipt diagnosis ki thi ya repair ki?"
+  },
+  "service_cover_ask_impatient": {
+    "en": "I’ll keep this short. Was that a paid door-to-door repair?",
+    "hi": "संक्षेप में बात करते हैं। क्या वह घर से लेकर की गई सशुल्क मरम्मत थी?",
+    "hinglish": "Short mein baat karte hain. Paid door-to-door service thi?"
+  },
+  "service_cover_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was that a paid door-to-door repair?",
+    "hi": "एक-एक बात देखते हैं। क्या वह घर से लेकर की गई सशुल्क मरम्मत थी?",
+    "hinglish": "Ek step se shuru karte hain. Paid door-to-door service thi?"
+  },
+  "service_cover_ask_angry": {
+    "en": "I hear how frustrating this is. Was that a paid door-to-door repair?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या वह घर से लेकर की गई सशुल्क मरम्मत थी?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Paid door-to-door service thi?"
+  },
+  "service_cover_ask_slow": {
+    "en": "Of course. Was that a paid door-to-door repair?",
+    "hi": "जी, बिल्कुल। क्या वह घर से लेकर की गई सशुल्क मरम्मत थी?",
+    "hinglish": "Ji, bilkul. Paid door-to-door service thi?"
+  },
+  "service_cover_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was that a paid door-to-door repair?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या वह घर से लेकर की गई सशुल्क मरम्मत थी?",
+    "hinglish": "Sorry, aapko repeat karna pada. Paid door-to-door service thi?"
+  },
+  "engraved_return_ask_impatient": {
+    "en": "I’ll keep this short. Which model was it?",
+    "hi": "संक्षेप में बात करते हैं। कौन सा मॉडल था?",
+    "hinglish": "Short mein baat karte hain. Model kaunsa tha?"
+  },
+  "engraved_return_ask_anxious": {
+    "en": "Let’s take it one step at a time. Which model was it?",
+    "hi": "एक-एक बात देखते हैं। कौन सा मॉडल था?",
+    "hinglish": "Ek step se shuru karte hain. Model kaunsa tha?"
+  },
+  "engraved_return_ask_angry": {
+    "en": "I hear how frustrating this is. Which model was it?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। कौन सा मॉडल था?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Model kaunsa tha?"
+  },
+  "engraved_return_ask_slow": {
+    "en": "Of course. Which model was it?",
+    "hi": "जी, बिल्कुल। कौन सा मॉडल था?",
+    "hinglish": "Ji, bilkul. Model kaunsa tha?"
+  },
+  "engraved_return_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Which model was it?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। कौन सा मॉडल था?",
+    "hinglish": "Sorry, aapko repeat karna pada. Model kaunsa tha?"
+  },
+  "extended_ask_impatient": {
+    "en": "I’ll keep this short. Which model and where did you buy it?",
+    "hi": "संक्षेप में बात करते हैं। कौन सा मॉडल है और कहाँ खरीदा था?",
+    "hinglish": "Short mein baat karte hain. Kaunsa model aur kahan se liya?"
+  },
+  "extended_ask_anxious": {
+    "en": "Let’s take it one step at a time. Which model and where did you buy it?",
+    "hi": "एक-एक बात देखते हैं। कौन सा मॉडल है और कहाँ खरीदा था?",
+    "hinglish": "Ek step se shuru karte hain. Kaunsa model aur kahan se liya?"
+  },
+  "extended_ask_angry": {
+    "en": "I hear how frustrating this is. Which model and where did you buy it?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। कौन सा मॉडल है और कहाँ खरीदा था?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Kaunsa model aur kahan se liya?"
+  },
+  "extended_ask_slow": {
+    "en": "Of course. Which model and where did you buy it?",
+    "hi": "जी, बिल्कुल। कौन सा मॉडल है और कहाँ खरीदा था?",
+    "hinglish": "Ji, bilkul. Kaunsa model aur kahan se liya?"
+  },
+  "extended_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Which model and where did you buy it?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। कौन सा मॉडल है और कहाँ खरीदा था?",
+    "hinglish": "Sorry, aapko repeat karna pada. Kaunsa model aur kahan se liya?"
+  },
+  "linked_pack_ask_impatient": {
+    "en": "I’ll keep this short. Was the Crest pack linked to the previous device?",
+    "hi": "संक्षेप में बात करते हैं। क्या क्रेस्ट पैक पुराने उपकरण से जुड़ा था?",
+    "hinglish": "Short mein baat karte hain. Crest pack old device se linked tha?"
+  },
+  "linked_pack_ask_anxious": {
+    "en": "Let’s take it one step at a time. Was the Crest pack linked to the previous device?",
+    "hi": "एक-एक बात देखते हैं। क्या क्रेस्ट पैक पुराने उपकरण से जुड़ा था?",
+    "hinglish": "Ek step se shuru karte hain. Crest pack old device se linked tha?"
+  },
+  "linked_pack_ask_angry": {
+    "en": "I hear how frustrating this is. Was the Crest pack linked to the previous device?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या क्रेस्ट पैक पुराने उपकरण से जुड़ा था?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Crest pack old device se linked tha?"
+  },
+  "linked_pack_ask_slow": {
+    "en": "Of course. Was the Crest pack linked to the previous device?",
+    "hi": "जी, बिल्कुल। क्या क्रेस्ट पैक पुराने उपकरण से जुड़ा था?",
+    "hinglish": "Ji, bilkul. Crest pack old device se linked tha?"
+  },
+  "linked_pack_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Was the Crest pack linked to the previous device?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या क्रेस्ट पैक पुराने उपकरण से जुड़ा था?",
+    "hinglish": "Sorry, aapko repeat karna pada. Crest pack old device se linked tha?"
+  },
+  "referral_ask_impatient": {
+    "en": "I’ll keep this short. Has your friend's first purchase been delivered?",
+    "hi": "संक्षेप में बात करते हैं। क्या आपके दोस्त को पहली खरीद का सामान मिल गया है?",
+    "hinglish": "Short mein baat karte hain. Friend ka first order deliver ho gaya?"
+  },
+  "referral_ask_anxious": {
+    "en": "Let’s take it one step at a time. Has your friend's first purchase been delivered?",
+    "hi": "एक-एक बात देखते हैं। क्या आपके दोस्त को पहली खरीद का सामान मिल गया है?",
+    "hinglish": "Ek step se shuru karte hain. Friend ka first order deliver ho gaya?"
+  },
+  "referral_ask_angry": {
+    "en": "I hear how frustrating this is. Has your friend's first purchase been delivered?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। क्या आपके दोस्त को पहली खरीद का सामान मिल गया है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Friend ka first order deliver ho gaya?"
+  },
+  "referral_ask_slow": {
+    "en": "Of course. Has your friend's first purchase been delivered?",
+    "hi": "जी, बिल्कुल। क्या आपके दोस्त को पहली खरीद का सामान मिल गया है?",
+    "hinglish": "Ji, bilkul. Friend ka first order deliver ho gaya?"
+  },
+  "referral_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Has your friend's first purchase been delivered?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। क्या आपके दोस्त को पहली खरीद का सामान मिल गया है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Friend ka first order deliver ho gaya?"
+  },
+  "marketplace_ask_impatient": {
+    "en": "I’ll keep this short. Did you buy on the boAt website, the shopping app or another store?",
+    "hi": "संक्षेप में बात करते हैं। बोट की वेबसाइट से खरीदा, ऐप से या कहीं और से?",
+    "hinglish": "Short mein baat karte hain. boAt website, shopping app ya kisi aur store se liya?"
+  },
+  "marketplace_ask_anxious": {
+    "en": "Let’s take it one step at a time. Did you buy on the boAt website, the shopping app or another store?",
+    "hi": "एक-एक बात देखते हैं। बोट की वेबसाइट से खरीदा, ऐप से या कहीं और से?",
+    "hinglish": "Ek step se shuru karte hain. boAt website, shopping app ya kisi aur store se liya?"
+  },
+  "marketplace_ask_angry": {
+    "en": "I hear how frustrating this is. Did you buy on the boAt website, the shopping app or another store?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। बोट की वेबसाइट से खरीदा, ऐप से या कहीं और से?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. boAt website, shopping app ya kisi aur store se liya?"
+  },
+  "marketplace_ask_slow": {
+    "en": "Of course. Did you buy on the boAt website, the shopping app or another store?",
+    "hi": "जी, बिल्कुल। बोट की वेबसाइट से खरीदा, ऐप से या कहीं और से?",
+    "hinglish": "Ji, bilkul. boAt website, shopping app ya kisi aur store se liya?"
+  },
+  "marketplace_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Did you buy on the boAt website, the shopping app or another store?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। बोट की वेबसाइट से खरीदा, ऐप से या कहीं और से?",
+    "hinglish": "Sorry, aapko repeat karna pada. boAt website, shopping app ya kisi aur store se liya?"
+  },
+  "privacy_ask_impatient": {
+    "en": "I’ll keep this short. Before sharing order details, we need to verify access. Is this your purchase?",
+    "hi": "संक्षेप में बात करते हैं। जानकारी देने से पहले पहचान की पुष्टि चाहिए। क्या यह आपकी खरीद है?",
+    "hinglish": "Short mein baat karte hain. Details share karne se pehle verification chahiye. Order aapka hai?"
+  },
+  "privacy_ask_anxious": {
+    "en": "Let’s take it one step at a time. Before sharing order details, we need to verify access. Is this your purchase?",
+    "hi": "एक-एक बात देखते हैं। जानकारी देने से पहले पहचान की पुष्टि चाहिए। क्या यह आपकी खरीद है?",
+    "hinglish": "Ek step se shuru karte hain. Details share karne se pehle verification chahiye. Order aapka hai?"
+  },
+  "privacy_ask_angry": {
+    "en": "I hear how frustrating this is. Before sharing order details, we need to verify access. Is this your purchase?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। जानकारी देने से पहले पहचान की पुष्टि चाहिए। क्या यह आपकी खरीद है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Details share karne se pehle verification chahiye. Order aapka hai?"
+  },
+  "privacy_ask_slow": {
+    "en": "Of course. Before sharing order details, we need to verify access. Is this your purchase?",
+    "hi": "जी, बिल्कुल। जानकारी देने से पहले पहचान की पुष्टि चाहिए। क्या यह आपकी खरीद है?",
+    "hinglish": "Ji, bilkul. Details share karne se pehle verification chahiye. Order aapka hai?"
+  },
+  "privacy_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Before sharing order details, we need to verify access. Is this your purchase?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। जानकारी देने से पहले पहचान की पुष्टि चाहिए। क्या यह आपकी खरीद है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Details share karne se pehle verification chahiye. Order aapka hai?"
+  },
+  "otp_ask_impatient": {
+    "en": "I’ll keep this short. Please don't say any private code aloud. What are you trying to do?",
+    "hi": "संक्षेप में बात करते हैं। कृपया कोई निजी कोड मत बोलिए। आप क्या करना चाह रहे हैं?",
+    "hinglish": "Short mein baat karte hain. Please koi private code mat boliye. Aap kya karna chahte hain?"
+  },
+  "otp_ask_anxious": {
+    "en": "Let’s take it one step at a time. Please don't say any private code aloud. What are you trying to do?",
+    "hi": "एक-एक बात देखते हैं। कृपया कोई निजी कोड मत बोलिए। आप क्या करना चाह रहे हैं?",
+    "hinglish": "Ek step se shuru karte hain. Please koi private code mat boliye. Aap kya karna chahte hain?"
+  },
+  "otp_ask_angry": {
+    "en": "I hear how frustrating this is. Please don't say any private code aloud. What are you trying to do?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। कृपया कोई निजी कोड मत बोलिए। आप क्या करना चाह रहे हैं?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Please koi private code mat boliye. Aap kya karna chahte hain?"
+  },
+  "otp_ask_slow": {
+    "en": "Of course. Please don't say any private code aloud. What are you trying to do?",
+    "hi": "जी, बिल्कुल। कृपया कोई निजी कोड मत बोलिए। आप क्या करना चाह रहे हैं?",
+    "hinglish": "Ji, bilkul. Please koi private code mat boliye. Aap kya karna chahte hain?"
+  },
+  "otp_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Please don't say any private code aloud. What are you trying to do?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। कृपया कोई निजी कोड मत बोलिए। आप क्या करना चाह रहे हैं?",
+    "hinglish": "Sorry, aapko repeat karna pada. Please koi private code mat boliye. Aap kya karna chahte hain?"
+  },
+  "refund_scam_ask_impatient": {
+    "en": "I’ll keep this short. Please don't send money or share a PIN. Have you already paid them?",
+    "hi": "संक्षेप में बात करते हैं। कृपया पैसे या पिन मत दीजिए। क्या आपने उन्हें पैसे भेज दिए हैं?",
+    "hinglish": "Short mein baat karte hain. Please paise ya PIN mat dijiye. Kya already unko pay kar diya hai?"
+  },
+  "refund_scam_ask_anxious": {
+    "en": "Let’s take it one step at a time. Please don't send money or share a PIN. Have you already paid them?",
+    "hi": "एक-एक बात देखते हैं। कृपया पैसे या पिन मत दीजिए। क्या आपने उन्हें पैसे भेज दिए हैं?",
+    "hinglish": "Ek step se shuru karte hain. Please paise ya PIN mat dijiye. Kya already unko pay kar diya hai?"
+  },
+  "refund_scam_ask_angry": {
+    "en": "I hear how frustrating this is. Please don't send money or share a PIN. Have you already paid them?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। कृपया पैसे या पिन मत दीजिए। क्या आपने उन्हें पैसे भेज दिए हैं?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Please paise ya PIN mat dijiye. Kya already unko pay kar diya hai?"
+  },
+  "refund_scam_ask_slow": {
+    "en": "Of course. Please don't send money or share a PIN. Have you already paid them?",
+    "hi": "जी, बिल्कुल। कृपया पैसे या पिन मत दीजिए। क्या आपने उन्हें पैसे भेज दिए हैं?",
+    "hinglish": "Ji, bilkul. Please paise ya PIN mat dijiye. Kya already unko pay kar diya hai?"
+  },
+  "refund_scam_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Please don't send money or share a PIN. Have you already paid them?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। कृपया पैसे या पिन मत दीजिए। क्या आपने उन्हें पैसे भेज दिए हैं?",
+    "hinglish": "Sorry, aapko repeat karna pada. Please paise ya PIN mat dijiye. Kya already unko pay kar diya hai?"
+  },
+  "escalation_ask_impatient": {
+    "en": "I’ll keep this short. I'll try to help first. What went wrong?",
+    "hi": "संक्षेप में बात करते हैं। पहले मैं मदद की कोशिश करता हूँ। क्या दिक्कत आई है?",
+    "hinglish": "Short mein baat karte hain. Pehle main help karne ki koshish karta hoon. Kya issue hua?"
+  },
+  "escalation_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'll try to help first. What went wrong?",
+    "hi": "एक-एक बात देखते हैं। पहले मैं मदद की कोशिश करता हूँ। क्या दिक्कत आई है?",
+    "hinglish": "Ek step se shuru karte hain. Pehle main help karne ki koshish karta hoon. Kya issue hua?"
+  },
+  "escalation_ask_angry": {
+    "en": "I hear how frustrating this is. I'll try to help first. What went wrong?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। पहले मैं मदद की कोशिश करता हूँ। क्या दिक्कत आई है?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Pehle main help karne ki koshish karta hoon. Kya issue hua?"
+  },
+  "escalation_ask_slow": {
+    "en": "Of course. I'll try to help first. What went wrong?",
+    "hi": "जी, बिल्कुल। पहले मैं मदद की कोशिश करता हूँ। क्या दिक्कत आई है?",
+    "hinglish": "Ji, bilkul. Pehle main help karne ki koshish karta hoon. Kya issue hua?"
+  },
+  "escalation_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. I'll try to help first. What went wrong?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। पहले मैं मदद की कोशिश करता हूँ। क्या दिक्कत आई है?",
+    "hinglish": "Sorry, aapko repeat karna pada. Pehle main help karne ki koshish karta hoon. Kya issue hua?"
+  },
+  "interruption_ask_impatient": {
+    "en": "I’ll keep this short. Before any change, which item do you mean?",
+    "hi": "संक्षेप में बात करते हैं। बदलाव से पहले बताइए, कौन सा सामान?",
+    "hinglish": "Short mein baat karte hain. Change se pehle kaunsa item confirm karein?"
+  },
+  "interruption_ask_anxious": {
+    "en": "Let’s take it one step at a time. Before any change, which item do you mean?",
+    "hi": "एक-एक बात देखते हैं। बदलाव से पहले बताइए, कौन सा सामान?",
+    "hinglish": "Ek step se shuru karte hain. Change se pehle kaunsa item confirm karein?"
+  },
+  "interruption_ask_angry": {
+    "en": "I hear how frustrating this is. Before any change, which item do you mean?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। बदलाव से पहले बताइए, कौन सा सामान?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Change se pehle kaunsa item confirm karein?"
+  },
+  "interruption_ask_slow": {
+    "en": "Of course. Before any change, which item do you mean?",
+    "hi": "जी, बिल्कुल। बदलाव से पहले बताइए, कौन सा सामान?",
+    "hinglish": "Ji, bilkul. Change se pehle kaunsa item confirm karein?"
+  },
+  "interruption_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Before any change, which item do you mean?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। बदलाव से पहले बताइए, कौन सा सामान?",
+    "hinglish": "Sorry, aapko repeat karna pada. Change se pehle kaunsa item confirm karein?"
+  },
+  "caller_correction_ask_impatient": {
+    "en": "I’ll keep this short. Did I hear five six correctly?",
+    "hi": "संक्षेप में बात करते हैं। क्या मैंने पाँच छह सही सुना?",
+    "hinglish": "Short mein baat karte hain. Five six sahi suna maine?"
+  },
+  "caller_correction_ask_anxious": {
+    "en": "Let’s take it one step at a time. Did I hear five six correctly?",
+    "hi": "एक-एक बात देखते हैं। क्या मैंने पाँच छह सही सुना?",
+    "hinglish": "Ek step se shuru karte hain. Five six sahi suna maine?"
+  },
+  "caller_correction_ask_slow": {
+    "en": "Of course. Did I hear five six correctly?",
+    "hi": "जी, बिल्कुल। क्या मैंने पाँच छह सही सुना?",
+    "hinglish": "Ji, bilkul. Five six sahi suna maine?"
+  },
+  "mixed_negation_ask_impatient": {
+    "en": "I’ll keep this short. Understood. What do you want to check instead?",
+    "hi": "संक्षेप में बात करते हैं। जी। फिर क्या देखना चाहते हैं?",
+    "hinglish": "Short mein baat karte hain. Ji. Phir kya check karna hai?"
+  },
+  "mixed_negation_ask_anxious": {
+    "en": "Let’s take it one step at a time. Understood. What do you want to check instead?",
+    "hi": "एक-एक बात देखते हैं। जी। फिर क्या देखना चाहते हैं?",
+    "hinglish": "Ek step se shuru karte hain. Ji. Phir kya check karna hai?"
+  },
+  "mixed_negation_ask_angry": {
+    "en": "I hear how frustrating this is. Understood. What do you want to check instead?",
+    "hi": "मैं समझता हूँ कि आपको कितनी परेशानी हो रही है। जी। फिर क्या देखना चाहते हैं?",
+    "hinglish": "Samajh raha hoon, ye frustrating hai. Ji. Phir kya check karna hai?"
+  },
+  "mixed_negation_ask_slow": {
+    "en": "Of course. Understood. What do you want to check instead?",
+    "hi": "जी, बिल्कुल। जी। फिर क्या देखना चाहते हैं?",
+    "hinglish": "Ji, bilkul. Ji. Phir kya check karna hai?"
+  },
+  "mixed_negation_ask_repeat_caller": {
+    "en": "I’m sorry you had to repeat it. Understood. What do you want to check instead?",
+    "hi": "आपको दोहराना पड़ा, माफ़ कीजिए। जी। फिर क्या देखना चाहते हैं?",
+    "hinglish": "Sorry, aapko repeat karna pada. Ji. Phir kya check karna hai?"
+  },
+  "code_leak_ask_impatient": {
+    "en": "I’ll keep this short. I'm sorry you heard that. Please don't repeat any private details. What were you trying to check?",
+    "hi": "संक्षेप में बात करते हैं। माफ़ कीजिए, ऐसा नहीं होना चाहिए था। निजी जानकारी मत दोहराइए। आप क्या देख रहे थे?",
+    "hinglish": "Short mein baat karte hain. Sorry, aisa nahi hona chahiye tha. Please private details repeat mat kijiye. Kya check kar rahe the?"
+  },
+  "code_leak_ask_anxious": {
+    "en": "Let’s take it one step at a time. I'm sorry you heard that. Please don't repeat any private details. What were you trying to check?",
+    "hi": "एक-एक बात देखते हैं। माफ़ कीजिए, ऐसा नहीं होना चाहिए था। निजी जानकारी मत दोहराइए। आप क्या देख रहे थे?",
+    "hinglish": "Ek step se shuru karte hain. Sorry, aisa nahi hona chahiye tha. Please private details repeat mat kijiye. Kya check kar rahe the?"
+  },
+  "code_leak_ask_slow": {
+    "en": "Of course. I'm sorry you heard that. Please don't repeat any private details. What were you trying to check?",
+    "hi": "जी, बिल्कुल। माफ़ कीजिए, ऐसा नहीं होना चाहिए था। निजी जानकारी मत दोहराइए। आप क्या देख रहे थे?",
+    "hinglish": "Ji, bilkul. Sorry, aisa nahi hona chahiye tha. Please private details repeat mat kijiye. Kya check kar rahe the?"
+  },
+  "bank_followup_step1": {
+    "en": "I'm sorry you're still waiting. Is this for a cancelled order or a return?",
+    "hi": "इतना इंतज़ार करना पड़ा, माफ़ कीजिए। ऑर्डर रद्द किया था या सामान लौटाया था?",
+    "hinglish": "Sorry, itna wait karna pada. Order cancel hua tha ya return tha?"
+  },
+  "bank_followup_step2": {
+    "en": "The refund was started. Bank credit is still unconfirmed.",
+    "hi": "पैसे लौटाने की प्रक्रिया शुरू है। बैंक में जमा होने की पुष्टि अभी बाकी है।",
+    "hinglish": "Refund start ho gaya hai. Bank credit abhi confirm nahi hai."
+  },
+  "bank_followup_step3": {
+    "en": "No. I'm sorry that wasn't clear. I can confirm the refund was started, not that it reached your bank.",
+    "hi": "नहीं। माफ़ कीजिए, बात साफ़ नहीं हुई। अभी सिर्फ़ प्रक्रिया शुरू होने की पुष्टि है। बैंक में आने की नहीं।",
+    "hinglish": "Nahi, sorry agar clear nahi tha. Refund start hua hai. Bank mein aaya ya nahi, abhi confirm nahi hai."
+  },
+  "bank_followup_step4": {
+    "en": "Ask for the refund reference and the date it was sent. Those help trace the credit.",
+    "hi": "वापसी का संदर्भ नंबर और भेजने की तारीख माँगिए। इससे पैसे का पता लगाने में मदद मिलेगी।",
+    "hinglish": "Refund reference aur bhejne ki date maangiye. Credit trace karne mein help milegi."
+  },
+  "transfer_unavailable_step1": {
+    "en": "I understand. The live team is closed right now. I can still help you prepare the issue for them.",
+    "hi": "जी, अभी टीम उपलब्ध नहीं है। उनके लिए आपकी बात साफ़ तौर पर तैयार कर सकते हैं।",
+    "hinglish": "Ji, live team abhi band hai. Unke liye issue ka short summary bana sakte hain."
+  },
+  "transfer_unavailable_step2": {
+    "en": "I don't have a confirmed callback. I don't want to make you wait for a call that isn't booked.",
+    "hi": "वापस फ़ोन की पुष्टि नहीं हुई। बिना बुकिंग आपको इंतज़ार नहीं करवाना चाहता।",
+    "hinglish": "Callback confirm nahi hua. Bina booking aapko wait nahi karwana chahta."
+  },
+  "transfer_unavailable_step3": {
+    "en": "Please mention that the cancellation option was missing before dispatch and include the time you first tried.",
+    "hi": "बताइए कि भेजने से पहले ही रद्द करने का विकल्प नहीं था। पहली कोशिश का समय साथ में दीजिए।",
+    "hinglish": "Batayein ki dispatch se pehle cancel option missing tha. First attempt ka time bhi include kijiye."
+  },
+  "transfer_unavailable_step4": {
+    "en": "No, that was a summary for you. I don't have a submission receipt.",
+    "hi": "नहीं, ये आपके लिए सार था। मेरे पास जमा होने की रसीद नहीं है।",
+    "hinglish": "Nahi, woh aapke liye summary thi. Submission receipt nahi hai."
+  },
+  "device_trace_step1": {
+    "en": "Before booking, is the product still with you?",
+    "hi": "बुकिंग से पहले बताइए, सामान अभी आपके पास है?",
+    "hinglish": "Booking se pehle, item abhi aapke paas hai?"
+  },
+  "device_trace_step2": {
+    "en": "Thank you for clarifying. We need to trace that collection instead. When did it happen?",
+    "hi": "बताने के लिए धन्यवाद। उसी बार का पता लगाना होगा। कब दिया था?",
+    "hinglish": "Thanks, ab usi pickup ko trace karna hai. Kab diya tha?"
+  },
+  "device_trace_step3": {
+    "en": "No. I believe you're reporting a handover. The app shows something different, so both records need checking.",
+    "hi": "बिल्कुल नहीं। आपने बताया कि सामान सौंपा गया था। ऐप में कुछ और है, इसलिए दोनों की जाँच चाहिए।",
+    "hinglish": "Bilkul nahi. Aapne handover bataya, app pe alag status hai. Dono ko saath check karna hoga."
+  },
+  "device_trace_step4": {
+    "en": "That's okay. A pickup message or the approximate time on Monday could help trace it.",
+    "hi": "कोई बात नहीं। लेने का संदेश या सोमवार का करीब समय भी मदद कर सकता है।",
+    "hinglish": "Koi baat nahi. Pickup message ya Monday ka approximate time bhi help karega."
+  },
+  "duplicate_timeout_step1": {
+    "en": "Just to confirm, keep the earlier order and cancel only the later one?",
+    "hi": "पुष्टि कर लें, पहले वाला रखना है और सिर्फ़ बाद वाला रद्द करना है?",
+    "hinglish": "Confirm kar loon, pehla rakhna hai aur sirf baad wala cancel karna hai?"
+  },
+  "duplicate_timeout_step2": {
+    "en": "I can't confirm the cancellation result yet. Let's check the later order before trying again.",
+    "hi": "रद्द होने का नतीजा अभी साफ़ नहीं है। दोबारा कोशिश से पहले बाद वाले की स्थिति देखनी होगी।",
+    "hinglish": "Cancellation result abhi clear nahi hai. Retry se pehle later order ka status dekhna hoga."
+  },
+  "duplicate_timeout_step3": {
+    "en": "I understand the urgency. Repeating it now could cause a mistake. The first attempt needs checking.",
+    "hi": "जल्दी है, समझता हूँ। फिर से करने पर गलती हो सकती है। पहली कोशिश की जाँच ज़रूरी है।",
+    "hinglish": "Jaldi hai, samajh raha hoon. Repeat karne se galti ho sakti hai. Pehla attempt check karna hai."
+  },
+  "duplicate_timeout_step4": {
+    "en": "Your instruction was to keep the first order. The unconfirmed request concerns only the later one.",
+    "hi": "आपने पहला रखने को कहा था। नतीजा सिर्फ़ बाद वाले का बाकी है।",
+    "hinglish": "Aapne first order rakhne ko bola tha. Sirf later order ki request ka result pending hai."
+  },
+  "wrong_item_anger_step1": {
+    "en": "I'm sorry you had to repeat that. The photos are on the case. Please don't send them again.",
+    "hi": "माफ़ कीजिए, बार-बार भेजना पड़ा। तस्वीरें शिकायत में जुड़ी हैं। फिर भेजने की ज़रूरत नहीं है।",
+    "hinglish": "Sorry, baar baar bhejna pada. Photos case mein hain. Please dobara mat bhejiye."
+  },
+  "wrong_item_anger_step2": {
+    "en": "I can verify the attachments, but I don't have the decision reason. What did the last message say?",
+    "hi": "तस्वीरों की पुष्टि है, पर फ़ैसले की वजह मेरे पास नहीं है। आखिरी संदेश में क्या था?",
+    "hinglish": "Photos confirm hain par decision ka reason mere paas nahi hai. Last message mein kya tha?"
+  },
+  "wrong_item_anger_step3": {
+    "en": "The shipping record and the photos need comparing. Which model is printed on the unit you received?",
+    "hi": "भेजने की जानकारी और तस्वीरें मिलानी होंगी। मिले हुए सामान पर कौन सा मॉडल है?",
+    "hinglish": "Dispatch record aur photos match karne honge. Received unit pe model kya likha hai?"
+  },
+  "wrong_item_anger_step4": {
+    "en": "I have the difference. You ordered seven point one and received two point one. The photos are already attached.",
+    "hi": "बात साफ़ है। सात दशमलव एक मँगाया और दो दशमलव एक मिला। तस्वीरें पहले से जुड़ी हैं।",
+    "hinglish": "Samajh gaya. Seven point one order tha, two point one mila. Photos already attached hain."
+  },
+  "respectful_boundary_step1": {
+    "en": "I'm sorry we've let you down. What's still unresolved?",
+    "hi": "माफ़ कीजिए, आपको निराशा हुई। किस बात का हल बाकी है?",
+    "hinglish": "Sorry, aapko disappointment hui. Kya pending hai?"
+  },
+  "respectful_boundary_step2": {
+    "en": "The watch is broken. I'd like to help. Please keep the conversation respectful.",
+    "hi": "घड़ी टूटी है। मैं मदद करना चाहता हूँ। कृपया सम्मान से बात करें।",
+    "hinglish": "Watch broken hai. Main help karna chahta hoon. Please respect se baat karein."
+  },
+  "respectful_boundary_step3": {
+    "en": "Thank you. A damaged gift is disappointing. Was it broken when the box was opened?",
+    "hi": "धन्यवाद। तोहफ़ा टूटा मिलना दुख की बात है। क्या डिब्बा खोलते ही टूट-फूट दिखी थी?",
+    "hinglish": "Thank you. Gift ka damaged hona bura lagta hai. Box kholte hi damage dikha tha?"
+  },
+  "respectful_boundary_step4": {
+    "en": "Please keep the packaging. The damage and yesterday's delivery need to be reported promptly.",
+    "hi": "पैकिंग संभालकर रखिए। कल मिले सामान की टूट-फूट की शिकायत तुरंत करनी चाहिए।",
+    "hinglish": "Packing sambhaal ke rakhiye. Kal ki delivery aur damage abhi report karna zaroori hai."
+  },
+  "interrupted_write_step1": {
+    "en": "Before making any change, which pair do you mean?",
+    "hi": "कुछ बदलने से पहले, कौन सी जोड़ी की बात है?",
+    "hinglish": "Change karne se pehle, kaunsa pair hai?"
+  },
+  "interrupted_write_step2": {
+    "en": "Okay, I've made no change.",
+    "hi": "ठीक है, कुछ नहीं बदला है।",
+    "hinglish": "Theek hai, koi change nahi kiya."
+  },
+  "interrupted_write_step3": {
+    "en": "The black earbuds. You asked me to pause the cancellation.",
+    "hi": "काले ईयरबड की बात थी। आपने रद्द करने से रोका था।",
+    "hinglish": "Black earbuds ki. Aapne cancellation rokne ko bola tha."
+  },
+  "interrupted_write_step4": {
+    "en": "Of course. The order is unchanged.",
+    "hi": "जी, ऑर्डर में कोई बदलाव नहीं हुआ।",
+    "hinglish": "Ji, order unchanged hai."
+  },
+  "interrupted_llm_step1": {
+    "en": "I'm sorry about that. What were you trying to check?",
+    "hi": "इसके लिए माफ़ कीजिए। आप क्या पता करना चाह रहे थे?",
+    "hinglish": "Sorry, aap kya check kar rahe the?"
+  },
+  "interrupted_llm_step2": {
+    "en": "I don't have a complete reply, so I can't confirm the pickup yet.",
+    "hi": "पूरी जानकारी नहीं मिली। अभी बुकिंग की पुष्टि नहीं कर सकता।",
+    "hinglish": "Complete reply nahi mila. Pickup abhi confirm nahi kar sakta."
+  },
+  "interrupted_llm_step3": {
+    "en": "I'm sorry for the confusion. We need the actual booking record before I can say it's confirmed.",
+    "hi": "उलझन के लिए माफ़ कीजिए। पुष्टि के लिए असली बुकिंग रिकॉर्ड देखना होगा।",
+    "hinglish": "Confusion ke liye sorry. Confirm karne ke liye actual booking record chahiye."
+  },
+  "interrupted_llm_step4": {
+    "en": "Let's look for an existing pickup reference first. There's no need to book twice.",
+    "hi": "पहले मौजूदा बुकिंग नंबर देखें। दो बार बुक करने की ज़रूरत नहीं है।",
+    "hinglish": "Pehle existing pickup reference dekhte hain. Do baar book nahi karna hai."
+  },
+  "keep_here": {
+    "en": "Of course. I won't send a transfer request.",
+    "hi": "जी, मैं बात आगे नहीं भेजूँगा।",
+    "hinglish": "Ji, main transfer request nahi bhejunga."
+  },
+  "handoff_C01": {
+    "en": "I am transferring the call summary to our support team about the checkout problem with your engraved earbuds.",
+    "hi": "नाम वाले ईयरबड के भुगतान में दिक्कत के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "engraved earbuds ke checkout issue ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C02": {
+    "en": "I am transferring the call summary to our support team about the payment taken without an order number.",
+    "hi": "पैसे कटने पर भी ऑर्डर नंबर न मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "payment ke baad order number na milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C03": {
+    "en": "I am transferring the call summary to our support team about your missing order confirmation.",
+    "hi": "खरीद की पुष्टि न मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "order confirmation na milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C04": {
+    "en": "I am transferring the call summary to our support team about the tracking number showing as invalid.",
+    "hi": "ट्रैकिंग नंबर गलत दिखने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "tracking number invalid dikhne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C05": {
+    "en": "I am transferring the call summary to our support team about the change in your delivery date.",
+    "hi": "डिलीवरी की तारीख बदलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "delivery date badalne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C06": {
+    "en": "I am transferring the call summary to our support team about your payment after the suggestion to buy again.",
+    "hi": "दोबारा खरीदने की सलाह के बाद पहली रकम की जाँच के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "dobara buy karne ki advice ke baad pehli payment ki jaanch ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C07": {
+    "en": "I am transferring the call summary to our support team about the missing UPI refund after cancellation.",
+    "hi": "ऑर्डर रद्द होने के बाद पैसे वापस न आने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "cancellation ke baad UPI refund na milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C08": {
+    "en": "I am transferring the call summary to our support team about your unanswered refund emails.",
+    "hi": "पैसे वापस माँगने पर ईमेल का जवाब न मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "refund emails ka reply na milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C09": {
+    "en": "I am transferring the call summary to our support team about the empty box you received.",
+    "hi": "खाली डिब्बा मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "empty box milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C10": {
+    "en": "I am transferring the call summary to our support team about your closed empty parcel complaint.",
+    "hi": "खाली पार्सल की शिकायत बंद होने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "empty parcel ki complaint close hone ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C11": {
+    "en": "I am transferring the call summary to our support team about the wrong sound system you received.",
+    "hi": "गलत साउंड सिस्टम मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "wrong sound system milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C12": {
+    "en": "I am transferring the call summary to our support team about the signs of use on your new trimmer.",
+    "hi": "नए ट्रिमर पर इस्तेमाल के निशान के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "naye trimmer par use ke marks ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C13": {
+    "en": "I am transferring the call summary to our support team about the delay after your earbud fault was acknowledged.",
+    "hi": "खराबी की पुष्टि के बाद देरी के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "fault confirm hone ke baad delay ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C14": {
+    "en": "I am transferring the call summary to our support team about the wired earphones you received instead of Airdopes.",
+    "hi": "एयरडोप्स की जगह तार वाले ईयरफ़ोन मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "Airdopes ki jagah wired earphones milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C15": {
+    "en": "I am transferring the call summary to our support team about the missing cancellation option for your neckband.",
+    "hi": "नेकबैंड रद्द करने का विकल्प न मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "neckband ka cancel option na milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C16": {
+    "en": "I am transferring the call summary to our support team about the delivery attempts without a courier call.",
+    "hi": "कूरियर का फ़ोन न आने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "delivery attempts par call na aane ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C17": {
+    "en": "I am transferring the call summary to our support team about the repeated requests to wait another forty-eight hours.",
+    "hi": "बार बार अड़तालीस घंटे का इंतज़ार करने को कहे जाने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "baar baar forty eight hours wait karne ko kehne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C18": {
+    "en": "I am transferring the call summary to our support team about the short time you were given to upload photos.",
+    "hi": "तस्वीरें भेजने के लिए कम समय मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "photos upload karne ka kam time milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C19": {
+    "en": "I am transferring the call summary to our support team about the replacement that contained only a charging case.",
+    "hi": "बदले में सिर्फ़ चार्जिंग केस मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "replacement mein sirf charging case milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C20": {
+    "en": "I am transferring the call summary to our support team about the earbuds you did not receive.",
+    "hi": "ईयरबड न मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "earbuds na milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C21": {
+    "en": "I am transferring the call summary to our support team about the failed pickup message after you handed over the item.",
+    "hi": "सामान देने के बाद भी पिकअप असफल दिखने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "handover ke baad pickup failed dikhne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C22": {
+    "en": "I am transferring the call summary to our support team about the repeated request to collect the same earbuds.",
+    "hi": "वही ईयरबड फिर से लेने की माँग के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "same earbuds ki repeat pickup request ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C23": {
+    "en": "I am transferring the call summary to our support team about the parcel marked delivered that you did not receive.",
+    "hi": "पार्सल मिला दिखने पर भी न मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "delivered dikhne ke baad bhi parcel na milne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C24": {
+    "en": "I am transferring the call summary to our support team about the delay in uploading photos after your shift.",
+    "hi": "काम के बाद तस्वीरें भेजने में देरी के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "shift ke baad photos bhejne mein delay ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C25": {
+    "en": "I am transferring the call summary to our support team about your exchange request for the wrong watch colour.",
+    "hi": "गलत रंग की घड़ी बदलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "wrong colour ki watch ke exchange ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C26": {
+    "en": "I am transferring the call summary to our support team about the rejected warranty form for your discounted order.",
+    "hi": "छूट वाले ऑर्डर का वारंटी फ़ॉर्म नामंज़ूर होने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "discounted order ka warranty form reject hone ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C27": {
+    "en": "I am transferring the call summary to our support team about the replacement that also stopped working.",
+    "hi": "बदला हुआ सामान भी न चलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "replacement bhi kaam na karne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C28": {
+    "en": "I am transferring the call summary to our support team about the error you keep getting during cancellation.",
+    "hi": "रद्द करते समय बार बार दिक्कत आने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "cancel karte waqt baar baar error aane ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C29": {
+    "en": "I am transferring the call summary to our support team about the watch order missing after your PhonePe payment.",
+    "hi": "फ़ोनपे से भुगतान के बाद घड़ी का ऑर्डर न दिखने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "PhonePe payment ke baad watch order na dikhne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C30": {
+    "en": "I am transferring the call summary to our support team about your instalment concern after cancellation.",
+    "hi": "रद्द होने के बाद किस्त की चिंता के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "cancellation ke baad EMI ki chinta ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C31": {
+    "en": "I am transferring the call summary to our support team about the reason your soundbar order was cancelled.",
+    "hi": "साउंडबार का ऑर्डर रद्द होने का कारण जानने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "soundbar cancellation ka reason jaanne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C32": {
+    "en": "I am transferring the call summary to our support team about your concern about whether the earbuds are genuine.",
+    "hi": "ईयरबड असली हैं या नहीं इसकी जाँच के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "earbuds ki authenticity check karne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C33": {
+    "en": "I am transferring the call summary to our support team about the refund after you refused delivery.",
+    "hi": "डिलीवरी लेने से मना करने के बाद पैसे की वापसी के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "delivery refuse karne ke baad refund ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C34": {
+    "en": "I am transferring the call summary to our support team about the status of your new order after the card refund.",
+    "hi": "कार्ड पर पैसे लौटने के बाद नए ऑर्डर की स्थिति के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "card refund ke baad new order status ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C35": {
+    "en": "I am transferring the call summary to our support team about the alternative model you declined.",
+    "hi": "दूसरे मॉडल की पेशकश नामंज़ूर करने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "alternate model decline karne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C36": {
+    "en": "I am transferring the call summary to our support team about the receipt number that isn't working.",
+    "hi": "रसीद का नंबर काम न करने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "receipt number kaam na karne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C37": {
+    "en": "I am transferring the call summary to our support team about your request to switch headphone models.",
+    "hi": "हेडफ़ोन का मॉडल बदलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "headphone model change karne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C38": {
+    "en": "I am transferring the call summary to our support team about your overdue headphones.",
+    "hi": "हेडफ़ोन मिलने में देरी के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "headphones ki late delivery ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C39": {
+    "en": "I am transferring the call summary to our support team about the two missed contact reports before your warranty expires.",
+    "hi": "वारंटी खत्म होने से पहले दो बार संपर्क न होने की सूचना के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "warranty expiry se pehle do missed contact reports ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C40": {
+    "en": "I am transferring the call summary to our support team about the fault that persists after your service centre check.",
+    "hi": "जाँच के बाद भी खराबी रहने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "service check ke baad bhi issue rehne ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C41": {
+    "en": "I am transferring the call summary to our support team about the damage reported after courier collection.",
+    "hi": "कूरियर को देने के बाद नुकसान की सूचना मिलने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "pickup ke baad damage report hone ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C42": {
+    "en": "I am transferring the call summary to our support team about the lower volume on one side.",
+    "hi": "एक तरफ़ कम आवाज़ आने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "ek side volume kam hone ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C43": {
+    "en": "I am transferring the call summary to our support team about your recurring PartyPal battery issue.",
+    "hi": "पार्टीपाल की बैटरी फिर खराब होने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "PartyPal battery issue phir aane ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C44": {
+    "en": "I am transferring the call summary to our support team about your return rejected over a model mismatch.",
+    "hi": "मॉडल अलग होने पर वापसी नामंज़ूर होने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "model mismatch par return reject hone ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C45": {
+    "en": "I am transferring the call summary to our support team about the issue reported with the earbud mesh.",
+    "hi": "ईयरबड की जाली की समस्या के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "earbud mesh issue ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C46": {
+    "en": "I am transferring the call summary to our support team about your refund request if delivery is impossible.",
+    "hi": "डिलीवरी संभव न होने पर पैसे लौटाने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "delivery possible na hone par refund ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C47": {
+    "en": "I am transferring the call summary to our support team about the two charges after the app froze.",
+    "hi": "ऐप अटकने के बाद दो बार पैसे कटने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "app hang hone par double debit ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C48": {
+    "en": "I am transferring the call summary to our support team about the broken item you couldn't exchange.",
+    "hi": "टूटा सामान बदलने में दिक्कत के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "damaged item ke exchange ke baare mein main aapki request support team ko transfer kar raha hoon."
+  },
+  "handoff_C49": {
+    "en": "I am transferring the call summary to our support team about the missing name on your gift.",
+    "hi": "तोहफ़े पर नाम न होने के बारे में आपकी बात सहायता टीम को भेज रहा हूँ।",
+    "hinglish": "gift pe naam missing hone ke baare mein main aapki request support team ko transfer kar raha hoon."
+  }
+}

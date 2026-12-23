@@ -1,0 +1,86 @@
+[
+ {
+  "scale": 6.0,
+  "C": 1.0,
+  "acts_macro_f1": 0.8017,
+  "topic_macro_f1": 0.7116,
+  "acts": {
+   "human_request": 0.928,
+   "refuse_help": 0.742,
+   "withdraw": 0.873,
+   "hold": 0.704,
+   "cancel_order": 0.707,
+   "cancel_pickup": 0.693,
+   "correction": 0.821,
+   "repeat_contact": 0.661,
+   "urgency": 0.762,
+   "upset": 0.869,
+   "abuse": 0.839,
+   "lang_request": 0.99,
+   "bot_question": 0.833
+  }
+ },
+ {
+  "scale": 6.0,
+  "C": 4.0,
+  "acts_macro_f1": 0.8082,
+  "topic_macro_f1": 0.721,
+  "acts": {
+   "human_request": 0.939,
+   "refuse_help": 0.751,
+   "withdraw": 0.878,
+   "hold": 0.713,
+   "cancel_order": 0.733,
+   "cancel_pickup": 0.711,
+   "correction": 0.831,
+   "repeat_contact": 0.659,
+   "urgency": 0.755,
+   "upset": 0.871,
+   "abuse": 0.843,
+   "lang_request": 0.989,
+   "bot_question": 0.833
+  }
+ },
+ {
+  "scale": 12.0,
+  "C": 1.0,
+  "acts_macro_f1": 0.7924,
+  "topic_macro_f1": 0.6978,
+  "acts": {
+   "human_request": 0.923,
+   "refuse_help": 0.726,
+   "withdraw": 0.869,
+   "hold": 0.698,
+   "cancel_order": 0.713,
+   "cancel_pickup": 0.7,
+   "correction": 0.83,
+   "repeat_contact": 0.63,
+   "urgency": 0.712,
+   "upset": 0.851,
+   "abuse": 0.836,
+   "lang_request": 0.989,
+   "bot_question": 0.824
+  }
+ },
+ {
+  "scale": 12.0,
+  "C": 4.0,
+  "acts_macro_f1": 0.7925,
+  "topic_macro_f1": 0.6977,
+  "acts": {
+   "human_request": 0.924,
+   "refuse_help": 0.725,
+   "withdraw": 0.871,
+   "hold": 0.699,
+   "cancel_order": 0.713,
+   "cancel_pickup": 0.714,
+   "correction": 0.83,
+   "repeat_contact": 0.63,
+   "urgency": 0.699,
+   "upset": 0.851,
+   "abuse": 0.84,
+   "lang_request": 0.989,
+   "bot_question": 0.817
+  }
+ }
+]

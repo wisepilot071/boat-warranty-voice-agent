@@ -1,0 +1,38 @@
+{
+ "base": "intfloat/multilingual-e5-small",
+ "train_rows": 8826,
+ "held_rows": 966,
+ "steps": 1104,
+ "best_held_loss": 0.6639,
+ "log": [
+  {
+   "epoch": 0,
+   "held_loss": 4.5998
+  },
+  {
+   "epoch": 1,
+   "train_loss": 2.1653,
+   "held_loss": 1.1584,
+   "seconds": 43
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.7047,
+   "held_loss": 0.7613,
+   "seconds": 87
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.3656,
+   "held_loss": 0.6987,
+   "seconds": 131
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.2378,
+   "held_loss": 0.6639,
+   "seconds": 174
+  }
+ ],
+ "sha256": "205529741f4286fb029a5ee09a38f9fbbd865a26185d1725cc5bb73cc47e5fbd"
+}

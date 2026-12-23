@@ -1,0 +1,20 @@
+{
+  "version": "2026-12-23.production.draft",
+  "environment": "production",
+  "approved_by": null,
+  "approved_on": null,
+  "effective_from": "2026-12-23",
+  "expires_on": null,
+  "brand_name": null,
+  "agent_name": "Asha",
+  "max_verification_failures": 2,
+  "llm_interpreter_approved": false,
+  "transfer": {
+    "hours": {},
+    "days": [],
+    "holidays": []
+  },
+  "public_support_number": null,
+  "approved_safety_guidance": null,
+  "notes": "Every null needs an owner decision. Production will not start until approved_by, approved_on and brand_name are set."
+}

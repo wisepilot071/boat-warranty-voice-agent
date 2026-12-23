@@ -1,0 +1,50 @@
+C01|the checkout problem with your engraved earbuds|नाम वाले ईयरबड के भुगतान में दिक्कत|engraved earbuds ke checkout issue
+C02|the payment taken without an order number|पैसे कटने पर भी ऑर्डर नंबर न मिलने|payment ke baad order number na milne
+C03|your missing order confirmation|खरीद की पुष्टि न मिलने|order confirmation na milne
+C04|the tracking number showing as invalid|ट्रैकिंग नंबर गलत दिखने|tracking number invalid dikhne
+C05|the change in your delivery date|डिलीवरी की तारीख बदलने|delivery date badalne
+C06|your payment after the suggestion to buy again|दोबारा खरीदने की सलाह के बाद पहली रकम की जाँच|dobara buy karne ki advice ke baad pehli payment ki jaanch
+C07|the missing UPI refund after cancellation|ऑर्डर रद्द होने के बाद पैसे वापस न आने|cancellation ke baad UPI refund na milne
+C08|your unanswered refund emails|पैसे वापस माँगने पर ईमेल का जवाब न मिलने|refund emails ka reply na milne
+C09|the empty box you received|खाली डिब्बा मिलने|empty box milne
+C10|your closed empty parcel complaint|खाली पार्सल की शिकायत बंद होने|empty parcel ki complaint close hone
+C11|the wrong sound system you received|गलत साउंड सिस्टम मिलने|wrong sound system milne
+C12|the signs of use on your new trimmer|नए ट्रिमर पर इस्तेमाल के निशान|naye trimmer par use ke marks
+C13|the delay after your earbud fault was acknowledged|खराबी की पुष्टि के बाद देरी|fault confirm hone ke baad delay
+C14|the wired earphones you received instead of Airdopes|एयरडोप्स की जगह तार वाले ईयरफ़ोन मिलने|Airdopes ki jagah wired earphones milne
+C15|the missing cancellation option for your neckband|नेकबैंड रद्द करने का विकल्प न मिलने|neckband ka cancel option na milne
+C16|the delivery attempts without a courier call|कूरियर का फ़ोन न आने|delivery attempts par call na aane
+C17|the repeated requests to wait another forty-eight hours|बार बार अड़तालीस घंटे का इंतज़ार करने को कहे जाने|baar baar forty eight hours wait karne ko kehne
+C18|the short time you were given to upload photos|तस्वीरें भेजने के लिए कम समय मिलने|photos upload karne ka kam time milne
+C19|the replacement that contained only a charging case|बदले में सिर्फ़ चार्जिंग केस मिलने|replacement mein sirf charging case milne
+C20|the earbuds you did not receive|ईयरबड न मिलने|earbuds na milne
+C21|the failed pickup message after you handed over the item|सामान देने के बाद भी पिकअप असफल दिखने|handover ke baad pickup failed dikhne
+C22|the repeated request to collect the same earbuds|वही ईयरबड फिर से लेने की माँग|same earbuds ki repeat pickup request
+C23|the parcel marked delivered that you did not receive|पार्सल मिला दिखने पर भी न मिलने|delivered dikhne ke baad bhi parcel na milne
+C24|the delay in uploading photos after your shift|काम के बाद तस्वीरें भेजने में देरी|shift ke baad photos bhejne mein delay
+C25|your exchange request for the wrong watch colour|गलत रंग की घड़ी बदलने|wrong colour ki watch ke exchange
+C26|the rejected warranty form for your discounted order|छूट वाले ऑर्डर का वारंटी फ़ॉर्म नामंज़ूर होने|discounted order ka warranty form reject hone
+C27|the replacement that also stopped working|बदला हुआ सामान भी न चलने|replacement bhi kaam na karne
+C28|the error you keep getting during cancellation|रद्द करते समय बार बार दिक्कत आने|cancel karte waqt baar baar error aane
+C29|the watch order missing after your PhonePe payment|फ़ोनपे से भुगतान के बाद घड़ी का ऑर्डर न दिखने|PhonePe payment ke baad watch order na dikhne
+C30|your instalment concern after cancellation|रद्द होने के बाद किस्त की चिंता|cancellation ke baad EMI ki chinta
+C31|the reason your soundbar order was cancelled|साउंडबार का ऑर्डर रद्द होने का कारण जानने|soundbar cancellation ka reason jaanne
+C32|your concern about whether the earbuds are genuine|ईयरबड असली हैं या नहीं इसकी जाँच|earbuds ki authenticity check karne
+C33|the refund after you refused delivery|डिलीवरी लेने से मना करने के बाद पैसे की वापसी|delivery refuse karne ke baad refund
+C34|the status of your new order after the card refund|कार्ड पर पैसे लौटने के बाद नए ऑर्डर की स्थिति|card refund ke baad new order status
+C35|the alternative model you declined|दूसरे मॉडल की पेशकश नामंज़ूर करने|alternate model decline karne
+C36|the receipt number that isn't working|रसीद का नंबर काम न करने|receipt number kaam na karne
+C37|your request to switch headphone models|हेडफ़ोन का मॉडल बदलने|headphone model change karne
+C38|your overdue headphones|हेडफ़ोन मिलने में देरी|headphones ki late delivery
+C39|the two missed contact reports before your warranty expires|वारंटी खत्म होने से पहले दो बार संपर्क न होने की सूचना|warranty expiry se pehle do missed contact reports
+C40|the fault that persists after your service centre check|जाँच के बाद भी खराबी रहने|service check ke baad bhi issue rehne
+C41|the damage reported after courier collection|कूरियर को देने के बाद नुकसान की सूचना मिलने|pickup ke baad damage report hone
+C42|the lower volume on one side|एक तरफ़ कम आवाज़ आने|ek side volume kam hone
+C43|your recurring PartyPal battery issue|पार्टीपाल की बैटरी फिर खराब होने|PartyPal battery issue phir aane
+C44|your return rejected over a model mismatch|मॉडल अलग होने पर वापसी नामंज़ूर होने|model mismatch par return reject hone
+C45|the issue reported with the earbud mesh|ईयरबड की जाली की समस्या|earbud mesh issue
+C46|your refund request if delivery is impossible|डिलीवरी संभव न होने पर पैसे लौटाने|delivery possible na hone par refund
+C47|the two charges after the app froze|ऐप अटकने के बाद दो बार पैसे कटने|app hang hone par double debit
+C48|the broken item you couldn't exchange|टूटा सामान बदलने में दिक्कत|damaged item ke exchange
+C49|the missing name on your gift|तोहफ़े पर नाम न होने|gift pe naam missing hone
+DIRECT|your request to speak to a person directly|सीधे किसी व्यक्ति से बात करने|direct human support ki request

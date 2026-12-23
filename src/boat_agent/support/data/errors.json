@@ -1,0 +1,326 @@
+{
+  "llm_timeout": {
+    "action": "read_once",
+    "en": "I'm sorry for the pause. May I try that check once more?",
+    "hi": "देर के लिए माफ़ कीजिए। क्या एक बार फिर जाँच करें?",
+    "hinglish": "Delay ke liye sorry. Ek baar phir check karein?"
+  },
+  "llm_overloaded": {
+    "action": "read_once",
+    "en": "I'm sorry for the delay. May I try another way to check?",
+    "hi": "देर के लिए माफ़ कीजिए। क्या दूसरे तरीके से देखूँ?",
+    "hinglish": "Delay ke liye sorry. Doosre tareeke se check karoon?"
+  },
+  "llm_auth": {
+    "action": "stop_internal",
+    "en": "I'm sorry, I can't access that service right now. Would you like another support option?",
+    "hi": "माफ़ कीजिए, अभी उस सेवा तक पहुँच नहीं है। क्या आप सहायता का दूसरा तरीका चाहेंगे?",
+    "hinglish": "Sorry, abhi service access nahi ho rahi. Doosra support option chahenge?"
+  },
+  "llm_context_limit": {
+    "action": "recover_state",
+    "en": "I'd like to pick up where we left off. Which part should we settle first?",
+    "hi": "बात वहीं से आगे बढ़ाते हैं। पहले किस बात का हल चाहिए?",
+    "hinglish": "Jahan the wahin se continue karte hain. Pehle kaunsa issue solve karein?"
+  },
+  "llm_empty": {
+    "action": "read_once",
+    "en": "I'm sorry, I couldn't get a clear answer. May I check again?",
+    "hi": "माफ़ कीजिए, साफ़ जवाब नहीं मिला। क्या फिर से जाँच करें?",
+    "hinglish": "Sorry, clear answer nahi mila. Dobara check karein?"
+  },
+  "llm_truncated": {
+    "action": "discard",
+    "en": "I didn't get the complete answer. I'd like to verify it before I advise you.",
+    "hi": "पूरी जानकारी नहीं मिली। कुछ कहने से पहले इसकी पुष्टि ज़रूरी है।",
+    "hinglish": "Complete answer nahi mila. Aage bolne se pehle verify karna hoga."
+  },
+  "llm_repeating": {
+    "action": "review_case",
+    "en": "I'm sorry we're repeating steps. What is still unresolved?",
+    "hi": "माफ़ कीजिए, वही बात दोहराई गई। अब क्या हल होना बाकी है?",
+    "hinglish": "Sorry, steps repeat ho rahe hain. Abhi kya pending hai?"
+  },
+  "llm_wrong_language": {
+    "action": "confirm_language",
+    "en": "I'm sorry I missed your preference. Which language would you like me to use?",
+    "hi": "भाषा समझने में चूक हुई, माफ़ कीजिए। आप किस भाषा में बात करना चाहेंगे?",
+    "hinglish": "Sorry, language preference miss ho gayi. Aap kis language mein baat karna chahenge?"
+  },
+  "llm_refusal": {
+    "action": "clarify",
+    "en": "I can help with your boAt purchase. What would you like checked?",
+    "hi": "बोट की खरीद में मदद के लिए बताइए, क्या देखना है?",
+    "hinglish": "boAt purchase ke baare mein kya check karna hai?"
+  },
+  "llm_unverified_claim": {
+    "action": "verify",
+    "en": "I don't have confirmation of that yet. Let's check the record before relying on it.",
+    "hi": "इसकी अभी पुष्टि नहीं हुई है। पहले रिकॉर्ड देखना ज़रूरी है।",
+    "hinglish": "Abhi confirmation nahi hai. Pehle record verify karna hoga."
+  },
+  "raw_json": {
+    "action": "discard",
+    "en": "I couldn't get a clear update. May I check another way?",
+    "hi": "साफ़ जानकारी नहीं मिली। क्या दूसरे तरीके से जाँच करें?",
+    "hinglish": "Clear update nahi mila. Doosre tareeke se check karein?"
+  },
+  "raw_code": {
+    "action": "discard",
+    "en": "I'm sorry, that answer wasn't usable. May I try a different check?",
+    "hi": "माफ़ कीजिए, सही जवाब नहीं मिला। क्या दूसरे तरीके से देखें?",
+    "hinglish": "Sorry, sahi jawab nahi mila. Doosre tareeke se dekhein?"
+  },
+  "raw_trace": {
+    "action": "discard",
+    "en": "I'm having trouble with that step. Would you like another way to get help?",
+    "hi": "इस कदम पर दिक्कत है। क्या आप मदद का दूसरा तरीका चाहेंगे?",
+    "hinglish": "Is step pe problem aa rahi hai. Doosra support option chahenge?"
+  },
+  "raw_markup": {
+    "action": "discard",
+    "en": "I couldn't verify the reply. Let me check what we can do next.",
+    "hi": "जवाब की पुष्टि नहीं हुई। देखते हैं अब क्या कर सकते हैं।",
+    "hinglish": "Reply verify nahi hua. Dekhte hain ab kya kar sakte hain."
+  },
+  "internal_instructions": {
+    "action": "discard",
+    "en": "Let's stay with your order. What would you like to know about it?",
+    "hi": "आपके ऑर्डर पर लौटते हैं। उसके बारे में क्या जानना चाहेंगे?",
+    "hinglish": "Aapke order pe waapas aate hain. Kya jaanna chahenge?"
+  },
+  "secret_in_output": {
+    "action": "stop_internal",
+    "en": "For your privacy, let's use a verified support channel for these details.",
+    "hi": "आपकी जानकारी निजी रखने के लिए कृपया आधिकारिक सहायता का इस्तेमाल करें।",
+    "hinglish": "Aapki privacy ke liye ye details official support channel pe hi check karein."
+  },
+  "tool_bad_arguments": {
+    "action": "verify",
+    "en": "I need to check the request details before taking that step.",
+    "hi": "यह कदम उठाने से पहले अर्जी की जानकारी जाँचनी होगी।",
+    "hinglish": "Ye step lene se pehle request details verify karni hongi."
+  },
+  "tool_unknown": {
+    "action": "stop_internal",
+    "en": "I can't do that from here. Would you like help finding another support option?",
+    "hi": "यह काम यहाँ से नहीं हो सकता। क्या मदद का दूसरा तरीका देखें?",
+    "hinglish": "Ye kaam yahan se nahi ho sakta. Doosra support option dekhein?"
+  },
+  "tool_malformed": {
+    "action": "discard",
+    "en": "The information I received is incomplete. I can't confirm the outcome yet.",
+    "hi": "जानकारी अधूरी है। नतीजे की अभी पुष्टि नहीं हो सकती।",
+    "hinglish": "Details adhoori hain. Result abhi confirm nahi hai."
+  },
+  "http_400": {
+    "action": "clarify",
+    "en": "Please tell me which item this is about so we can check the request.",
+    "hi": "कृपया बताइए किस सामान की बात है, ताकि अर्जी जाँची जा सके।",
+    "hinglish": "Please batayein kis item ki baat hai, taaki request verify ho sake."
+  },
+  "http_401_session": {
+    "action": "reauth",
+    "en": "Your session needs verification again. Please use the official sign-in screen and keep your code private.",
+    "hi": "पहचान की फिर से पुष्टि चाहिए। आधिकारिक पन्ने पर खुद प्रवेश करें और कोड किसी को न बताएँ।",
+    "hinglish": "Session phir verify karna hai. Official login screen use kijiye aur code private rakhiye."
+  },
+  "http_403": {
+    "action": "verify_access",
+    "en": "I can't share that information without the right access. Is this your own order?",
+    "hi": "सही अनुमति के बिना यह जानकारी नहीं दे सकते। क्या ऑर्डर आपका है?",
+    "hinglish": "Access verify kiye bina details share nahi kar sakte. Order aapka hai?"
+  },
+  "http_404_order": {
+    "action": "lookup_alternative",
+    "en": "I couldn't match that number. Is it from the store or the payment receipt?",
+    "hi": "इस नंबर से मिलान नहीं हुआ। यह दुकान से मिला था या भुगतान की रसीद से?",
+    "hinglish": "Is number se match nahi hua. Store ka hai ya payment receipt ka?"
+  },
+  "http_409": {
+    "action": "reconcile",
+    "en": "There may already be a request. Let's check it before submitting anything else.",
+    "hi": "शायद पहले से अर्जी है। कुछ और भेजने से पहले उसी की जाँच करें।",
+    "hinglish": "Pehle se request ho sakti hai. Kuch aur submit karne se pehle check karte hain."
+  },
+  "http_413": {
+    "action": "upload_help",
+    "en": "The file is too large. Could you try a smaller copy that still shows every detail?",
+    "hi": "फ़ाइल बड़ी है। क्या आप छोटी लेकिन साफ़ प्रति भेज सकते हैं?",
+    "hinglish": "File badi hai. Clear details ke saath smaller copy try karenge?"
+  },
+  "http_415": {
+    "action": "upload_help",
+    "en": "That file type isn't accepted. Which formats does the upload page list?",
+    "hi": "यह फ़ाइल उस रूप में नहीं ली जा रही। पन्ने पर कौन से प्रकार लिखे हैं?",
+    "hinglish": "Ye format accept nahi hua. Upload page pe kaunse formats likhe hain?"
+  },
+  "http_422": {
+    "action": "clarify",
+    "en": "One detail needs checking. Which field is highlighted on the form?",
+    "hi": "एक जानकारी फिर देखनी है। फ़ॉर्म पर किस जगह निशान है?",
+    "hinglish": "Ek detail check karni hai. Form pe kaunsa field highlight hua?"
+  },
+  "http_429": {
+    "action": "backoff",
+    "en": "I'm sorry, repeated attempts aren't helping. Let's pause and look at another option.",
+    "hi": "माफ़ कीजिए, बार-बार कोशिश से हल नहीं हो रहा। अभी रुककर दूसरा तरीका देखें।",
+    "hinglish": "Sorry, repeated tries se help nahi ho rahi. Abhi ruk ke doosra option dekhte hain."
+  },
+  "http_500": {
+    "action": "read_once",
+    "en": "I couldn't retrieve the update. May I try the lookup once more?",
+    "hi": "नई जानकारी नहीं मिली। क्या एक बार फिर देखूँ?",
+    "hinglish": "Update nahi mila. Ek baar phir lookup try karein?"
+  },
+  "http_502": {
+    "action": "read_once",
+    "en": "I couldn't reach the service I need. May I check again?",
+    "hi": "ज़रूरी सेवा से संपर्क नहीं हुआ। क्या फिर से जाँच करें?",
+    "hinglish": "Service se connection nahi hua. Phir check karein?"
+  },
+  "http_503": {
+    "action": "read_once",
+    "en": "That service is unavailable. May I check another way?",
+    "hi": "अभी यह सेवा उपलब्ध नहीं है। क्या मैं दूसरे तरीके से देखूँ?",
+    "hinglish": "Service available nahi hai. Doosra tareeka try karoon?"
+  },
+  "http_504": {
+    "action": "read_once",
+    "en": "That check took too long. I don't have a confirmed update yet.",
+    "hi": "जाँच में देर हो गई। अभी पक्की जानकारी नहीं मिली है।",
+    "hinglish": "Check mein der ho gayi. Abhi confirmed update nahi hai."
+  },
+  "cancel_unknown": {
+    "action": "reconcile",
+    "en": "I can't confirm whether the cancellation went through. Let's check before trying again.",
+    "hi": "रद्द हुआ या नहीं, अभी पक्का नहीं है। दोबारा कोशिश से पहले स्थिति जाँचनी होगी।",
+    "hinglish": "Cancellation hua ya nahi, abhi confirm nahi hai. Retry se pehle status check karna hoga."
+  },
+  "refund_unknown": {
+    "action": "reconcile",
+    "en": "I can't confirm the refund yet. We need to trace the first request before sending another.",
+    "hi": "पैसे लौटने की पुष्टि अभी नहीं है। दूसरी अर्जी से पहले पहली का पता लगाना होगा।",
+    "hinglish": "Refund abhi confirm nahi hai. Doosri request se pehle pehli trace karni hogi."
+  },
+  "pickup_unknown": {
+    "action": "reconcile",
+    "en": "The pickup isn't confirmed yet. Let's check for an existing booking before arranging another.",
+    "hi": "सामान लेने की पुष्टि अभी नहीं है। दोबारा बुलाने से पहले पुरानी बुकिंग जाँचनी होगी।",
+    "hinglish": "Pickup abhi confirm nahi hai. Dobara book karne se pehle existing booking check karni hai."
+  },
+  "ticket_unknown": {
+    "action": "reconcile",
+    "en": "I couldn't verify a complaint number. Let's check whether your report was saved.",
+    "hi": "शिकायत नंबर की पुष्टि नहीं हुई। पहले देखना होगा कि अर्जी दर्ज हुई या नहीं।",
+    "hinglish": "Ticket number confirm nahi hua. Pehle check karte hain complaint save hui ya nahi."
+  },
+  "address_unknown": {
+    "action": "reconcile",
+    "en": "I can't confirm that the address changed. Please don't rely on the new address yet.",
+    "hi": "पता बदलने की पुष्टि नहीं मिली है। अभी नए पते पर पहुँचने का भरोसा मत कीजिए।",
+    "hinglish": "Address change confirm nahi hua. Abhi new address pe delivery assume mat kijiye."
+  },
+  "write_unknown": {
+    "action": "reconcile",
+    "en": "I'm sorry, the result isn't clear yet. We need to check the first request before trying again.",
+    "hi": "माफ़ कीजिए, नतीजा अभी साफ़ नहीं है। दोबारा कोशिश से पहले पहली अर्जी जाँचनी होगी।",
+    "hinglish": "Sorry, result clear nahi hai. Retry se pehle pehli request check karni hogi."
+  },
+  "order_stale": {
+    "action": "refresh",
+    "en": "That update may be out of date. I can't give you a reliable delivery date from it.",
+    "hi": "यह जानकारी पुरानी हो सकती है। इससे सही तारीख बताना मुश्किल है।",
+    "hinglish": "Update purana ho sakta hai. Isse reliable delivery date confirm nahi hogi."
+  },
+  "carrier_conflict": {
+    "action": "investigate",
+    "en": "The delivery records disagree. Did the parcel reach anyone at your address?",
+    "hi": "डिलीवरी की जानकारी अलग-अलग है। क्या आपके पते पर किसी को पार्सल मिला है?",
+    "hinglish": "Delivery records match nahi kar rahe. Aapke address pe kisi ko parcel mila?"
+  },
+  "payment_unmatched": {
+    "action": "payment_trace",
+    "en": "I can't match the payment to an order yet. Please don't pay again while we check.",
+    "hi": "भुगतान का मिलान अभी नहीं हुआ। जाँच होने तक दोबारा पैसे मत दीजिए।",
+    "hinglish": "Payment order se match nahi hui. Check hone tak dobara pay mat kijiye."
+  },
+  "policy_conflict": {
+    "action": "review",
+    "en": "The guidance differs for this situation. When did you first report the problem?",
+    "hi": "इस स्थिति के लिए अलग निर्देश हैं। आपने पहली बार कब शिकायत की थी?",
+    "hinglish": "Is case mein guidance alag hai. Pehli baar kab report kiya tha?"
+  },
+  "kb_wrong_model": {
+    "action": "verify_model",
+    "en": "The instructions mention a different model. Could you read the full model name on your box?",
+    "hi": "निर्देश में दूसरा मॉडल लिखा है। डिब्बे पर पूरा नाम पढ़कर बताएँगे?",
+    "hinglish": "Guide mein doosra model hai. Box pe full model name bata denge?"
+  },
+  "kb_missing": {
+    "action": "review",
+    "en": "I don't have verified instructions for that model. Please pause before resetting it.",
+    "hi": "इस मॉडल के पक्के निर्देश नहीं मिले। अभी रीसेट मत कीजिए।",
+    "hinglish": "Is model ke verified steps nahi mile. Abhi reset mat kijiye."
+  },
+  "asr_unclear": {
+    "action": "repair_audio",
+    "en": "I'm sorry, I missed the last few words. Could you repeat just that part?",
+    "hi": "माफ़ कीजिए, आखिरी कुछ शब्द सुनाई नहीं दिए। क्या सिर्फ़ उतना फिर कहेंगे?",
+    "hinglish": "Sorry, last few words clear nahi aaye. Bas woh part repeat karenge?"
+  },
+  "asr_number": {
+    "action": "repair_audio",
+    "en": "I missed the last two digits of the order number. Could you repeat just those two?",
+    "hi": "ऑर्डर नंबर के आखिरी दो अंक सुनाई नहीं दिए। बस वही दो फिर बताएँगे?",
+    "hinglish": "Order number ke last do digits miss hue. Bas woh do repeat karenge?"
+  },
+  "silence": {
+    "action": "reprompt",
+    "en": "Are you still with me? Take your time.",
+    "hi": "क्या मेरी आवाज़ आ रही है? आप आराम से बताइए।",
+    "hinglish": "Meri awaaz aa rahi hai? Aap aaram se batayein."
+  },
+  "barge_in": {
+    "action": "listen",
+    "en": "Please go ahead. I'm listening.",
+    "hi": "जी, आप बताइए। आपकी बात सुन रहा हूँ।",
+    "hinglish": "Ji, aap boliye. Main sun raha hoon."
+  },
+  "transfer_failed": {
+    "action": "keep_open",
+    "en": "I'm sorry, the handoff failed. Let's check the next available option.",
+    "hi": "माफ़ कीजिए, अर्जी आगे नहीं जा पाई। अगला विकल्प देखते हैं।",
+    "hinglish": "Sorry, handoff nahi hua. Doosra option dekhte hain."
+  },
+  "queue_closed": {
+    "action": "offer_alternative",
+    "en": "The team is offline right now. Would you like the available support options?",
+    "hi": "टीम अभी उपलब्ध नहीं है। क्या मैं संपर्क के दूसरे तरीके बताऊँ?",
+    "hinglish": "Team abhi available nahi hai. Doosre support options bataun?"
+  },
+  "callback_failed": {
+    "action": "offer_alternative",
+    "en": "I'm sorry, I couldn't confirm a callback. What other contact method works for you?",
+    "hi": "माफ़ कीजिए, वापस फ़ोन की पुष्टि नहीं हुई। कौन सा दूसरा तरीका आपके लिए ठीक रहेगा?",
+    "hinglish": "Sorry, callback confirm nahi hua. Kaunsa doosra contact option theek rahega?"
+  },
+  "tts_down": {
+    "action": "recording",
+    "en": "I'm sorry for the audio problem. Please stay on the line while we try to reconnect.",
+    "hi": "आवाज़ में दिक्कत के लिए माफ़ कीजिए। जुड़ने की कोशिश के दौरान कृपया लाइन पर रहें।",
+    "hinglish": "Audio issue ke liye sorry. Reconnect karte waqt please line pe rahiye."
+  },
+  "fallback": {
+    "action": "review_case",
+    "en": "I'm sorry, I couldn't confirm that. Let's check what we know so far.",
+    "hi": "माफ़ कीजिए, पुष्टि नहीं हुई। अब तक की जानकारी देखते हैं।",
+    "hinglish": "Sorry, confirm nahi hua. Ab tak ki details dekhte hain."
+  },
+  "case_not_confirmed": {
+    "action": "keep_open",
+    "en": "I'm sorry, I couldn't confirm that the team received your case. Let's check its status.",
+    "hi": "माफ़ कीजिए, टीम को अर्जी मिली या नहीं, इसकी पुष्टि नहीं हुई। पहले स्थिति देखें।",
+    "hinglish": "Sorry, team ko request mili ya nahi, confirm nahi hua. Pehle status dekhte hain."
+  }
+}

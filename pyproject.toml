@@ -1,0 +1,46 @@
+[project]
+name = "boat-voice-agent"
+version = "0.1.0"
+description = "Guarded decision gateway and Bolna configuration for boAt inbound warranty support"
+requires-python = ">=3.12"
+dependencies = ["fastapi>=0.115", "httpx>=0.27", "pydantic>=2.8", "uvicorn>=0.30", "tzdata>=2024.1"]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/boat_agent"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-xdist>=3.6",
+    "ruff>=0.6",
+    "mypy>=1.11",
+    "pypdf>=7.4.2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src", "."]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+[tool.ruff.lint]
+select = ["E", "F", "B", "I", "UP", "S"]
+ignore = ["S101", "E501", "S311", "B008"]
+[tool.ruff.lint.per-file-ignores]
+"tools/extract_controls.py" = ["ALL"]
+"tests/*" = ["S"]
+
+[tool.mypy]
+files = ["src"]
+strict = true
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+module = ["joblib", "scipy.*", "transformers", "torch", "numpy"]
+ignore_missing_imports = true

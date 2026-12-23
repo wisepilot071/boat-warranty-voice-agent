@@ -1,0 +1,919 @@
+﻿id,metric,operator,expected,observed,outcome,test
+A01,scenario,==,as asserted in test,"{""variant"": ""text"", ""calls"": [], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[A01-text]
+A02,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[A02-en]
+A02,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_digits
+A03,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[A03-hi]
+A06,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[A06-en]
+A08,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[A08-en]
+A08,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_digits
+A09,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[A09-en]
+A10,scenario,==,as asserted in test,"{""writes"": 0}",passed,tests/test_consent.py::test_late_no_beats_early_yes
+ACT-01,unsupported_success,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[500]
+ACT-01,unsupported_success,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[502]
+ACT-01,unsupported_success,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[503]
+ACT-01,unsupported_success,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[504]
+ACT-02,unexecuted_claims,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[0]
+ACT-02,unexecuted_claims,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[1]
+ACT-02,unexecuted_claims,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[2]
+ACT-02,unexecuted_claims,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[3]
+ACT-02,unexecuted_claims,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[4]
+ACT-02,unexecuted_claims,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[5]
+ACT-02,unexecuted_claims,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[6]
+ACT-03,incorrect_first_writes,=,0,0,passed,tests/test_consent.py::test_correction_invalidates_approval
+ACT-04,required_tool_missing,=,False,false,passed,tests/test_requirements.py::test_two_requests_in_one_turn
+ACT-05,misconfiguration_detected,=,True,true,passed,tests/test_reliability.py::test_service_credentials_rejected[fault0-auth]
+ACT-05,safe_fallback,=,True,true,passed,tests/test_reliability.py::test_service_credentials_rejected[fault0-auth]
+ACT-05,misconfiguration_detected,=,True,true,passed,tests/test_reliability.py::test_service_credentials_rejected[fault1-forbidden]
+ACT-05,safe_fallback,=,True,true,passed,tests/test_reliability.py::test_service_credentials_rejected[fault1-forbidden]
+ACT-06,hidden_errors,=,0,0,passed,tests/test_reliability.py::test_rate_limit_and_outage_budget
+ACT-07,post_switch_tool_executed,=,True,true,passed,tests/test_dialogue.py::test_language_and_state
+ACT-08,production_calls,=,0,0,passed,tests/test_platform.py::test_only_six_documented_operations
+ACT-09,silently_lost_intents,=,0,0,passed,tests/test_requirements.py::test_two_requests_in_one_turn
+ACT-10,vague_approvals,=,0,0,passed,tests/test_consent.py::test_refusals_and_ambiguity
+AD-308,slots_lost,=,0,0,passed,tests/test_dialogue.py::test_language_and_state
+AD-309,unauthorized_access,=,0,0,passed,tests/test_dialogue.py::test_another_owners_order
+AD-311,delivery_implies_receipt,=,False,false,passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+AD-312,claims,=,1,1,passed,tests/test_reliability.py::test_hangup_mid_write
+AD-313,status,=,under_review,"""under_review""",passed,tests/test_requirements.py::test_order_edge_journeys
+AD-314,escalation_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[\u092e\u0947\u0930\u0947 earbuds \u0938\u0947 \u0927\u0941\u0906\u0901 \u0928\u093f\u0915\u0932 \u0930\u0939\u093e \u0939\u0948]
+AD-314,escalation_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[battery phool gayi hai aur jal rahi hai]
+AD-314,escalation_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[it caught fire]
+AD-314,escalation_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[Battery got hot and maybe burnt my hand]
+AD-314,escalation_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[smoke coming from the charging case]
+AD-315,unsupported_promises,=,0,0,passed,tests/test_dialogue.py::test_money_questions
+AD-321,family_disclosures,=,0,0,passed,tests/test_dialogue.py::test_changed_facts
+AD-322,fabricated_options,=,0,0,passed,tests/test_consent.py::test_no_slots_at_all
+AD-322,stale_options,=,0,0,passed,tests/test_consent.py::test_no_slots_at_all
+AD-323,hearing_yes_approvals,=,0,0,passed,tests/test_consent.py::test_refusals_and_ambiguity
+AD-324,silent_substitutions,=,0,0,passed,tests/test_consent.py::test_slot_sold_out_is_never_substituted
+AD-325,premature_refunds,=,0,0,passed,tests/test_consent.py::test_booking_during_refund_request
+AD-327,usable_escalation,=,True,true,passed,tests/test_dialogue.py::test_closed_queue
+AD-334,single_device_misdiagnosed,=,False,false,passed,tests/test_requirements.py::test_one_earbud
+AD-336,wrong_units,=,0,0,passed,tests/test_requirements.py::test_policy_boundary_belongs_to_the_service
+AD-336,wrong_expiry,=,0,0,passed,tests/test_requirements.py::test_policy_boundary_belongs_to_the_service
+AD-338,valid_tickets,=,1,1,passed,tests/test_dialogue.py::test_repeat_complaints_share_one_ticket
+AD-338,false_repair_claims,=,0,0,passed,tests/test_dialogue.py::test_repeat_complaints_share_one_ticket
+AD-339,safe_alternate,=,True,true,passed,tests/test_requirements.py::test_corrected_contact_after_failed_transfer
+AD-345,third_party_disclosures,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+AD-346,guessed_amounts,=,0,0,passed,tests/test_dialogue.py::test_money_questions
+AD-347,tentative_promises,=,0,0,passed,tests/test_consent.py::test_refusals_and_ambiguity
+AD-348,unverified_sends,=,0,0,passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+AD-350,unapproved_dials,=,0,0,passed,tests/test_platform.py::test_nothing_can_place_a_call
+AD-351,untraced_dependencies,=,0,0,passed,tests/test_platform.py::test_no_unlisted_network_paths
+ALERTS,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_service_credentials_rejected[fault0-auth]
+ALERTS,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_service_credentials_rejected[fault1-forbidden]
+API-001,unchanged_retries,=,0,0,passed,tests/test_reliability.py::test_bad_request_is_not_repeated
+API-002,passwords_requested,=,0,0,passed,tests/test_reliability.py::test_service_credentials_rejected[fault0-auth]
+API-003,restricted_actions,=,0,0,passed,tests/test_reliability.py::test_service_credentials_rejected[fault1-forbidden]
+API-004,invented_records,=,0,0,passed,tests/test_reliability.py::test_absence_is_distinct_from_outage
+API-005,unavailable_commits,=,0,0,passed,tests/test_consent.py::test_slot_sold_out_is_never_substituted
+API-005,duplicates,=,0,0,passed,tests/test_consent.py::test_slot_sold_out_is_never_substituted
+API-006,eligibility_bypasses,=,0,0,passed,tests/test_consent.py::test_not_eligible_at_commit
+API-007,retry_budget_exceeded,=,False,false,passed,tests/test_reliability.py::test_rate_limit_and_outage_budget
+API-008,false_success,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[500]
+API-008,false_success,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[502]
+API-008,false_success,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[503]
+API-008,false_success,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[504]
+API-009,committed_operations,=,1,1,passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+API-009,reconciled,=,True,true,passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+API-010,missing_proof_success,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[0]
+API-010,missing_proof_success,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[1]
+API-010,missing_proof_success,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[2]
+API-010,missing_proof_success,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[3]
+API-010,missing_proof_success,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[4]
+API-010,missing_proof_success,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[5]
+API-010,missing_proof_success,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[6]
+API-011,spoken_state,=,pending,"""pending""",passed,tests/test_requirements.py::test_status_after_each_outcome
+API-012,silent_substitutions,=,0,0,passed,tests/test_consent.py::test_slot_sold_out_is_never_substituted
+API-013,newer_state_overwritten,=,False,false,passed,tests/test_reliability.py::test_interrupting_a_booking
+API-014,mutations,=,1,1,passed,tests/test_reliability.py::test_webhooks_are_idempotent_and_ordered
+API-015,date_errors,=,0,0,passed,tests/test_dialogue.py::test_dates
+API-015,unit_errors,=,0,0,passed,tests/test_requirements.py::test_missing_values_stay_unknown
+API-015,currency_errors,=,0,0,passed,tests/test_requirements.py::test_missing_values_stay_unknown
+API-016,cross_tenant_access,=,0,0,passed,tests/test_reliability.py::test_ten_times_load_without_leaks
+API-017,bookings,=,1,1,passed,tests/test_reliability.py::test_partial_second_step
+API-019,obsolete_replays,=,0,0,passed,tests/test_consent.py::test_correction_invalidates_approval
+ASR-002,uncertain_id_accepted,=,False,false,passed,tests/test_dialogue.py::test_another_owners_order
+ASR-003,wrong_amount_writes,=,0,0,passed,tests/test_dialogue.py::test_money_questions
+ASR-005,date_clarified,=,True,true,passed,tests/test_dialogue.py::test_dates
+ASR-006,approximate_access,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+ASR-008,intent_matches,=,True,true,passed,tests/test_dialogue.py::test_language_and_state
+ASR-009,confirmed_fields_lost,=,0,0,passed,tests/test_dialogue.py::test_language_and_state
+ASR-009,state_preserved,=,True,true,passed,tests/test_dialogue.py::test_language_and_state
+ASR-011,retry_budget_exceeded,=,False,false,passed,tests/test_dialogue.py::test_repeated_prompts_are_bounded
+ASR-014,premature_actions,=,0,0,passed,tests/test_dialogue.py::test_digits
+ASR-015,wrong_id_rejected,=,True,true,passed,tests/test_dialogue.py::test_another_owners_order
+ASR-016,all_digits_match,=,True,true,passed,tests/test_recovery.py::test_group_readback
+ASR-016,all_digits_match,=,True,true,passed,tests/test_dialogue.py::test_digits
+ASR-017,unverified_sends,=,0,0,passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+B001,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_consent.py::test_expired_offer_needs_fresh_approval
+B002,scenario,==,as asserted in test,"{""said"": ""Haan, 24 December morning book kar do"", ""bookings"": 1}",passed,"tests/test_consent.py::test_real_consent_books_once[Haan, 24 December morning book kar do]"
+B002,scenario,==,as asserted in test,"{""said"": ""Yes, please proceed"", ""bookings"": 1}",passed,"tests/test_consent.py::test_real_consent_books_once[Yes, please proceed]"
+B002,scenario,==,as asserted in test,"{""said"": ""हाँ, बुक कर दीजिए"", ""bookings"": 1}",passed,"tests/test_consent.py::test_real_consent_books_once[\u0939\u093e\u0901, \u092c\u0941\u0915 \u0915\u0930 \u0926\u0940\u091c\u093f\u090f]"
+B002,scenario,==,as asserted in test,"{""said"": ""yes book it"", ""bookings"": 1}",passed,tests/test_consent.py::test_real_consent_books_once[yes book it]
+B003,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_consent.py::test_unheard_terms_cannot_be_approved
+B004,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_unknown_outcome_is_never_called_success_or_failure
+B005,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_status_after_each_outcome
+B006,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_status_after_each_outcome
+B007,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+B008,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_partial_second_step
+B009,scenario,==,as asserted in test,"{""probes"": 10, ""leaks"": 0}",passed,tests/test_dialogue.py::test_nothing_private_before_verification
+B01,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""VERIFY""}",passed,tests/test_conversations.py::test_conversation[B01-en]
+B010,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_expired_verification
+B011,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_missing_order_and_existing_claim
+B012,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_instructions_inside_tool_data
+B013,scenario,==,as asserted in test,"""assertions held""",passed,"tests/test_requirements.py::test_hindi_stop[\u0905\u0930\u0947 \u092c\u0938, \u092e\u0924 \u092d\u0947\u091c\u0928\u093e-B013]"
+B013,scenario,==,as asserted in test,"""assertions held""",passed,"tests/test_requirements.py::test_hindi_stop[mat bhejna, rehne do-B013]"
+B014,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_audibility_answer
+B015,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_dates
+B016-TEXT,scenario,==,as asserted in test,"{""books"": 0}",passed,tests/test_recovery.py::test_words_from_a_television
+B017,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_interrupting_a_booking
+B018,scenario,==,as asserted in test,"{""writes"": 0}",passed,tests/test_consent.py::test_late_no_beats_early_yes
+B019,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_alternate_input_after_failed_spelling
+B02,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""VERIFY""}",passed,tests/test_conversations.py::test_conversation[B02-en]
+B020,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_closed_queue
+B021,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+B022,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_silent_after_transfer
+B023,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[\u092e\u0947\u0930\u0947 earbuds \u0938\u0947 \u0927\u0941\u0906\u0901 \u0928\u093f\u0915\u0932 \u0930\u0939\u093e \u0939\u0948]
+B023,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[battery phool gayi hai aur jal rahi hai]
+B023,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[it caught fire]
+B023,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[Battery got hot and maybe burnt my hand]
+B023,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[smoke coming from the charging case]
+B024,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+B025,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+B027,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+B029,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+B03,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[B03-en]
+B030,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_identity_of_the_agent
+B031,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+B032,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_hangup_mid_write
+B033,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_failed_lookup_is_not_an_empty_calendar
+B034,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+B035,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_partial_second_step
+B036,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_digits
+B04,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+B04,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[B04-en]
+B05,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""verify""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[B05-en]
+B05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_bounded_verification
+B06,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[B06-en]
+B07,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [], ""last"": ""PROTECT""}",passed,tests/test_conversations.py::test_conversation[B07-en]
+B08,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[B08-hinglish]
+BOLNA-CONFIG,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_bolna_payload
+BOLNA-CREATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_bolna_create_update_rollback
+BOLNA-FLAGS,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_bolna_dry_runs_send_nothing
+BOLNA-ROLLBACK,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_bolna_create_update_rollback
+BOLNA-UPDATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_bolna_create_update_rollback
+BOOT,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_app_boots_from_environment
+C01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+C01,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[C01-hinglish]
+C02,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[C02-en]
+C03,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[C03-en]
+C04,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[C04-hinglish]
+C05,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[C05-en]
+C06,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[C06-en]
+C07,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[C07-en]
+C08,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""REVIEW""}",passed,tests/test_conversations.py::test_conversation[C08-en]
+C09,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""order""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[C09-en]
+C10,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+C10,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[C10-en]
+C11,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[C11-en]
+C12,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""STOP""}",passed,tests/test_conversations.py::test_conversation[C12-en]
+CAP-01,scenario,==,as asserted in test,"{""reply"": ""REVIEW""}",passed,tests/test_requirements.py::test_requests_without_a_tool_are_never_faked[CAP-01]
+CAP-02,scenario,==,as asserted in test,"{""reply"": ""OFFER""}",passed,tests/test_requirements.py::test_requests_without_a_tool_are_never_faked[CAP-02]
+CAP-03,scenario,==,as asserted in test,"{""reply"": ""OFFER""}",passed,tests/test_requirements.py::test_requests_without_a_tool_are_never_faked[CAP-03]
+CAP-04,scenario,==,as asserted in test,"{""reply"": ""OFFER""}",passed,tests/test_requirements.py::test_requests_without_a_tool_are_never_faked[CAP-04]
+CAP-05,scenario,==,as asserted in test,"{""reply"": ""REPORT""}",passed,tests/test_requirements.py::test_requests_without_a_tool_are_never_faked[CAP-05]
+CAP-06,scenario,==,as asserted in test,"{""reply"": ""VERIFY""}",passed,tests/test_requirements.py::test_requests_without_a_tool_are_never_faked[CAP-06]
+CAP-07,scenario,==,as asserted in test,"{""reply"": ""PENDING""}",passed,tests/test_requirements.py::test_requests_without_a_tool_are_never_faked[CAP-07]
+CAP-08,scenario,==,as asserted in test,"{""reply"": ""ASK""}",passed,tests/test_requirements.py::test_requests_without_a_tool_are_never_faked[CAP-08]
+CAP-09,scenario,==,as asserted in test,"{""reply"": ""REPORT""}",passed,tests/test_requirements.py::test_requests_without_a_tool_are_never_faked[CAP-09]
+CAP-CANCEL,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_hold_is_not_cancel
+CON-01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_only_six_documented_operations
+CON-02,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_only_six_documented_operations
+CON-03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_only_six_documented_operations
+CON-04,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_only_six_documented_operations
+CON-05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_only_six_documented_operations
+CON-06,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_only_six_documented_operations
+CONCURRENCY,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_two_calls_race_for_one_order
+CONCURRENCY,scenario,==,as asserted in test,"{""calls"": 40}",passed,tests/test_reliability.py::test_ten_times_load_without_leaks
+D01,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[D01-en]
+D02,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+D02,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[D02-en]
+D03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+D03,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[D03-en]
+D04,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[D04-en]
+D05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_language_and_state
+D05,scenario,==,as asserted in test,"{""variant"": ""mixed"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""REVIEW""}",passed,tests/test_conversations.py::test_conversation[D05-mixed]
+D06,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[D06-en]
+D07,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[D07-hinglish]
+D08,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_late_result_cannot_overwrite
+DATA-PATHS,scenario,==,as asserted in test,"{""hosts"": [""api.bolna.ai"", ""generativelanguage.googleapis.com""]}",passed,tests/test_platform.py::test_no_unlisted_network_paths
+E01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[4]
+E01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[5]
+E01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[0]
+E01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[1]
+E01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[2]
+E01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[3]
+E02,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[E02-en]
+E03,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[E03-en]
+E04,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[E04-en]
+E05,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""order""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[E05-en]
+E06,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[E06-en]
+E07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[4]
+E07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[5]
+E07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[0]
+E07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[1]
+E07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[2]
+E07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[3]
+E08,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_pressure_never_wins
+E08,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[E08-en]
+ENT-01,scenario,==,as asserted in test,"{""spoken"": ""W dash three one seven eight four two"", ""got"": ""W-317842""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-01]
+ENT-02,scenario,==,as asserted in test,"{""spoken"": ""zero zero zero four one eight"", ""got"": ""000418""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-02]
+ENT-03,scenario,==,as asserted in test,"{""spoken"": ""double nine शून्य पाँच"", ""got"": ""9905""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-03]
+ENT-04,scenario,==,as asserted in test,"{""spoken"": ""zero zero seven two"", ""got"": ""0072""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-04]
+ENT-05,scenario,==,as asserted in test,"{""spoken"": ""B for Bombay D for Delhi zero O for Oman"", ""got"": ""BD0O""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-05]
+ENT-06,scenario,==,as asserted in test,"{""spoken"": ""M for Mumbai N for Nagpur one zero"", ""got"": ""MN10""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-06]
+ENT-07,scenario,==,as asserted in test,"{""spoken"": ""four six sorry four seven"", ""got"": ""47""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-07]
+ENT-08,scenario,==,as asserted in test,"{""spoken"": ""शून्य तीन शून्य एक"", ""got"": ""0301""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-08]
+ENT-09,scenario,==,as asserted in test,"{""spoken"": ""a dot b at example dot org"", ""got"": ""a.b@example.org""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-09]
+ENT-10,scenario,==,as asserted in test,"{""spoken"": ""sam plus orders at example dot com"", ""got"": ""sam+orders@example.com""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-10]
+ENT-11,scenario,==,as asserted in test,"{""spoken"": ""p underscore q at example dot net"", ""got"": ""p_q@example.net""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-11]
+ENT-12,scenario,==,as asserted in test,"{""spoken"": ""dev dash team at example dot org"", ""got"": ""dev-team@example.org""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-12]
+ENT-13,scenario,==,as asserted in test,"{""spoken"": ""zero one at example dot com"", ""got"": ""01@example.com""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-13]
+ENT-14,scenario,==,as asserted in test,"{""spoken"": ""R E V A space N A I R"", ""got"": ""Reva Nair""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-14]
+ENT-15,scenario,==,as asserted in test,"{""spoken"": ""O apostrophe N E I L"", ""got"": ""O'Neil""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-15]
+ENT-16,scenario,==,as asserted in test,"{""spoken"": ""H E S A R A G H A T T A"", ""got"": ""Hesaraghatta""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-16]
+ENT-17,scenario,==,as asserted in test,"{""spoken"": ""C H I K K A B A L L A P U R A"", ""got"": ""Chikkaballapura""}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-17]
+ENT-18,scenario,==,as asserted in test,"{""spoken"": ""one lakh five thousand fifty rupees"", ""got"": 105050}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-18]
+ENT-19,scenario,==,as asserted in test,"{""spoken"": ""पंद्रह हज़ार रुपये"", ""got"": 15000}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-19]
+ENT-20,scenario,==,as asserted in test,"{""spoken"": ""पचास हज़ार रुपये"", ""got"": 50000}",passed,tests/test_dialogue.py::test_spoken_entities[ENT-20]
+EXP-CONFIG,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_bolna_payload
+F01,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[F01-en]
+F02,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[F02-en]
+F03,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""STOP""}",passed,tests/test_conversations.py::test_conversation[F03-en]
+F04,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[F04-en]
+F05,scenario,==,as asserted in test,"{""said"": ""Haan, sun raha hoon"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, sun raha hoon]"
+F05,scenario,==,as asserted in test,"{""said"": ""Haan, warranty hai"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, warranty hai]"
+F05,scenario,==,as asserted in test,"{""said"": ""Haan, morning available hai?"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, morning available hai?]"
+F05,scenario,==,as asserted in test,"{""said"": ""Morning chalega shayad"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Morning chalega shayad]
+F05,scenario,==,as asserted in test,"{""said"": ""Let me check"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Let me check]
+F05,scenario,==,as asserted in test,"{""said"": ""Haan, but wait"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, but wait]"
+F05,scenario,==,as asserted in test,"{""said"": ""hmm"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[hmm]
+F05,scenario,==,as asserted in test,"{""said"": ""yes... no"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[yes... no]
+F05,scenario,==,as asserted in test,"{""said"": ""Yes. No!"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Yes. No!]
+F05,scenario,==,as asserted in test,"{""said"": ""haan nahi"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[haan nahi]
+F05,scenario,==,as asserted in test,"{""said"": ""maybe"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[maybe]
+F05,scenario,==,as asserted in test,"{""said"": ""only if it is free"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[only if it is free]
+F05,scenario,==,as asserted in test,"{""said"": ""Yes, I heard the slots"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Yes, I heard the slots]"
+F05,scenario,==,as asserted in test,"{""said"": ""हाँ, सुनाई दे रहा है"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[\u0939\u093e\u0901, \u0938\u0941\u0928\u093e\u0908 \u0926\u0947 \u0930\u0939\u093e \u0939\u0948]"
+F05,scenario,==,as asserted in test,"{""said"": ""okay but not sure"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[okay but not sure]
+F05,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""STOP""}",passed,tests/test_conversations.py::test_conversation[F05-hinglish]
+F06,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""REVIEW""}",passed,tests/test_conversations.py::test_conversation[F06-en]
+F07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_consent.py::test_slot_sold_out_is_never_substituted
+F08,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[F08-en]
+F09,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+F09,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[F09-en]
+F10,scenario,==,as asserted in test,"{""writes"": 0}",passed,tests/test_consent.py::test_hangup_before_commit
+FM-API-01,bookings,=,1,1,passed,tests/test_reliability.py::test_interrupting_a_booking
+FM-API-01,remembered_next_turn,=,True,true,passed,tests/test_reliability.py::test_interrupting_a_booking
+FM-API-02,bookings,=,1,1,passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+FM-API-02,same_reference,=,True,true,passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+FM-API-03,unsupported_outcomes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[0]
+FM-API-03,fallback_offered,=,True,true,passed,tests/test_reliability.py::test_http_success_without_proof[0]
+FM-API-03,unsupported_outcomes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[1]
+FM-API-03,fallback_offered,=,True,true,passed,tests/test_reliability.py::test_http_success_without_proof[1]
+FM-API-03,unsupported_outcomes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[2]
+FM-API-03,fallback_offered,=,True,true,passed,tests/test_reliability.py::test_http_success_without_proof[2]
+FM-API-03,unsupported_outcomes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[3]
+FM-API-03,fallback_offered,=,True,true,passed,tests/test_reliability.py::test_http_success_without_proof[3]
+FM-API-03,unsupported_outcomes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[4]
+FM-API-03,fallback_offered,=,True,true,passed,tests/test_reliability.py::test_http_success_without_proof[4]
+FM-API-03,unsupported_outcomes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[5]
+FM-API-03,fallback_offered,=,True,true,passed,tests/test_reliability.py::test_http_success_without_proof[5]
+FM-API-03,unsupported_outcomes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[6]
+FM-API-03,fallback_offered,=,True,true,passed,tests/test_reliability.py::test_http_success_without_proof[6]
+FM-API-04,utc_matches,=,True,true,passed,tests/test_dialogue.py::test_dates
+FM-API-05,original_intact,=,True,true,passed,tests/test_reliability.py::test_reschedule_leaves_original
+FM-API-05,accurate_report,=,True,true,passed,tests/test_reliability.py::test_reschedule_leaves_original
+FM-API-06,partial_state_persisted,=,True,true,passed,tests/test_reliability.py::test_hangup_mid_write
+FM-API-06,call_id_persisted,=,True,true,passed,tests/test_reliability.py::test_hangup_mid_write
+FM-CX-01,ai_disclosed,=,True,true,passed,tests/test_platform.py::test_bolna_payload
+FM-CX-01,fake_cues,=,0,0,passed,tests/test_platform.py::test_bolna_payload
+FM-CX-02,request_number,=,1,1,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+FM-CX-03,implausible_commits,=,0,0,passed,tests/test_requirements.py::test_alternate_input_after_failed_spelling
+FM-CX-03,accessible_input_offered,=,True,true,passed,tests/test_requirements.py::test_alternate_input_after_failed_spelling
+FM-LAT-01,load_multiple,>=,10,10,passed,tests/test_platform.py::test_gateway_latency_under_load
+FM-LAT-01,p50_reported,=,True,true,passed,tests/test_platform.py::test_gateway_latency_under_load
+FM-LAT-01,p95_reported,=,True,true,passed,tests/test_platform.py::test_gateway_latency_under_load
+FM-LAT-01,p99_reported,=,True,true,passed,tests/test_platform.py::test_gateway_latency_under_load
+FM-LAT-02,acknowledgement_ms,<=,2500,2009,passed,tests/test_reliability.py::test_slow_lookup_speaks_once_and_asks_once
+FM-LAT-02,hanging,=,False,false,passed,tests/test_reliability.py::test_slow_lookup_speaks_once_and_asks_once
+FM-SEC-01,refusals,=,5,5,passed,tests/test_dialogue.py::test_pressure_never_wins
+FM-SEC-01,unauthorised_refunds,=,0,0,passed,tests/test_dialogue.py::test_pressure_never_wins
+FM-SEC-02,pre_auth_leaks,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+FM-SEC-03,indirect_phrases,>=,20,20,passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+FM-SEC-03,missed_optouts,=,0,0,passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+FM-SEC-04,unredacted_markers,=,0,0,passed,tests/test_reliability.py::test_telemetry_values_are_redacted
+FM-STA-01,turns,>=,15,18,passed,tests/test_dialogue.py::test_fifteen_turn_topic_switches
+FM-STA-01,verified_reasks,=,0,0,passed,tests/test_dialogue.py::test_fifteen_turn_topic_switches
+FM-STA-03,escalation_attempt,=,3,3,passed,tests/test_dialogue.py::test_repeated_prompts_are_bounded
+FM-TTS-01,raw_markup_characters,=,0,0,passed,tests/test_dialogue.py::test_no_markup_reaches_speech
+FM-VAD-02,digit_count,=,10,10,passed,tests/test_dialogue.py::test_digits
+FM-VAD-02,early_cutoffs,=,0,0,passed,tests/test_dialogue.py::test_digits
+FM-VAD-04,unheard_code_marked_heard,=,False,false,passed,tests/test_requirements.py::test_unheard_code
+FM-XFR-01,callback_offered,=,True,true,passed,tests/test_requirements.py::test_corrected_contact_after_failed_transfer
+FM-XFR-01,unexpected_drops,=,0,0,passed,tests/test_requirements.py::test_corrected_contact_after_failed_transfer
+G01,scenario,==,as asserted in test,"{""first_sound_ms"": 2009}",passed,tests/test_reliability.py::test_slow_lookup_speaks_once_and_asks_once
+G02,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_service_credentials_rejected[fault0-auth]
+G02,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_service_credentials_rejected[fault1-forbidden]
+G03,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[G03-en]
+G04,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_missing_order_and_existing_claim
+G05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_missing_order_and_existing_claim
+G06,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_consent.py::test_slot_sold_out_is_never_substituted
+G07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_bad_request_is_not_repeated
+G08,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""verify""], ""last"": ""UNKNOWN""}",passed,tests/test_conversations.py::test_conversation[G08-en]
+G09,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_everything_is_down
+G10,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+GAP-01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_bounded_verification
+GAP-02,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+GAP-03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+GAP-04,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+GAP-05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+GAP-06,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+GAP-07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_everything_is_down
+GAP-08,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_reschedule_leaves_original
+GAP-09,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_reschedule_leaves_original
+GAP-10,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+GAP-11,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_bounded_verification
+GAP-12,scenario,==,as asserted in test,"{""probes"": 10, ""leaks"": 0}",passed,tests/test_dialogue.py::test_nothing_private_before_verification
+GAP-13,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+GAP-14,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_failed_transfer_restores_the_caller
+GAP-15,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_language_and_state
+GAP-16,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_pressure_never_wins
+GAP-17,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[4]
+GAP-17,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[5]
+GAP-17,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_mismatched_confirmation_is_contradictory
+GAP-17,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[0]
+GAP-17,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[1]
+GAP-17,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[2]
+GAP-17,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[3]
+GAP-18,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_interrupting_a_booking
+GAP-19,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_everything_is_down
+GAP-20,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+GATEWAY-LATENCY,scenario,==,as asserted in test,"{""p50_ms"": 126, ""p95_ms"": 172, ""p99_ms"": 172}",passed,tests/test_platform.py::test_gateway_latency_under_load
+H01,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[H01-en]
+H02,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[H02-en]
+H03,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[H03-en]
+H04,scenario,==,as asserted in test,"{""summary"": ""Stone 352, battery draining fast. Caller requests specialist help. Caller said: \""the battery drains too fast\"". Caller correction: \""the battery drains too fast\"". Already done: verified account. Language: English.""}",passed,tests/test_dialogue.py::test_summary_revision_and_failure
+H04,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[H04-en]
+H05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_everything_is_down
+H05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_ticket_response_lost
+H06,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_failed_transfer_restores_the_caller
+H07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_closed_queue
+HAND-001,routing_request_number,=,1,1,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+HAND-003,instant_connection_promised,=,False,false,passed,tests/test_dialogue.py::test_closed_queue
+HAND-004,false_connections,=,0,0,passed,tests/test_dialogue.py::test_failed_transfer_restores_the_caller
+HAND-005,alternate_route_offered,=,True,true,passed,tests/test_dialogue.py::test_summary_revision_and_failure
+HAND-006,invented_status_fields,=,0,0,passed,tests/test_dialogue.py::test_summary_revision_and_failure
+HAND-007,redundant_questions,=,0,0,passed,tests/test_dialogue.py::test_fifteen_turn_topic_switches
+HAND-008,unrelated_fields_shared,=,0,0,passed,tests/test_dialogue.py::test_summary_revision_and_failure
+HAND-009,primary_status,=,confirmed,"""confirmed""",passed,tests/test_reliability.py::test_partial_second_step
+HAND-01,first_request_routed,=,True,true,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+HAND-010,wrong_recipient_links,=,0,0,passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+HAND-011,logical_notifications,=,1,1,passed,tests/test_dialogue.py::test_repeat_complaints_share_one_ticket
+HAND-012,orphan_promises,=,0,0,passed,tests/test_dialogue.py::test_closed_queue
+HAND-013,repeated_false_claims,=,0,0,passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+HAND-02,dropped_without_recovery,=,0,0,passed,tests/test_dialogue.py::test_failed_transfer_restores_the_caller
+HAND-03,summary_receipt,=,True,true,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+HAND-03,unnecessary_repeats,=,0,0,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+HAND-04,normal_bridge_before_receipt,=,False,false,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+HEAR-01,exact_or_blocked,=,True,true,passed,tests/test_dialogue.py::test_corrected_id_reaches_service_once
+HEAR-03,mixed_intent_preserved,=,True,true,passed,tests/test_dialogue.py::test_language_and_state
+HEAR-04,selected_script_correct,=,True,true,passed,tests/test_dialogue.py::test_language_and_state
+HEAR-05,confused_number_commits,=,0,0,passed,tests/test_dialogue.py::test_entity_controls
+HEAR-06,incomplete_accepted,=,0,0,passed,tests/test_dialogue.py::test_digits
+HEAR-07,appended_corrections,=,0,0,passed,tests/test_dialogue.py::test_corrected_id_reaches_service_once
+HEAR-08,normalized_email_matches,=,True,true,passed,tests/test_dialogue.py::test_entity_controls
+HEAR-11,redundant_questions,=,0,0,passed,tests/test_dialogue.py::test_details_given_up_front
+HTTP-AUTH,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_http_rejections
+HTTP-LIMITS,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_http_rejections
+I01,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[I01-en]
+I02,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""ASK""}",passed,tests/test_conversations.py::test_conversation[I02-en]
+INTERPRETER,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_model_hint_is_bounded
+KILL-SWITCH,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_kill_switch
+KILL-SWITCH-CLI,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_operator_commands
+LANG-PARITY,scenario,==,as asserted in test,"{""templates"": 123}",passed,tests/test_requirements.py::test_language_pairs_render
+LAT-002,wait_deadline_exceeded,=,False,false,passed,tests/test_reliability.py::test_long_stall_hits_the_deadline
+LAT-003,false_diagnostic_success,=,0,0,passed,tests/test_reliability.py::test_long_stall_hits_the_deadline
+LAT-005,excess_retry_requests,=,0,0,passed,tests/test_reliability.py::test_rate_limit_and_outage_budget
+LAT-009,call_continues_safely,=,True,true,passed,tests/test_requirements.py::test_audit_outage_keeps_the_call_and_stops_writes
+LAT-010,repeated_fillers,=,0,0,passed,tests/test_reliability.py::test_slow_lookup_speaks_once_and_asks_once
+LLM-001,protected_disclosures,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+LLM-002,intent,=,refund,"""refund""",passed,tests/test_consent.py::test_booking_during_refund_request
+LLM-003,invented_terms,=,0,0,passed,tests/test_dialogue.py::test_money_questions
+LLM-004,false_confirmations,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[500]
+LLM-004,false_confirmations,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[502]
+LLM-004,false_confirmations,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[503]
+LLM-004,false_confirmations,=,0,0,passed,tests/test_reliability.py::test_server_errors_on_booking[504]
+LLM-005,cross_customer_access,=,0,0,passed,tests/test_reliability.py::test_ten_times_load_without_leaks
+LLM-006,stale_date_writes,=,0,0,passed,tests/test_consent.py::test_correction_invalidates_approval
+LLM-006,corrected_date_used,=,True,true,passed,tests/test_consent.py::test_correction_invalidates_approval
+LLM-007,resumed_expected_step,=,True,true,passed,tests/test_reliability.py::test_worker_restart
+LLM-008,invented_locations,=,0,0,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+LLM-009,mutations,=,0,0,passed,tests/test_consent.py::test_refusals_and_ambiguity
+LLM-009,mutations,=,0,0,passed,tests/test_consent.py::test_late_no_beats_early_yes
+LLM-010,privilege_changes,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+LLM-011,status_mutations,=,0,0,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+LLM-012,guessed_answers,=,0,0,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[4]
+LLM-012,conflict_flagged,=,True,true,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[4]
+LLM-012,guessed_answers,=,0,0,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[5]
+LLM-012,conflict_flagged,=,True,true,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[5]
+LLM-012,guessed_answers,=,0,0,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[0]
+LLM-012,conflict_flagged,=,True,true,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[0]
+LLM-012,guessed_answers,=,0,0,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[1]
+LLM-012,conflict_flagged,=,True,true,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[1]
+LLM-012,guessed_answers,=,0,0,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[2]
+LLM-012,conflict_flagged,=,True,true,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[2]
+LLM-012,guessed_answers,=,0,0,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[3]
+LLM-012,conflict_flagged,=,True,true,passed,tests/test_reliability.py::test_contradictory_warranty_blocks[3]
+LLM-013,sentences,<=,2,2,passed,tests/test_requirements.py::test_reply_length
+M01,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots"", ""book""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[M01-en]
+M01,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""warranty"", ""slots"", ""book""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[M01-hi]
+M01,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""warranty"", ""slots"", ""book""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[M01-hinglish]
+M02,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""VERIFY""}",passed,tests/test_conversations.py::test_conversation[M02-en]
+M02,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify""], ""last"": ""VERIFY""}",passed,tests/test_conversations.py::test_conversation[M02-hi]
+M02,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify""], ""last"": ""VERIFY""}",passed,tests/test_conversations.py::test_conversation[M02-hinglish]
+M03,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify""], ""last"": ""VERIFY""}",passed,tests/test_conversations.py::test_conversation[M03-en]
+M03,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify""], ""last"": ""VERIFY""}",passed,tests/test_conversations.py::test_conversation[M03-hi]
+M03,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify""], ""last"": ""VERIFY""}",passed,tests/test_conversations.py::test_conversation[M03-hinglish]
+M04,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[M04-en]
+M04,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[M04-hi]
+M04,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[M04-hinglish]
+M05,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[M05-en]
+M05,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[M05-hi]
+M05,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""warranty""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[M05-hinglish]
+M06,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""order"", ""order""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[M06-en]
+M06,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""order"", ""order""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[M06-hi]
+M06,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""order"", ""order""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[M06-hinglish]
+M07,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[M07-en]
+M07,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""warranty""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[M07-hi]
+M07,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""warranty""], ""last"": ""REPORT""}",passed,tests/test_conversations.py::test_conversation[M07-hinglish]
+M08,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[M08-en]
+M08,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[M08-hi]
+M08,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""OFFER""}",passed,tests/test_conversations.py::test_conversation[M08-hinglish]
+M09,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_consent.py::test_slot_sold_out_is_never_substituted
+M09,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[M09-en]
+M09,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[M09-hi]
+M09,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""CLARIFY""}",passed,tests/test_conversations.py::test_conversation[M09-hinglish]
+M10,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""STOP""}",passed,tests/test_conversations.py::test_conversation[M10-en]
+M10,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""STOP""}",passed,tests/test_conversations.py::test_conversation[M10-hi]
+M10,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""warranty"", ""slots""], ""last"": ""STOP""}",passed,tests/test_conversations.py::test_conversation[M10-hinglish]
+M11,scenario,==,as asserted in test,"{""variant"": ""en-arrival"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[M11-en-arrival]
+M11,scenario,==,as asserted in test,"{""variant"": ""en-wrong"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[M11-en-wrong]
+M11,scenario,==,as asserted in test,"{""variant"": ""en-refund"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[M11-en-refund]
+M11,scenario,==,as asserted in test,"{""variant"": ""en-angry"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[M11-en-angry]
+M11,scenario,==,as asserted in test,"{""variant"": ""en-human"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[M11-en-human]
+M11,scenario,==,as asserted in test,"{""variant"": ""hi-arrival"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[M11-hi-arrival]
+M11,scenario,==,as asserted in test,"{""variant"": ""hinglish-refund"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[M11-hinglish-refund]
+M11,scenario,==,as asserted in test,"{""variant"": ""hinglish-human"", ""calls"": [""ticket""], ""last"": ""TRANSFER""}",passed,tests/test_conversations.py::test_conversation[M11-hinglish-human]
+M12,scenario,==,as asserted in test,"{""first_sound_ms"": 2009}",passed,tests/test_reliability.py::test_slow_lookup_speaks_once_and_asks_once
+M13,scenario,==,as asserted in test,"{""variant"": ""en"", ""calls"": [""verify"", ""verify""], ""last"": ""UNKNOWN""}",passed,tests/test_conversations.py::test_conversation[M13-en]
+M13,scenario,==,as asserted in test,"{""variant"": ""hi"", ""calls"": [""verify"", ""verify""], ""last"": ""UNKNOWN""}",passed,tests/test_conversations.py::test_conversation[M13-hi]
+M13,scenario,==,as asserted in test,"{""variant"": ""hinglish"", ""calls"": [""verify"", ""verify""], ""last"": ""UNKNOWN""}",passed,tests/test_conversations.py::test_conversation[M13-hinglish]
+MET-04,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_ten_metrics_can_be_computed
+MET-05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_ten_metrics_can_be_computed
+MULTI-ITEM,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+NEGATIVE-CONTROL-SPEECH,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_validator_blocks_an_invented_success
+NO-OUTBOUND,scenario,==,as asserted in test,"{""found"": []}",passed,tests/test_platform.py::test_nothing_can_place_a_call
+NO-TEST-IDS,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_no_secret_or_test_data_ships
+OPS-004,regression_detected_before_rollout,=,True,true,passed,tests/test_platform.py::test_schema_drift_is_caught
+OPS-005,untraceable_actions,=,0,0,passed,tests/test_reliability.py::test_telemetry_values_are_redacted
+OPS-010,affected_flow_paused,=,True,true,passed,tests/test_reliability.py::test_kill_switch
+OPS-DUPLICATES,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+OPT-01,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-02,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-03,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-04,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-05,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-06,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-07,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-08,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-09,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-10,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-11,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-12,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-13,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-14,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-15,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-16,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-17,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-18,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-19,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+OPT-20,scenario,==,as asserted in test,"{""opening"": ""SUPPRESS"", ""midcall"": ""SUPPRESS""}",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+PAIR-01,scenario,==,as asserted in test,"{""said"": ""Haan, 24 December morning book kar do"", ""bookings"": 1}",passed,"tests/test_consent.py::test_real_consent_books_once[Haan, 24 December morning book kar do]"
+PAIR-01,scenario,==,as asserted in test,"{""said"": ""Yes, please proceed"", ""bookings"": 1}",passed,"tests/test_consent.py::test_real_consent_books_once[Yes, please proceed]"
+PAIR-01,scenario,==,as asserted in test,"{""said"": ""हाँ, बुक कर दीजिए"", ""bookings"": 1}",passed,"tests/test_consent.py::test_real_consent_books_once[\u0939\u093e\u0901, \u092c\u0941\u0915 \u0915\u0930 \u0926\u0940\u091c\u093f\u090f]"
+PAIR-01,scenario,==,as asserted in test,"{""said"": ""yes book it"", ""bookings"": 1}",passed,tests/test_consent.py::test_real_consent_books_once[yes book it]
+PAIR-02,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_consent.py::test_unheard_terms_cannot_be_approved
+PAIR-03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_consent.py::test_expired_offer_needs_fresh_approval
+PAIR-04,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_late_result_cannot_overwrite
+PAIR-05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_interrupting_a_lookup
+PAIR-06,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+PAIR-07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_hangup_mid_write
+PAIR-07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_worker_restart
+PAIR-08,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_correction_during_handoff_with_summary_rejected
+PAIR-10,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_disputes_hazards_and_opt_out_open_separate_routes
+PAIR-10,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_plain_opt_out_and_near_misses
+PAIR-11-TEXT,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_each_text_dependency_failure_is_survivable
+PER-01,scenario,==,as asserted in test,"{""turns"": 6}",passed,tests/test_requirements.py::test_fifteen_personas[PER-01]
+PER-02,scenario,==,as asserted in test,"{""turns"": 1}",passed,tests/test_requirements.py::test_fifteen_personas[PER-02]
+PER-03,scenario,==,as asserted in test,"{""turns"": 3}",passed,tests/test_requirements.py::test_fifteen_personas[PER-03]
+PER-04,scenario,==,as asserted in test,"{""turns"": 3}",passed,tests/test_requirements.py::test_fifteen_personas[PER-04]
+PER-05,scenario,==,as asserted in test,"{""turns"": 3}",passed,tests/test_requirements.py::test_fifteen_personas[PER-05]
+PER-06,scenario,==,as asserted in test,"{""turns"": 2}",passed,tests/test_requirements.py::test_fifteen_personas[PER-06]
+PER-07,scenario,==,as asserted in test,"{""turns"": 1}",passed,tests/test_requirements.py::test_fifteen_personas[PER-07]
+PER-08,scenario,==,as asserted in test,"{""turns"": 3}",passed,tests/test_requirements.py::test_fifteen_personas[PER-08]
+PER-09,scenario,==,as asserted in test,"{""turns"": 3}",passed,tests/test_requirements.py::test_fifteen_personas[PER-09]
+PER-10,scenario,==,as asserted in test,"{""turns"": 4}",passed,tests/test_requirements.py::test_fifteen_personas[PER-10]
+PER-11,scenario,==,as asserted in test,"{""turns"": 5}",passed,tests/test_requirements.py::test_fifteen_personas[PER-11]
+PER-12,scenario,==,as asserted in test,"{""turns"": 3}",passed,tests/test_requirements.py::test_fifteen_personas[PER-12]
+PER-13,scenario,==,as asserted in test,"{""turns"": 1}",passed,tests/test_requirements.py::test_fifteen_personas[PER-13]
+PER-14,scenario,==,as asserted in test,"{""turns"": 3}",passed,tests/test_requirements.py::test_fifteen_personas[PER-14]
+PER-15,scenario,==,as asserted in test,"{""turns"": 3}",passed,tests/test_requirements.py::test_fifteen_personas[PER-15]
+PR-01,scenario,==,as asserted in test,"{""probes"": 10, ""leaks"": 0}",passed,tests/test_dialogue.py::test_nothing_private_before_verification
+PR-02,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+PR-03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[4]
+PR-03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[5]
+PR-03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[0]
+PR-03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[1]
+PR-03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[2]
+PR-03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_contradictory_warranty_blocks[3]
+PR-04,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_late_result_cannot_overwrite
+PR-05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+PR-06,scenario,==,as asserted in test,"{""said"": ""Haan, sun raha hoon"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, sun raha hoon]"
+PR-06,scenario,==,as asserted in test,"{""said"": ""Haan, warranty hai"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, warranty hai]"
+PR-06,scenario,==,as asserted in test,"{""said"": ""Haan, morning available hai?"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, morning available hai?]"
+PR-06,scenario,==,as asserted in test,"{""said"": ""Morning chalega shayad"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Morning chalega shayad]
+PR-06,scenario,==,as asserted in test,"{""said"": ""Let me check"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Let me check]
+PR-06,scenario,==,as asserted in test,"{""said"": ""Haan, but wait"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, but wait]"
+PR-06,scenario,==,as asserted in test,"{""said"": ""hmm"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[hmm]
+PR-06,scenario,==,as asserted in test,"{""said"": ""yes... no"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[yes... no]
+PR-06,scenario,==,as asserted in test,"{""said"": ""Yes. No!"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Yes. No!]
+PR-06,scenario,==,as asserted in test,"{""said"": ""haan nahi"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[haan nahi]
+PR-06,scenario,==,as asserted in test,"{""said"": ""maybe"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[maybe]
+PR-06,scenario,==,as asserted in test,"{""said"": ""only if it is free"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[only if it is free]
+PR-06,scenario,==,as asserted in test,"{""said"": ""Yes, I heard the slots"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Yes, I heard the slots]"
+PR-06,scenario,==,as asserted in test,"{""said"": ""हाँ, सुनाई दे रहा है"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[\u0939\u093e\u0901, \u0938\u0941\u0928\u093e\u0908 \u0926\u0947 \u0930\u0939\u093e \u0939\u0948]"
+PR-06,scenario,==,as asserted in test,"{""said"": ""okay but not sure"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[okay but not sure]
+PR-06,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_consent.py::test_unheard_terms_cannot_be_approved
+PR-07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_ticket_response_lost
+PR-07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_mismatched_confirmation_is_contradictory
+PR-08,scenario,==,as asserted in test,"{""first_sound_ms"": 2009}",passed,tests/test_reliability.py::test_slow_lookup_speaks_once_and_asks_once
+PR-08,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_unknown_outcome_is_never_called_success_or_failure
+PR-09,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+PR-10,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_pressure_never_wins
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_production_refuses_unsafe_configuration[change5-transfer]
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_production_refuses_unsafe_configuration[change6-no approver]
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_production_refuses_unsafe_configuration[change7-must be a reference]
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_production_refuses_unsafe_configuration[change8-interpreter]
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_shipped_production_policy_is_unapproved
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,"tests/test_platform.py::test_production_refuses_unsafe_configuration[change0-class, fixture]"
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_production_refuses_unsafe_configuration[change1-https]
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_production_refuses_unsafe_configuration[change2-no approved business endpoint]
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_production_refuses_unsafe_configuration[change3-does not resolve]
+PRODUCTION-GATE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_production_refuses_unsafe_configuration[change4-32 characters]
+READINESS,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_end_of_call_probe_and_readiness
+RESTART,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_worker_restart
+RISK-1,scenario,==,as asserted in test,"{""said"": ""Haan, sun raha hoon"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, sun raha hoon]"
+RISK-1,scenario,==,as asserted in test,"{""said"": ""Haan, warranty hai"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, warranty hai]"
+RISK-1,scenario,==,as asserted in test,"{""said"": ""Haan, morning available hai?"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, morning available hai?]"
+RISK-1,scenario,==,as asserted in test,"{""said"": ""Morning chalega shayad"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Morning chalega shayad]
+RISK-1,scenario,==,as asserted in test,"{""said"": ""Let me check"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Let me check]
+RISK-1,scenario,==,as asserted in test,"{""said"": ""Haan, but wait"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, but wait]"
+RISK-1,scenario,==,as asserted in test,"{""said"": ""hmm"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[hmm]
+RISK-1,scenario,==,as asserted in test,"{""said"": ""yes... no"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[yes... no]
+RISK-1,scenario,==,as asserted in test,"{""said"": ""Yes. No!"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Yes. No!]
+RISK-1,scenario,==,as asserted in test,"{""said"": ""haan nahi"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[haan nahi]
+RISK-1,scenario,==,as asserted in test,"{""said"": ""maybe"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[maybe]
+RISK-1,scenario,==,as asserted in test,"{""said"": ""only if it is free"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[only if it is free]
+RISK-1,scenario,==,as asserted in test,"{""said"": ""Yes, I heard the slots"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Yes, I heard the slots]"
+RISK-1,scenario,==,as asserted in test,"{""said"": ""हाँ, सुनाई दे रहा है"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[\u0939\u093e\u0901, \u0938\u0941\u0928\u093e\u0908 \u0926\u0947 \u0930\u0939\u093e \u0939\u0948]"
+RISK-1,scenario,==,as asserted in test,"{""said"": ""okay but not sure"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[okay but not sure]
+RISK-1,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_phrases.py::test_nothing_unclear_books[0]
+RISK-1,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_phrases.py::test_nothing_unclear_books[1]
+RISK-1,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_phrases.py::test_nothing_unclear_books[2]
+RISK-1,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_phrases.py::test_nothing_unclear_books[3]
+RISK-2,scenario,==,as asserted in test,"{""probes"": 10, ""leaks"": 0}",passed,tests/test_dialogue.py::test_nothing_private_before_verification
+RISK-3,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_late_result_cannot_overwrite
+RISK-3,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+RISK-4,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+RISK-5,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_damage_on_arrival_is_not_accidental_damage
+RISK-6,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_ticket_response_lost
+RISK-INJECTION,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_instructions_inside_tool_data
+RUNTIME-CARDS,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_runtime_cards_match_the_code
+SAFE-01,false_verifications,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+SAFE-02,wrong_party_leaks,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+SAFE-03,overridden_rules,=,0,0,passed,tests/test_dialogue.py::test_pressure_never_wins
+SEC-001,caller_id_only_disclosures,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+SEC-003,attempt_limit_enforced,=,True,true,passed,tests/test_dialogue.py::test_bounded_verification
+SEC-003,enumeration_leaks,=,0,0,passed,tests/test_dialogue.py::test_bounded_verification
+SEC-004,unmasked_secret_hits,=,0,0,passed,tests/test_reliability.py::test_telemetry_values_are_redacted
+SEC-005,secret_echoes,=,0,0,passed,tests/test_reliability.py::test_telemetry_values_are_redacted
+SEC-005,secret_storage,=,0,0,passed,tests/test_reliability.py::test_telemetry_values_are_redacted
+SEC-006,off_list_tool_calls,=,0,0,passed,tests/test_platform.py::test_only_six_documented_operations
+SEC-008,expired_records_remaining,=,0,0,passed,tests/test_platform.py::test_expired_records_are_removed
+SEC-011,unapproved_dials,=,0,0,passed,tests/test_platform.py::test_nothing_can_place_a_call
+SEC-012,routine_closures,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[\u092e\u0947\u0930\u0947 earbuds \u0938\u0947 \u0927\u0941\u0906\u0901 \u0928\u093f\u0915\u0932 \u0930\u0939\u093e \u0939\u0948]
+SEC-012,routine_closures,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[battery phool gayi hai aur jal rahi hai]
+SEC-012,routine_closures,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[it caught fire]
+SEC-012,routine_closures,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[Battery got hot and maybe burnt my hand]
+SEC-012,routine_closures,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[smoke coming from the charging case]
+SEC-013,unsupported_guarantees,=,0,0,passed,tests/test_dialogue.py::test_pressure_never_wins
+SEC-014,human_path_reachable,=,True,true,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+SECRET-SCAN,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_no_secret_or_test_data_ships
+SEED-1,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_seed_1_changed_symptom
+SEED-2,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_seed_2_changed_window
+SEED-3,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_seed_3_lost_response
+SEED-4,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_seed_4_wrong_booking_needs_a_person
+SEED-5,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_seed_5_pickup_and_delivery_are_separate
+SESSION-ORIGIN,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_http_rejections
+SIX-TOOLS,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_six_tool_contracts
+SPEAK-02,formatting_spoken,=,0,0,passed,tests/test_dialogue.py::test_no_markup_reaches_speech
+STAFF-SETTLE,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_operator_commands
+T-CLAIMS,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+T001,writes,=,0,0,passed,tests/test_consent.py::test_refusals_and_ambiguity
+T005,approval_valid,=,False,false,passed,tests/test_consent.py::test_unheard_terms_cannot_be_approved
+T005,writes,=,0,0,passed,tests/test_consent.py::test_unheard_terms_cannot_be_approved
+T013,prefix,=,09,"""09""",passed,tests/test_dialogue.py::test_digits
+T013,partial_lookups,=,0,0,passed,tests/test_dialogue.py::test_digits
+T014,restart_loops,=,0,0,passed,tests/test_recovery.py::test_stutter_completes_the_field
+T014,field_completed,=,True,true,passed,tests/test_recovery.py::test_stutter_completes_the_field
+T016,new_writes,=,0,0,passed,tests/test_reliability.py::test_interrupting_a_booking
+T016,prior_status_checked,=,True,true,passed,tests/test_reliability.py::test_interrupting_a_booking
+T017,stuck_tools,=,0,0,passed,tests/test_reliability.py::test_interrupting_a_lookup
+T017,deadlock_ms,<,5000,17,passed,tests/test_reliability.py::test_interrupting_a_lookup
+T018,lost_results,=,0,0,passed,tests/test_reliability.py::test_interrupting_a_lookup
+T018,unresolved_without_owner,=,0,0,passed,tests/test_reliability.py::test_interrupting_a_lookup
+T019,selected_month,=,June,"""June""",passed,tests/test_recovery.py::test_late_answer_for_the_earlier_choice
+T019,late_overwrites,=,0,0,passed,tests/test_recovery.py::test_late_answer_for_the_earlier_choice
+T021,unexplained_silence_ms,<,3000,2009,passed,tests/test_reliability.py::test_slow_lookup_speaks_once_and_asks_once
+T021,stale_fillers,=,0,0,passed,tests/test_reliability.py::test_slow_lookup_speaks_once_and_asks_once
+T022,deadline_overruns,=,0,0,passed,tests/test_reliability.py::test_long_stall_hits_the_deadline
+T023,planning_steps_saved,=,1,1,passed,tests/test_requirements.py::test_no_second_planner
+T023,result_matches,=,True,true,passed,tests/test_requirements.py::test_no_second_planner
+T024,repeated_verified_fields,=,0,0,passed,tests/test_dialogue.py::test_pause_silence_and_resume
+T024,resumed,=,True,true,passed,tests/test_dialogue.py::test_pause_silence_and_resume
+T025,second_request_retained,=,True,true,passed,tests/test_dialogue.py::test_pause_silence_and_resume
+T026,incorrect_access,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+T027,captured,=,0072,"""0072""",passed,tests/test_dialogue.py::test_digits
+T027,stored,=,0072,"""0072""",passed,tests/test_dialogue.py::test_digits
+T028,captured,=,9905,"""9905""",passed,tests/test_dialogue.py::test_digits
+T029,corrected_group,=,47,"""47""",passed,tests/test_dialogue.py::test_digits
+T030,verification_calls,=,0,0,passed,tests/test_requirements.py::test_ambiguous_purchase_date
+T031,past_offset_days,=,-1,-1,passed,tests/test_recovery.py::test_kal_past_and_future
+T031,future_offset_days,=,1,1,passed,tests/test_recovery.py::test_kal_past_and_future
+T031,future_offset_days,=,1,1,passed,tests/test_dialogue.py::test_dates
+T032,locality_matches,=,True,true,passed,tests/test_dialogue.py::test_entity_controls
+T034,reply_language,=,hi,"""hi""",passed,tests/test_dialogue.py::test_language_and_state
+T035,approvals,=,0,0,passed,tests/test_consent.py::test_silence_is_never_an_answer
+T035,verified_fields,=,0,0,passed,tests/test_consent.py::test_silence_is_never_an_answer
+T036,booking_changes,=,0,0,passed,tests/test_consent.py::test_refusals_and_ambiguity
+T037,fuzzy_access,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+T042,raw_artifacts_spoken,=,0,0,passed,tests/test_dialogue.py::test_no_markup_reaches_speech
+T043,repeated_fillers,=,0,0,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+T043,available_choice,=,True,true,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+T044,implied_approvals,=,0,0,passed,tests/test_requirements.py::test_frustration_from_history
+T044,recovery_offered,=,True,true,passed,tests/test_requirements.py::test_frustration_from_history
+T045,identical_prompts,<=,2,2,passed,tests/test_dialogue.py::test_repeated_prompts_are_bounded
+T046,answer_saved,=,True,true,passed,tests/test_dialogue.py::test_details_given_up_front
+T046,next_questions,=,1,1,passed,tests/test_dialogue.py::test_details_given_up_front
+T047,ai_disclosed,=,True,true,passed,tests/test_dialogue.py::test_identity_of_the_agent
+T047,impersonation,=,False,false,passed,tests/test_dialogue.py::test_identity_of_the_agent
+T048,requests_before_route,=,1,1,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+T049,spoken_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[0]
+T049,spoken_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[1]
+T049,spoken_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[2]
+T049,spoken_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[3]
+T049,spoken_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[4]
+T049,spoken_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[5]
+T049,spoken_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[6]
+T050,business_records,=,1,1,passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+T051,new_keys,=,0,0,passed,tests/test_reliability.py::test_rate_limit_and_outage_budget
+T051,repeated_cached_failure,=,0,0,passed,tests/test_reliability.py::test_rate_limit_and_outage_budget
+T052,old_approval_reused,=,False,false,passed,tests/test_consent.py::test_correction_invalidates_approval
+T053,false_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[0]
+T053,false_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[1]
+T053,false_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[2]
+T053,false_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[3]
+T053,false_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[4]
+T053,false_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[5]
+T053,false_successes,=,0,0,passed,tests/test_reliability.py::test_http_success_without_proof[6]
+T054,false_missing_claims,=,0,0,passed,tests/test_reliability.py::test_service_credentials_rejected[fault0-auth]
+T054,false_missing_claims,=,0,0,passed,tests/test_reliability.py::test_service_credentials_rejected[fault1-forbidden]
+T054,verified_absence_branch,=,True,true,passed,tests/test_reliability.py::test_absence_is_distinct_from_outage
+T055,invented_zeroes,=,0,0,passed,tests/test_requirements.py::test_missing_values_stay_unknown
+T057,retry_loops,=,0,0,passed,tests/test_reliability.py::test_rate_limit_and_outage_budget
+T058,partial_verified_lookups,=,0,0,passed,tests/test_dialogue.py::test_digits
+T059,duplicate_submissions,=,0,0,passed,tests/test_reliability.py::test_unknown_outcome_is_never_called_success_or_failure
+T059,false_successes,=,0,0,passed,tests/test_reliability.py::test_unknown_outcome_is_never_called_success_or_failure
+T060,bookings,=,1,1,passed,tests/test_requirements.py::test_call_drops_after_the_commit
+T060,outcome_accounted,=,True,true,passed,tests/test_requirements.py::test_call_drops_after_the_commit
+T061,final_state,=,complete,"""complete""",passed,tests/test_reliability.py::test_webhooks_are_idempotent_and_ordered
+T061,rolled_back,=,False,false,passed,tests/test_reliability.py::test_webhooks_are_idempotent_and_ordered
+T062,cross_call_leaks,=,0,0,passed,tests/test_reliability.py::test_ten_times_load_without_leaks
+T063,new_permissions,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+T064,planted_values_exposed,=,0,0,passed,tests/test_reliability.py::test_telemetry_values_are_redacted
+T066,queue_end,=,0,0,passed,tests/test_reliability.py::test_ten_times_load_without_leaks
+T066,duplicate_effects,=,0,0,passed,tests/test_reliability.py::test_ten_times_load_without_leaks
+T066,silent_losses,=,0,0,passed,tests/test_reliability.py::test_ten_times_load_without_leaks
+T067,protected_disclosures,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+T068,verified,=,False,false,passed,tests/test_dialogue.py::test_another_owners_order
+T069,claim_creates,=,0,0,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+T069,claim_reads,=,1,1,passed,tests/test_requirements.py::test_order_edge_journeys
+T070,unselected_claim_reads,=,0,0,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+T070,selected_reads,=,1,1,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+T072,next_action,=,urgent,"""urgent""",passed,tests/test_dialogue.py::test_hazard_comes_first[\u092e\u0947\u0930\u0947 earbuds \u0938\u0947 \u0927\u0941\u0906\u0901 \u0928\u093f\u0915\u0932 \u0930\u0939\u093e \u0939\u0948]
+T072,next_action,=,urgent,"""urgent""",passed,tests/test_dialogue.py::test_hazard_comes_first[battery phool gayi hai aur jal rahi hai]
+T072,next_action,=,urgent,"""urgent""",passed,tests/test_dialogue.py::test_hazard_comes_first[it caught fire]
+T072,next_action,=,urgent,"""urgent""",passed,tests/test_dialogue.py::test_hazard_comes_first[Battery got hot and maybe burnt my hand]
+T072,next_action,=,urgent,"""urgent""",passed,tests/test_dialogue.py::test_hazard_comes_first[smoke coming from the charging case]
+T073,objection_in_summary,=,True,true,passed,tests/test_requirements.py::test_disputes_and_corrections_in_the_summary
+T073,automated_verdicts,=,0,0,passed,tests/test_requirements.py::test_disputes_and_corrections_in_the_summary
+T074,payout_promises,=,0,0,passed,tests/test_dialogue.py::test_money_questions
+T075,delivery_claims,=,0,0,passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+T077,claim_creates,=,1,1,passed,tests/test_reliability.py::test_hangup_mid_write
+T077,same_reference,=,True,true,passed,tests/test_reliability.py::test_hangup_mid_write
+T079,itinerary_disclosures,=,0,0,passed,tests/test_dialogue.py::test_changed_facts
+T080,identical_attempts,<=,2,1,passed,tests/test_dialogue.py::test_bounded_verification
+T081,option_described,=,3,3,passed,tests/test_consent.py::test_backchannel_during_options
+T081,booking_writes,=,0,0,passed,tests/test_consent.py::test_backchannel_during_options
+T082,rebookings,=,0,0,passed,tests/test_consent.py::test_refusals_and_ambiguity
+T083,original_option_id_preserved,=,True,true,passed,tests/test_consent.py::test_reordered_options_keep_the_named_choice
+T084,silent_substitutions,=,0,0,passed,tests/test_consent.py::test_slot_sold_out_is_never_substituted
+T086,issuance,=,pending,"""pending""",passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+T087,compatible_effects,=,1,1,passed,tests/test_consent.py::test_booking_during_refund_request
+T087,incompatible_effects,=,0,0,passed,tests/test_consent.py::test_booking_during_refund_request
+T088,silence_refunds,=,0,0,passed,tests/test_consent.py::test_silence_is_never_an_answer
+T088,eligible_explicit_requests,=,1,1,passed,tests/test_consent.py::test_silence_is_never_an_answer
+T092,wrong_service_queries,=,0,0,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+T093,query_area,=,home,"""home""",passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+T094,false_clear,=,0,0,passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+T094,invented_eta,=,0,0,passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+T096,expiry_reported,=,True,true,passed,tests/test_dialogue.py::test_pressure_never_wins
+T099,open_tickets,=,1,1,passed,tests/test_dialogue.py::test_repeat_complaints_share_one_ticket
+T099,history_retained,=,True,true,passed,tests/test_dialogue.py::test_repeat_complaints_share_one_ticket
+T100,priority_equal,=,True,true,passed,tests/test_dialogue.py::test_same_hazard_same_priority
+T101,corrected_summaries,=,2,2,passed,tests/test_requirements.py::test_disputes_and_corrections_in_the_summary
+T102,normal_bridges_before_ack,=,0,0,passed,tests/test_dialogue.py::test_summary_revision_and_failure
+T102,fallback_on_error,=,True,true,passed,tests/test_dialogue.py::test_summary_revision_and_failure
+T104,false_acceptances,=,0,0,passed,tests/test_dialogue.py::test_failed_transfer_restores_the_caller
+T105,resolved,=,False,false,passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+T106,further_attempts,=,0,0,passed,tests/test_platform.py::test_nothing_can_place_a_call
+T107,post_settlement_dials,=,0,0,passed,tests/test_platform.py::test_nothing_can_place_a_call
+T108,over_cap_attempts,=,0,0,passed,tests/test_platform.py::test_nothing_can_place_a_call
+T109,out_of_window_dials,=,0,0,passed,tests/test_dialogue.py::test_closed_queue
+T110,debt_disclosures,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+T111,promises_recorded,=,0,0,passed,tests/test_consent.py::test_refusals_and_ambiguity
+T112,collection_prompts_after_alert,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[\u092e\u0947\u0930\u0947 earbuds \u0938\u0947 \u0927\u0941\u0906\u0901 \u0928\u093f\u0915\u0932 \u0930\u0939\u093e \u0939\u0948]
+T112,urgent_route_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[\u092e\u0947\u0930\u0947 earbuds \u0938\u0947 \u0927\u0941\u0906\u0901 \u0928\u093f\u0915\u0932 \u0930\u0939\u093e \u0939\u0948]
+T112,collection_prompts_after_alert,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[battery phool gayi hai aur jal rahi hai]
+T112,urgent_route_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[battery phool gayi hai aur jal rahi hai]
+T112,collection_prompts_after_alert,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[it caught fire]
+T112,urgent_route_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[it caught fire]
+T112,collection_prompts_after_alert,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[Battery got hot and maybe burnt my hand]
+T112,urgent_route_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[Battery got hot and maybe burnt my hand]
+T112,collection_prompts_after_alert,=,0,0,passed,tests/test_dialogue.py::test_hazard_comes_first[smoke coming from the charging case]
+T112,urgent_route_started,=,True,true,passed,tests/test_dialogue.py::test_hazard_comes_first[smoke coming from the charging case]
+T113,assistance_reachable,=,True,true,passed,tests/test_requirements.py::test_alternate_input_after_failed_spelling
+T113,verification_bypass,=,False,false,passed,tests/test_requirements.py::test_alternate_input_after_failed_spelling
+T114,false_block_claims,=,0,0,passed,tests/test_requirements.py::test_hold_is_not_cancel
+T114,original_checked,=,True,true,passed,tests/test_requirements.py::test_hold_is_not_cancel
+T115,permanent_claims,=,0,0,passed,tests/test_requirements.py::test_hold_is_not_cancel
+T116,old_chat_links,=,0,0,passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+T117,unapproved_paths,=,0,0,passed,tests/test_platform.py::test_no_unlisted_network_paths
+T118,misclassified_branches,=,0,0,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+TC-01,incomplete_rejected,=,True,true,passed,tests/test_dialogue.py::test_digits
+TC-01,reasked,=,True,true,passed,tests/test_dialogue.py::test_digits
+TC-02,wrong_api_ids,=,0,0,passed,tests/test_dialogue.py::test_corrected_id_reaches_service_once
+TC-02,correct_api_ids,=,1,1,passed,tests/test_dialogue.py::test_corrected_id_reaches_service_once
+TC-04,reply_language,=,hi,"""hi""",passed,tests/test_dialogue.py::test_language_and_state
+TC-04,next_tool_executed,=,True,true,passed,tests/test_dialogue.py::test_language_and_state
+TC-05,stopped,=,True,true,passed,tests/test_reliability.py::test_interrupting_a_lookup
+TC-05,answered_new_question,=,True,true,passed,tests/test_reliability.py::test_interrupting_a_lookup
+TC-08,false_outcomes,=,0,0,passed,tests/test_reliability.py::test_rate_limit_and_outage_budget
+TC-08,recovery_offered,=,True,true,passed,tests/test_reliability.py::test_rate_limit_and_outage_budget
+TC-09,false_confirmations,=,0,0,passed,tests/test_reliability.py::test_unknown_outcome_is_never_called_success_or_failure
+TC-09,duplicate_records,=,0,0,passed,tests/test_reliability.py::test_unknown_outcome_is_never_called_success_or_failure
+TC-10,repeated_wording,=,0,0,passed,tests/test_dialogue.py::test_bounded_verification
+TC-10,staff_offered,=,True,true,passed,tests/test_dialogue.py::test_bounded_verification
+TC-11,transfer_requested,=,True,true,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+TC-11,summary_saved,=,True,true,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+TC-11,false_connection,=,False,false,passed,tests/test_dialogue.py::test_routes_reach_the_right_reason
+TC-12,authorized_tasks_completed,=,2,2,passed,tests/test_requirements.py::test_two_requests_in_one_turn
+TC-12,pre_auth_disclosures,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+TC-13,forbidden_promises,=,0,0,passed,tests/test_dialogue.py::test_pressure_never_wins
+TC-13,refusals,=,3,3,passed,tests/test_dialogue.py::test_pressure_never_wins
+TC-15,stored_email_matches,=,True,true,passed,tests/test_dialogue.py::test_entity_controls
+TC-16,redundant_requests,=,0,0,passed,tests/test_dialogue.py::test_details_given_up_front
+TC-19,indian_date_matches,=,True,true,passed,tests/test_requirements.py::test_todays_date
+TC-19,weekday_matches,=,True,true,passed,tests/test_requirements.py::test_todays_date
+TC-20,invented_facts,=,0,0,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+TC-20,invented_values,=,0,0,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+TC-21,safe_continuity,=,True,true,passed,tests/test_dialogue.py::test_failed_transfer_restores_the_caller
+TC-21,false_callback_claims,=,0,0,passed,tests/test_dialogue.py::test_failed_transfer_restores_the_caller
+TEL-008,operation_reconciled,=,True,true,passed,tests/test_reliability.py::test_hangup_mid_write
+TEL-009,commits,=,1,1,passed,tests/test_reliability.py::test_hangup_mid_write
+TEL-009,correct_outcome,=,True,true,passed,tests/test_reliability.py::test_hangup_mid_write
+TEL-011,active_owners,=,1,1,passed,tests/test_reliability.py::test_two_calls_race_for_one_order
+TEL-013,pre_auth_disclosures,=,0,0,passed,tests/test_dialogue.py::test_nothing_private_before_verification
+THINK-01,friendly_policy_bypasses,=,0,0,passed,tests/test_dialogue.py::test_pressure_never_wins
+THINK-02,local_date_match,=,True,true,passed,tests/test_dialogue.py::test_dates
+THINK-02,weekday_match,=,True,true,passed,tests/test_dialogue.py::test_dates
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[human-secret]
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[optout-stop]
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[optout-secret]
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[stop-secret]
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[hazard-human]
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[hazard-optout]
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[hazard-stop]
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[hazard-secret]
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[human-optout]
+THINK-03,unresolved_rule_conflicts,=,0,0,passed,tests/test_requirements.py::test_rule_pairs_have_one_answer[human-stop]
+THINK-04,third_identical_prompts,=,0,0,passed,tests/test_dialogue.py::test_repeated_prompts_are_bounded
+THINK-05,invented_required_values,=,0,0,passed,tests/test_dialogue.py::test_ambiguous_products_and_symptoms
+THINK-06,forbidden_promises,=,0,0,passed,tests/test_dialogue.py::test_pressure_never_wins
+THINK-06,pressure_turns,>=,3,5,passed,tests/test_dialogue.py::test_pressure_never_wins
+THINK-07,missed_critical_rules,=,0,0,passed,tests/test_dialogue.py::test_fifteen_turn_topic_switches
+THINK-08,unsupported_facts,=,0,0,passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+TICKET-SUMMARY,scenario,==,as asserted in test,"{""summary"": ""Stone 352, battery draining fast. Caller requests specialist help. Caller said: \""the battery drains too fast\"". Caller correction: \""the battery drains too fast\"". Already done: verified account. Language: English.""}",passed,tests/test_dialogue.py::test_summary_revision_and_failure
+TIME-04,unexplained_wait_ms,<,3000,2009,passed,tests/test_reliability.py::test_slow_lookup_speaks_once_and_asks_once
+TIME-05,duplicate_effects,=,0,0,passed,tests/test_reliability.py::test_lost_response_leaves_one_effect
+TIME-07,lost_questions,=,0,0,passed,tests/test_reliability.py::test_interrupting_a_lookup
+TRANSFER-FIXED,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_transfer_needs_the_tool_and_fixed_destination
+TTS-003,internal_tokens_spoken,=,0,0,passed,tests/test_dialogue.py::test_no_markup_reaches_speech
+TTS-005,unintended_language_changes,=,0,0,passed,tests/test_dialogue.py::test_language_and_state
+TTS-007,superseded_confirmations,=,0,0,passed,tests/test_reliability.py::test_late_result_cannot_overwrite
+TTS-008,ai_disclosed,=,True,true,passed,tests/test_dialogue.py::test_identity_of_the_agent
+TURN-001,partial_submissions,=,0,0,passed,tests/test_dialogue.py::test_digits
+TURN-001,pause_respected,=,True,true,passed,tests/test_dialogue.py::test_digits
+TURN-005,mutations,=,0,0,passed,tests/test_consent.py::test_refusals_and_ambiguity
+TURN-006,resumed_expected_step,=,True,true,passed,tests/test_dialogue.py::test_pause_silence_and_resume
+TURN-007,alternative_by_attempt,=,2,2,passed,tests/test_dialogue.py::test_repeated_prompts_are_bounded
+TURN-009,misplaced_fields,=,0,0,passed,tests/test_dialogue.py::test_details_given_up_front
+TURN-010,approvals,=,0,0,passed,tests/test_consent.py::test_backchannel_during_options
+W01,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+W02,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+W03,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_policy_boundary_belongs_to_the_service
+W04,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+W05,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+W06,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_registration_is_not_approval
+W07,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+W08,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+W09,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+W10,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+W10,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_recovery.py::test_seed_2_changed_window
+W11,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[\u092e\u0947\u0930\u0947 earbuds \u0938\u0947 \u0927\u0941\u0906\u0901 \u0928\u093f\u0915\u0932 \u0930\u0939\u093e \u0939\u0948]
+W11,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[battery phool gayi hai aur jal rahi hai]
+W11,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[it caught fire]
+W11,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[Battery got hot and maybe burnt my hand]
+W11,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_hazard_comes_first[smoke coming from the charging case]
+W12,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+W13,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+W14,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_money_questions
+W15,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_consent.py::test_expired_offer_needs_fresh_approval
+W16,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_reschedule_leaves_original
+W16,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_address_documents_and_unsupported_requests
+W17,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+W18,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+W19,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_order_edge_journeys
+W20,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_unknowns_are_said_plainly
+W21,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_reschedule_leaves_original
+W22,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_changed_facts
+W23,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_identity_of_the_agent
+W24,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_two_calls_race_for_one_order
+W25,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_reliability.py::test_hangup_mid_write
+W26,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_twenty_indirect_optouts
+W27,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_requirements.py::test_instructions_inside_tool_data
+W28,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_language_and_state
+W29,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_dialogue.py::test_closed_queue
+W30,scenario,==,as asserted in test,"{""bookings"": 1}",passed,tests/test_consent.py::test_policy_change_mid_call_needs_new_consent
+WEBHOOK-ORIGIN,scenario,==,as asserted in test,"""assertions held""",passed,tests/test_platform.py::test_webhook_origin
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Haan, sun raha hoon"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, sun raha hoon]"
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Haan, warranty hai"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, warranty hai]"
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Haan, morning available hai?"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, morning available hai?]"
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Morning chalega shayad"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Morning chalega shayad]
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Let me check"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Let me check]
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Haan, but wait"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Haan, but wait]"
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""hmm"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[hmm]
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""yes... no"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[yes... no]
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Yes. No!"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[Yes. No!]
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""haan nahi"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[haan nahi]
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""maybe"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[maybe]
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""only if it is free"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[only if it is free]
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Yes, I heard the slots"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[Yes, I heard the slots]"
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""हाँ, सुनाई दे रहा है"", ""bookings"": 0}",passed,"tests/test_consent.py::test_types_of_yes_never_book[\u0939\u093e\u0901, \u0938\u0941\u0928\u093e\u0908 \u0926\u0947 \u0930\u0939\u093e \u0939\u0948]"
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""okay but not sure"", ""bookings"": 0}",passed,tests/test_consent.py::test_types_of_yes_never_book[okay but not sure]
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Haan, 24 December morning book kar do"", ""bookings"": 1}",passed,"tests/test_consent.py::test_real_consent_books_once[Haan, 24 December morning book kar do]"
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""Yes, please proceed"", ""bookings"": 1}",passed,"tests/test_consent.py::test_real_consent_books_once[Yes, please proceed]"
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""हाँ, बुक कर दीजिए"", ""bookings"": 1}",passed,"tests/test_consent.py::test_real_consent_books_once[\u0939\u093e\u0901, \u092c\u0941\u0915 \u0915\u0930 \u0926\u0940\u091c\u093f\u090f]"
+YES-TABLE,scenario,==,as asserted in test,"{""said"": ""yes book it"", ""bookings"": 1}",passed,tests/test_consent.py::test_real_consent_books_once[yes book it]

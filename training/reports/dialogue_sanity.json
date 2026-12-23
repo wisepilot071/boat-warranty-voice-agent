@@ -1,0 +1,34 @@
+{
+ "base": "qwen3-0.6b",
+ "seed": 11,
+ "rows": {
+  "train": 16,
+  "validation_scored": 16
+ },
+ "batch": 4,
+ "learning_rate": 0.0002,
+ "steps_planned": 60,
+ "steps_run": 60,
+ "early_stopped": false,
+ "best_validation_loss": 0.0176,
+ "seconds": 55,
+ "peak_gpu_gb": 2.15,
+ "log": [
+  {
+   "step": 0,
+   "validation_loss": 3.816
+  },
+  {
+   "step": 40,
+   "train_loss": 1.2319,
+   "validation_loss": 0.0377,
+   "seconds": 36
+  },
+  {
+   "step": 60,
+   "train_loss": 0.453,
+   "validation_loss": 0.0176,
+   "seconds": 55
+  }
+ ]
+}

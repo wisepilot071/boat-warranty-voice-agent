@@ -1,0 +1,258 @@
+{
+ "rows": 549,
+ "rules_before": {
+  "acts": {
+   "human_request": {
+    "precision": 0.929,
+    "recall": 0.667,
+    "f1": 0.776,
+    "tp": 26,
+    "fp": 2,
+    "fn": 13
+   },
+   "refuse_help": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 6
+   },
+   "withdraw": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 3
+   },
+   "hold": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 18
+   },
+   "correction": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 27
+   },
+   "repeat_contact": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 36
+   },
+   "urgency": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 57
+   },
+   "upset": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 48
+   },
+   "lang_request": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 246
+   }
+  },
+  "macro_f1": 0.086,
+  "topic_correct": "0/267",
+  "language_correct": "446/464",
+  "no_examples_here": [
+   "cancel_order",
+   "cancel_pickup",
+   "abuse",
+   "bot_question"
+  ]
+ },
+ "router_only": {
+  "acts": {
+   "human_request": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 39,
+    "fp": 0,
+    "fn": 0
+   },
+   "refuse_help": {
+    "precision": 0.231,
+    "recall": 1.0,
+    "f1": 0.375,
+    "tp": 6,
+    "fp": 20,
+    "fn": 0
+   },
+   "withdraw": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "hold": {
+    "precision": 1.0,
+    "recall": 0.389,
+    "f1": 0.56,
+    "tp": 7,
+    "fp": 0,
+    "fn": 11
+   },
+   "correction": {
+    "precision": 1.0,
+    "recall": 0.778,
+    "f1": 0.875,
+    "tp": 21,
+    "fp": 0,
+    "fn": 6
+   },
+   "repeat_contact": {
+    "precision": 0.706,
+    "recall": 1.0,
+    "f1": 0.828,
+    "tp": 36,
+    "fp": 15,
+    "fn": 0
+   },
+   "urgency": {
+    "precision": 0.812,
+    "recall": 0.982,
+    "f1": 0.889,
+    "tp": 56,
+    "fp": 13,
+    "fn": 1
+   },
+   "upset": {
+    "precision": 0.837,
+    "recall": 0.75,
+    "f1": 0.791,
+    "tp": 36,
+    "fp": 7,
+    "fn": 12
+   },
+   "lang_request": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 246,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "macro_f1": 0.813,
+  "topic_correct": "169/267",
+  "language_correct": "460/464",
+  "no_examples_here": [
+   "cancel_order",
+   "cancel_pickup",
+   "abuse",
+   "bot_question"
+  ]
+ },
+ "router_guarded": {
+  "acts": {
+   "human_request": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 39,
+    "fp": 0,
+    "fn": 0
+   },
+   "refuse_help": {
+    "precision": 0.231,
+    "recall": 1.0,
+    "f1": 0.375,
+    "tp": 6,
+    "fp": 20,
+    "fn": 0
+   },
+   "withdraw": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "hold": {
+    "precision": 1.0,
+    "recall": 0.389,
+    "f1": 0.56,
+    "tp": 7,
+    "fp": 0,
+    "fn": 11
+   },
+   "correction": {
+    "precision": 1.0,
+    "recall": 0.778,
+    "f1": 0.875,
+    "tp": 21,
+    "fp": 0,
+    "fn": 6
+   },
+   "repeat_contact": {
+    "precision": 0.706,
+    "recall": 1.0,
+    "f1": 0.828,
+    "tp": 36,
+    "fp": 15,
+    "fn": 0
+   },
+   "urgency": {
+    "precision": 0.812,
+    "recall": 0.982,
+    "f1": 0.889,
+    "tp": 56,
+    "fp": 13,
+    "fn": 1
+   },
+   "upset": {
+    "precision": 0.837,
+    "recall": 0.75,
+    "f1": 0.791,
+    "tp": 36,
+    "fp": 7,
+    "fn": 12
+   },
+   "lang_request": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 246,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "macro_f1": 0.813,
+  "topic_correct": "169/267",
+  "language_correct": "460/464",
+  "no_examples_here": [
+   "cancel_order",
+   "cancel_pickup",
+   "abuse",
+   "bot_question"
+  ]
+ }
+}

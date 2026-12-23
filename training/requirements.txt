@@ -1,0 +1,15 @@
+scikit-learn==1.8.0
+joblib
+scipy
+numpy
+torch
+transformers
+peft
+accelerate
+sentencepiece
+safetensors
+httpx
+fastapi
+pydantic
+tzdata
+pytest

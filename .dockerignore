@@ -1,0 +1,6 @@
+**/.venv
+**/var
+**/.env*
+evidence
+tests
+spec

@@ -1,0 +1,30 @@
+{
+  "version": "2026-12-23.staging.draft",
+  "environment": "staging",
+  "approved_by": null,
+  "approved_on": null,
+  "effective_from": "2026-12-23",
+  "expires_on": null,
+  "brand_name": null,
+  "agent_name": "Asha",
+  "max_verification_failures": 2,
+  "llm_interpreter_approved": false,
+  "transfer": {
+    "hours": {
+      "open": "09:00",
+      "close": "19:00"
+    },
+    "days": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "holidays": []
+  },
+  "public_support_number": null,
+  "approved_safety_guidance": null,
+  "notes": "Unapproved draft. Hours in the staging file mirror the public support page (9 am to 7 pm, closed Sundays) read on 23 December 2026."
+}
