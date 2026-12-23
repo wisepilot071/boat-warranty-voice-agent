@@ -1,0 +1,211 @@
+[
+  {
+    "name": "verify_customer",
+    "description": "Use this first, as soon as the caller has told you both their mobile number and their delivery pincode. It verifies the caller and returns their name and orders. If verified is false, ask for the pincode again; never share order details before verified is true.",
+    "pre_call_message": "Thank you. One moment while I find your orders.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "phone": {
+          "type": "string",
+          "description": "Caller's 10-digit mobile number, digits only, for example 9200000301."
+        },
+        "pincode": {
+          "type": "string",
+          "description": "6-digit delivery pincode the caller says, digits only, for example 560102."
+        }
+      },
+      "required": [
+        "phone",
+        "pincode"
+      ]
+    },
+    "key": "custom_task",
+    "value": {
+      "method": "GET",
+      "param": {
+        "phone": "%(phone)s",
+        "pincode": "%(pincode)s"
+      },
+      "url": "{BOAT_API_BASE_URL}/d2c/customers",
+      "api_token": "{server-side only}",
+      "headers": {}
+    }
+  },
+  {
+    "name": "get_order_status",
+    "description": "Use this when the caller asks where their order is, or when you need the product, delivery date or warranty end date of one order. Call it only after verify_customer, with an order_id from that result.",
+    "pre_call_message": "Let me check that order for you.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "Order ID in the format BOAT-482301. If the caller says only the digits, send the digits."
+        }
+      },
+      "required": [
+        "order_id"
+      ]
+    },
+    "key": "custom_task",
+    "value": {
+      "method": "GET",
+      "param": {
+        "order_id": "%(order_id)s"
+      },
+      "url": "{BOAT_API_BASE_URL}/d2c/orders",
+      "api_token": "{server-side only}",
+      "headers": {}
+    }
+  },
+  {
+    "name": "check_warranty",
+    "description": "Use this after the caller has said which order is faulty and what is wrong with it. It says whether a free replacement is possible. Map the caller's words to one issue value. Do not offer a replacement unless eligible is true.",
+    "pre_call_message": "Let me check your warranty.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "Order ID, for example BOAT-482301."
+        },
+        "issue": {
+          "type": "string",
+          "description": "One of: no_sound, not_charging, bluetooth_pairing, battery_drain, physical_damage, water_damage. Use physical_damage if the product is cracked or broken, water_damage if it got wet."
+        }
+      },
+      "required": [
+        "order_id",
+        "issue"
+      ]
+    },
+    "key": "custom_task",
+    "value": {
+      "method": "GET",
+      "param": {
+        "order_id": "%(order_id)s",
+        "issue": "%(issue)s"
+      },
+      "url": "{BOAT_API_BASE_URL}/d2c/warranty",
+      "api_token": "{server-side only}",
+      "headers": {}
+    }
+  },
+  {
+    "name": "get_pickup_slots",
+    "description": "Use this only after check_warranty returned eligible true and the caller wants a replacement. It lists the pickup dates and slots for the caller's pincode. Read the options and let the caller choose. If serviceable is false, offer to raise a ticket instead.",
+    "pre_call_message": "Let me see when our courier can pick it up.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "pincode": {
+          "type": "string",
+          "description": "6-digit pincode from verify_customer."
+        }
+      },
+      "required": [
+        "pincode"
+      ]
+    },
+    "key": "custom_task",
+    "value": {
+      "method": "GET",
+      "param": {
+        "pincode": "%(pincode)s"
+      },
+      "url": "{BOAT_API_BASE_URL}/d2c/pickup-slots",
+      "api_token": "{server-side only}",
+      "headers": {}
+    }
+  },
+  {
+    "name": "book_replacement",
+    "description": "Use this only after the caller has picked one pickup date and slot from get_pickup_slots and said a clear yes to the replacement. Read the replacement number back slowly.",
+    "pre_call_message": "Perfect. I am booking your replacement now.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "Order ID, for example BOAT-482301."
+        },
+        "issue": {
+          "type": "string",
+          "description": "Same issue value you sent to check_warranty."
+        },
+        "pickup_date": {
+          "type": "string",
+          "description": "Date the caller chose, in YYYY-MM-DD format, for example 2026-12-24."
+        },
+        "slot": {
+          "type": "string",
+          "description": "Slot the caller chose: morning, afternoon or evening."
+        }
+      },
+      "required": [
+        "order_id",
+        "issue",
+        "pickup_date",
+        "slot"
+      ]
+    },
+    "key": "custom_task",
+    "value": {
+      "method": "POST",
+      "param": {
+        "order_id": "%(order_id)s",
+        "issue": "%(issue)s",
+        "pickup_date": "%(pickup_date)s",
+        "slot": "%(slot)s"
+      },
+      "url": "{BOAT_API_BASE_URL}/d2c/replacements",
+      "api_token": "{server-side only}",
+      "headers": {}
+    }
+  },
+  {
+    "name": "raise_ticket",
+    "description": "Use this before any transfer to a human, or when you cannot solve the problem: the caller is angry or asks for a person, the product arrived damaged, the wrong item came, they want a refund, the issue is not covered, or there is no pickup at their pincode. Confirm the summary with the caller first.",
+    "pre_call_message": "I understand. Let me raise this with a specialist right away.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "phone": {
+          "type": "string",
+          "description": "Caller's 10-digit mobile number."
+        },
+        "reason": {
+          "type": "string",
+          "description": "One of: damaged_on_arrival, wrong_item, refund_request, angry_customer, other."
+        },
+        "summary": {
+          "type": "string",
+          "description": "One or two sentences: what the caller said and what you already tried."
+        },
+        "order_id": {
+          "type": "string",
+          "description": "Order ID if known, for example BOAT-482303. Leave empty if not known."
+        }
+      },
+      "required": [
+        "phone",
+        "reason",
+        "summary"
+      ]
+    },
+    "key": "custom_task",
+    "value": {
+      "method": "POST",
+      "param": {
+        "phone": "%(phone)s",
+        "reason": "%(reason)s",
+        "summary": "%(summary)s",
+        "order_id": "%(order_id)s"
+      },
+      "url": "{BOAT_API_BASE_URL}/d2c/tickets",
+      "api_token": "{server-side only}",
+      "headers": {}
+    }
+  }
+]
