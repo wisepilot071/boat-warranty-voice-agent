@@ -6,6 +6,7 @@ Student case study for Mesa School of Business. It uses a mock API and mock cust
 
 | What | Where |
 |---|---|
+| Pitch deck | [Open the 10 slides](https://wisepilot071.github.io/boat-warranty-voice-agent/pitch/) |
 | System prompt used by the live agent | [bolna/deck/prompt.md](bolna/deck/prompt.md) |
 | The six tool definitions, without the class key | [bolna/tools.contract.json](bolna/tools.contract.json) |
 | Test log with tool calls from Bolna | [submission/test-log.md](submission/test-log.md) |
